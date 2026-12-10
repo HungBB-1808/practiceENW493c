@@ -15,11 +15,17 @@ App chỉ gồm HTML, CSS và JavaScript thuần, không cần cài đặt, khô
 
 App chạy được khi không có mạng. Lúc không có mạng, chữ hiển thị bằng font mặc định của máy thay cho font Be Vietnam Pro và Literata.
 
-**Cách 2: mở trang đã xuất bản trên claude.ai**
+**Cách 2: mở trang trên GitHub Pages**
+
+Vào **https://hungbb-1808.github.io/practiceENW493c/**. Ai có link đều mở được, không cần đăng nhập. Mỗi lần có code mới đẩy lên nhánh `main`, trang tự cập nhật sau khoảng 1 phút.
+
+Muốn dùng AI trên trang này thì nhập API key cá nhân trong Cài đặt (xem mục 6).
+
+**Cách 3: mở trang đã xuất bản trên claude.ai**
 
 Trang có tên “Ôn thi Writing ENW493c”. Trang đang để riêng tư. Muốn chia sẻ cho bạn bè thì bấm **Share** trên trang đó.
 
-> Tiến độ học được lưu riêng trong từng trình duyệt. Học trên máy và học trên claude.ai là hai bộ tiến độ khác nhau. Muốn chuyển tiến độ thì dùng nút **Xuất / Nhập tiến độ** (xem mục 4).
+> Tiến độ học được lưu riêng trong từng trình duyệt và từng địa chỉ. Học trên máy, trên GitHub Pages và trên claude.ai là ba bộ tiến độ khác nhau. Muốn chuyển tiến độ thì dùng nút **Xuất / Nhập tiến độ** (xem mục 4).
 
 ---
 
@@ -226,7 +232,7 @@ Không bật AI thì app vẫn dùng đủ mọi chức năng, trừ: chấm b�
 
 Chọn *Cài đặt → AI → Tự động* hoặc *Claude của trang*. Cách này không cần API key. Lần đầu dùng, claude.ai sẽ hỏi bạn có cho phép trang dùng Claude hay không.
 
-**Trên máy (mở file `index.html`)**
+**Trên máy (mở file `index.html`) hoặc trên GitHub Pages**
 
 1. Tạo API key trong Anthropic Console. Nên tạo key riêng cho app và đặt giới hạn chi tiêu.
 2. Vào *Cài đặt → API key cá nhân*, dán key, chọn mô hình, bấm **Lưu key**.
@@ -236,7 +242,7 @@ Chọn *Cài đặt → AI → Tự động* hoặc *Claude của trang*. Cách 
 >
 > **Chi phí:** mỗi lần gọi AI được tính tiền vào tài khoản Anthropic của bạn. Chấm một bài 450–500 từ tốn nhiều token nhất; dịch một câu rất ít. Mô hình Opus chấm kỹ nhất nhưng đắt nhất, Haiku rẻ nhất.
 >
-> API key chỉ dùng được khi mở file trên máy. Trang trên claude.ai chặn kết nối ra ngoài, nên ở đó hãy dùng “Claude của trang”.
+> API key chỉ dùng được khi mở file trên máy hoặc trên GitHub Pages. Trang trên claude.ai chặn kết nối ra ngoài, nên ở đó hãy dùng “Claude của trang”.
 
 **Quyền riêng tư**
 
