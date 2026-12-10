@@ -1,0 +1,1217 @@
+# Từ điển tra nhanh (bản dịch bổ sung) – dạng: từ | loại từ | nghĩa
+a | art | một (mạo từ không xác định)
+ability | n | khả năng, năng lực
+about | prep | về, khoảng
+above | prep | ở trên, nêu trên
+above-mentioned | adj | đã nêu ở trên
+abroad | adv | ở nước ngoài, ra nước ngoài
+absence | n | sự vắng mặt, sự thiếu
+academic | adj/n | học thuật; giảng viên, nhà nghiên cứu
+accelerate | v | thúc đẩy, tăng tốc
+accept | v | chấp nhận
+access | n/v | sự tiếp cận; tiếp cận, truy cập
+accessible | adj | dễ tiếp cận
+accommodation | n | chỗ ở
+achieve | v | đạt được
+achievement | n | thành tựu
+acknowledge | v | thừa nhận
+across | prep | khắp, xuyên qua
+act | v/n | hành động; đạo luật
+action | n | hành động
+activity | n | hoạt động
+adaptability | n | khả năng thích nghi
+additionally | adv | ngoài ra
+address | v | giải quyết, xử lý (vấn đề)
+admittedly | adv | phải thừa nhận rằng
+adopt | v | áp dụng, chấp nhận
+advance | v/n | tiến bộ, phát triển
+advancement | n | sự tiến bộ, sự phát triển
+advantage | n | lợi ích, ưu điểm
+adverse | adj | bất lợi, có hại
+advertising | n | quảng cáo
+advice | n | lời khuyên
+advocate | v | ủng hộ, bênh vực
+affect | v | ảnh hưởng
+affordability | n | khả năng chi trả
+affordable | adj | vừa túi tiền
+after | prep | sau
+against | prep | chống lại
+aggravation | n | sự làm trầm trọng thêm
+agree | v | đồng ý
+aim | n/v | mục tiêu; nhắm tới
+alarming | adj | đáng báo động
+align | v | đồng tình, phù hợp
+alike | adv | như nhau, cả... lẫn...
+all | det | tất cả
+allow | v | cho phép
+almost | adv | gần như
+alone | adv | một mình, chỉ riêng
+already | adv | đã, rồi
+also | adv | cũng
+although | conj | mặc dù
+always | adv | luôn luôn
+amount | n | lượng, khoản
+an | art | một (trước nguyên âm)
+analytical | adj | mang tính phân tích
+analyze | v | phân tích
+and | conj | và
+another | det | một... khác
+answer | n/v | câu trả lời; trả lời
+any | det | bất kỳ
+anything | pron | bất cứ điều gì
+application | n | đơn, hồ sơ ứng tuyển; ứng dụng
+apply | v | nộp đơn; áp dụng
+apprenticeship | n | chương trình học nghề kèm làm việc
+approach | n | cách tiếp cận, phương pháp
+appropriate | adj | phù hợp
+are | v | là (số nhiều)
+area | n | khu vực, lĩnh vực
+argue | v | lập luận, cho rằng
+argument | n | lập luận
+arise | v | nảy sinh
+arm | n | cánh tay (robotic arm: cánh tay robot)
+arrangement | n | sự sắp xếp, hình thức
+article | n | bài báo
+as | conj/prep | vì, như, khi
+ask | v | hỏi, yêu cầu
+aspect | n | khía cạnh
+assemble | v | lắp ráp
+assignment | n | bài tập, nhiệm vụ
+assist | v | hỗ trợ
+assistant | n | trợ lý (voice assistant: trợ lý giọng nói)
+associate | v | gắn với, liên quan
+assume | v | cho rằng, mặc định
+at | prep | tại, ở
+athlete | n | vận động viên
+atmosphere | n | bầu không khí
+attend | v | tham dự, theo học
+attention | n | sự chú ý
+attract | v | thu hút
+attraction | n | điểm tham quan
+authority | n | chính quyền, nhà chức trách
+automatically | adv | một cách tự động
+availability | n | sự sẵn sàng (agreed periods of availability: khung giờ có thể liên lạc)
+avoid | v | tránh
+away | adv | xa
+awareness | n | nhận thức
+balance | n | sự cân bằng
+balanced | adj | cân bằng
+base | v | dựa vào (based on: dựa trên)
+basic | adj | cơ bản
+be | v | là, thì, ở
+beach | n | bãi biển
+because | conj | bởi vì
+become | v | trở nên
+before | prep | trước khi
+begin | v | bắt đầu
+beginning | n | sự khởi đầu
+behavior | n | hành vi
+behind | prep | đằng sau
+believe | v | tin, cho rằng
+beneficial | adj | có lợi
+benefit | n/v | lợi ích; có lợi cho
+best | adj | tốt nhất
+better | adj | tốt hơn
+better-paid | adj | được trả lương cao hơn
+between | prep | giữa
+body | n | thân bài; cơ thể
+both | det | cả hai
+boundary | n | ranh giới
+brand | n | thương hiệu
+break | n | giờ nghỉ
+brief | adj | ngắn gọn
+bring | v | mang lại (bring about: tạo ra)
+broad | adj | rộng
+build | v | xây dựng
+built | v | (quá khứ của build) đã xây/chế tạo
+budget | n | ngân sách
+burger | n | bánh mì kẹp
+business | n | doanh nghiệp, việc kinh doanh
+busy | adj | bận rộn
+but | conj | nhưng
+buy | v | mua
+by | prep | bằng cách, bởi
+café | n | quán cà phê
+calculated | adj | đã được tính toán, cân nhắc
+call | n/v | cuộc gọi; gọi
+campaign | n | chiến dịch
+can | modal | có thể
+cannot | modal | không thể
+capability | n | năng lực
+car | n | ô tô
+career | n | sự nghiệp
+careful | adj | cẩn thận
+carefully | adv | một cách cẩn thận
+care | v | quan tâm
+carry | v | mang; carry out: thực hiện
+case | n | trường hợp; lập luận (a strong case for: lý lẽ mạnh ủng hộ)
+cause | n/v | nguyên nhân; gây ra
+celebration | n | lễ kỷ niệm
+centre | n | trung tâm
+certain | adj | nhất định, chắc chắn
+chain | n | chuỗi (cửa hàng)
+challenge | n | thách thức
+change | n/v | sự thay đổi; thay đổi
+cheap | adj | rẻ
+child | n | đứa trẻ (children: trẻ em)
+children | n | trẻ em
+choice | n | lựa chọn
+choose | v | chọn
+chosen | v | (quá khứ phân từ của choose) được chọn
+chore | n | việc vặt trong nhà
+citizen | n | công dân
+city | n | thành phố
+class | n | lớp học
+classmate | n | bạn cùng lớp
+clean-up | n | buổi dọn dẹp
+cleaner | n | máy/người dọn dẹp
+clear | adj | rõ ràng
+clearly | adv | rõ ràng
+close | adj | gần
+club | n | câu lạc bộ
+cohesion | n | sự gắn kết
+collaborate | v | hợp tác
+colleague | n | đồng nghiệp
+combat | v | chống lại
+combination | n | sự kết hợp
+combine | v | kết hợp
+come | v | đến (when it comes to: khi nói đến)
+comfort | n | sự thoải mái
+commercial | adj | thương mại
+commitment | n | sự cam kết
+common | adj | phổ biến
+communicate | v | giao tiếp
+communication | n | sự giao tiếp
+community | n | cộng đồng
+commute | n/v | việc đi làm hằng ngày; đi lại
+company | n | công ty
+compare | v | so sánh
+compelling | adj | thuyết phục, hấp dẫn
+compete | v | cạnh tranh
+competence | n | năng lực
+competition | n | sự cạnh tranh; cuộc thi
+complete | v/adj | hoàn thành; đầy đủ
+completely | adv | hoàn toàn
+complex | adj | phức tạp
+complicated | adj | phức tạp
+comprehensive | adj | toàn diện
+compulsion | n | sự ép buộc
+compulsory | adj | bắt buộc
+concern | n/v | mối lo ngại; liên quan, lo ngại
+concerning | prep | liên quan đến
+conclusion | n | kết luận (In conclusion: Tóm lại)
+concurrently | adv | đồng thời
+confidence | n | sự tự tin
+confident | adj | tự tin
+connection | n | sự kết nối, mối quan hệ
+connectivity | n | khả năng kết nối
+consequence | n | hậu quả
+consequently | adv | do đó, vì vậy
+consider | v | xem xét, cân nhắc
+considerable | adj | đáng kể
+consideration | n | sự cân nhắc
+consist | v | bao gồm (consist of)
+consistent | adj | bền bỉ, nhất quán
+consumer | n | người tiêu dùng
+contact | n | mối quan hệ, người liên hệ
+contemporary | adj | đương đại, hiện nay
+contend | v | cho rằng, khẳng định
+content | n | nội dung
+context | n | bối cảnh
+continue | v | tiếp tục
+continuous | adj | liên tục
+contrast | n | sự tương phản (by contrast: ngược lại)
+contribute | v | đóng góp, góp phần
+contribution | n | sự đóng góp
+convenience | n | sự tiện lợi
+convenient | adj | tiện lợi
+conviction | n | niềm tin vững chắc
+convincing | adj | thuyết phục
+convincingly | adv | một cách thuyết phục
+cook | v | nấu ăn
+cooperate | v | hợp tác
+cooperation | n | sự hợp tác
+coordinated | adj | có phối hợp
+corporation | n | tập đoàn, doanh nghiệp
+cost | n/v | chi phí; tốn
+could | modal | có thể (quá khứ/khả năng)
+counter | v | chống lại, đối phó
+country | n | quốc gia
+course | n | khóa học, ngành học
+cover | v | chi trả, bao phủ
+create | v | tạo ra
+creative | adj | sáng tạo
+credible | adj | đáng tin
+credit | n | tín chỉ
+criteria | n | các tiêu chí (số nhiều của criterion)
+critical | adj | quan trọng; phê phán
+crucial | adj | cực kỳ quan trọng
+culinary | adj | (thuộc) ẩm thực
+cultural | adj | (thuộc) văn hóa
+culture | n | văn hóa
+current | adj | hiện tại
+customer | n | khách hàng
+custom | n | phong tục
+daily | adj | hằng ngày
+damage | n/v | thiệt hại; gây hại
+dangerous | adj | nguy hiểm
+day | n | ngày
+deal | v | giải quyết (deal with)
+debate | n | cuộc tranh luận
+debt | n | nợ
+decision | n | quyết định
+decision-making | n | việc ra quyết định
+decisive | adj | quyết định, quyết liệt
+decline | v | giảm sút
+deep | adj | sâu
+degree | n | bằng cấp; mức độ
+delay | v | trì hoãn, làm chậm
+deliberate | adj | có chủ đích
+demanding | adj | đòi hỏi cao
+demographic | n | nhóm dân cư
+demonstrate | v | chứng minh, cho thấy
+dependable | adj | ổn định, đáng tin cậy
+dependant | n | người phụ thuộc (con cái, người thân)
+dependence | n | sự phụ thuộc
+dependent | adj | phụ thuộc
+depend | v | phụ thuộc (depend on)
+design | v | thiết kế
+despite | prep | bất chấp, mặc dù
+detail | n | chi tiết
+deterrent | n | biện pháp răn đe
+develop | v | phát triển
+development | n | sự phát triển
+diet | n | chế độ ăn
+different | adj | khác nhau
+difficult | adj | khó
+difficulty | n | khó khăn
+digital | adj | kỹ thuật số
+diminished | adj | bị suy giảm
+disadvantage | n | bất lợi
+disagree | v | không đồng ý
+discomfort | n | sự khó chịu
+discuss | v | thảo luận
+discussion | n | cuộc thảo luận
+dish | n | món ăn
+dismiss | v | gạt bỏ, xem nhẹ
+disparity | n | sự chênh lệch
+disrupt | v | phá vỡ, gây gián đoạn
+distinct | adj | rõ rệt
+distraction | n | sự xao nhãng
+divide | v | chia
+divided | adj | bị chia rẽ (opinions are divided: ý kiến trái chiều)
+do | v | làm
+documentary | n | phim tài liệu
+done | v | (quá khứ phân từ của do) được làm
+drawback | n | bất lợi, hạn chế
+drive | v | thúc đẩy; lái xe
+driven | v | (quá khứ phân từ của drive) được thúc đẩy
+due | adj | do (due to: do, vì)
+during | prep | trong suốt
+duty | n | nhiệm vụ, bổn phận
+dwarf | v | làm lu mờ, lấn át
+each | det | mỗi
+early | adj/adv | sớm
+earn | v | kiếm (tiền)
+earnings | n | thu nhập
+easily | adv | dễ dàng
+eat | v | ăn
+eco-friendly | adj | thân thiện với môi trường
+economic | adj | (thuộc) kinh tế
+edit | v | biên tập, chỉnh sửa
+education | n | giáo dục
+educational | adj | (thuộc) giáo dục
+effect | n | tác động, ảnh hưởng
+effective | adj | hiệu quả
+effectively | adv | một cách hiệu quả
+efficiency | n | hiệu suất, hiệu quả
+efficiently | adv | một cách hiệu quả
+effort | n | nỗ lực
+either | det | một trong hai
+eliminate | v | loại bỏ
+else | adv | khác
+emerge | v | nổi lên, xuất hiện
+emergence | n | sự xuất hiện
+emergency | n | khẩn cấp (emergency fund: quỹ dự phòng)
+emphasis | n | sự nhấn mạnh
+empirical | adj | thực nghiệm
+employ | v | thuê, tuyển dụng
+employed | adj | có việc làm
+employee | n | nhân viên
+employer | n | người sử dụng lao động
+employment | n | việc làm
+enact | v | ban hành (luật)
+encourage | v | khuyến khích
+encouragement | n | sự khích lệ
+endure | v | chịu đựng
+enforce | v | thực thi
+enforcement | n | sự thực thi
+engineer | n | kỹ sư
+engineering | n | kỹ thuật
+enhanced | adj | được nâng cao
+enjoy | v | tận hưởng, thưởng thức
+enrol | v | nhập học, ghi danh
+enroll | v | nhập học, ghi danh (Anh – Mỹ)
+enrollment | n | việc nhập học
+ensure | v | bảo đảm
+enter | v | bước vào
+entirely | adv | hoàn toàn
+entrepreneur | n | doanh nhân khởi nghiệp
+entry-level | adj | cấp đầu vào, mới vào nghề
+environment | n | môi trường
+environmental | adj | (thuộc) môi trường
+equally | adv | như nhau, không kém
+equate | v | đánh đồng
+equip | v | trang bị
+equitable | adj | công bằng
+equity | n | sự công bằng
+era | n | kỷ nguyên
+eradicate | v | xóa bỏ
+escalation | n | sự leo thang, gia tăng
+especially | adv | đặc biệt là
+essay | n | bài luận
+essential | adj | thiết yếu
+evaluate | v | đánh giá
+even | adv | thậm chí
+evening | n | buổi tối
+every | det | mỗi, mọi
+everyone | pron | mọi người
+evidence | n | bằng chứng
+exacerbate | v | làm trầm trọng thêm
+examination | n | kỳ thi
+examine | v | xem xét
+example | n | ví dụ
+excellent | adj | xuất sắc
+excessive | adj | quá mức
+exercise | n/v | tập thể dục; bài tập
+exhausting | adj | mệt nhọc, kiệt sức
+existing | adj | hiện có
+expand | v | mở rộng
+expansion | n | sự mở rộng
+expectation | n | kỳ vọng, yêu cầu
+expected | adj | được mong đợi
+expense | n | chi phí
+expensive | adj | đắt
+experience | n/v | kinh nghiệm, trải nghiệm; trải qua
+experienced | adj | có kinh nghiệm
+explain | v | giải thích
+explanation | n | lời giải thích
+extensive | adj | rộng lớn
+extent | n | mức độ (to a certain extent: ở mức độ nhất định)
+face | v | đối mặt
+face-to-face | adj | trực tiếp, mặt đối mặt
+fact | n | sự thật, thực tế
+factor | n | yếu tố
+factory | n | nhà máy
+fail | v | thất bại, không làm được
+familiar | adj | quen thuộc
+family | n | gia đình
+famous | adj | nổi tiếng
+far | adv | xa; nhiều (far more: hơn nhiều)
+far-reaching | adj | sâu rộng
+fast | adj | nhanh (fast food: thức ăn nhanh)
+favour | v | ủng hộ, ưa chuộng
+feedback | n | phản hồi
+feel | v | cảm thấy
+feeling | n | cảm xúc
+fee | n | học phí, phí
+festival | n | lễ hội
+fewer | det | ít hơn
+field | n | lĩnh vực
+finance | v | chi trả, tài trợ
+financial | adj | (thuộc) tài chính
+find | v | tìm thấy, thấy rằng
+finish | v | hoàn thành
+firmly | adv | chắc chắn, kiên định
+first | adj | thứ nhất
+firstly | adv | thứ nhất, trước hết
+flexibility | n | sự linh hoạt
+flight | n | chuyến bay
+flourish | v | phát triển mạnh
+focus | n/v | trọng tâm; tập trung
+follow | v | làm theo, theo sau
+food | n | thức ăn
+for | prep | cho, vì, trong
+force | v | ép buộc
+foreign | adj | nước ngoài
+foremost | adv | trước hết (first and foremost)
+formal | adj | chính thức, trang trọng
+formidable | adj | ghê gớm, lớn
+form | v | hình thành
+forum | n | diễn đàn
+foster | v | thúc đẩy, nuôi dưỡng
+foundation | n | nền móng
+framework | n | khuôn khổ
+free | adj | rảnh, miễn phí (free time: thời gian rảnh)
+freedom | n | sự tự do
+frequently | adv | thường xuyên
+from | prep | từ
+fuel | v | thúc đẩy (nghĩa bóng)
+fully | adv | hoàn toàn
+fund | n | quỹ
+fundamental | adj | cơ bản
+fundamentally | adv | về cơ bản
+further | adj/adv | thêm, hơn nữa
+furthermore | adv | hơn nữa
+future | n/adj | tương lai
+gain | v/n | đạt được; lợi ích
+general | adj | chung, phổ thông
+generally | adv | nhìn chung
+generation | n | thế hệ
+genuine | adj | thật sự
+get | v | có được, trở nên
+give | v | đưa, cho
+given | v | (quá khứ phân từ của give) được đưa ra
+global | adj | toàn cầu
+globalized | adj | được toàn cầu hóa
+goal | n | mục tiêu
+go | v | đi
+good | adj | tốt
+governance | n | sự quản trị
+governmental | adj | (thuộc) chính phủ
+government | n | chính phủ
+gradually | adv | dần dần
+graduate | n | người tốt nghiệp
+great | adj | lớn (greater: lớn hơn)
+group | n | nhóm
+grow | v | tăng lên, phát triển
+growing | adj | ngày càng tăng
+growth | n | sự tăng trưởng
+guarantee | v | bảo đảm
+guidance | n | sự hướng dẫn
+habit | n | thói quen
+hand | n | tay (on the one hand: một mặt)
+handle | v | xử lý
+hard | adj/adv | khó; chăm chỉ
+hard-working | adj | chăm chỉ
+harm | v | gây hại
+harmful | adj | có hại
+harmony | n | sự hài hòa
+has | v | có (số ít)
+have | v | có
+he | pron | anh ấy, cậu ấy
+health | n | sức khỏe
+healthcare | n | chăm sóc sức khỏe, y tế
+healthy | adj | lành mạnh
+heavy | adj | nặng
+help | v/n | giúp; sự giúp đỡ
+her | pron | cô ấy, của cô ấy
+here | adv | ở đây
+heritage | n | di sản
+high | adj | cao
+highlight | v | làm nổi bật
+highly | adv | rất, cao
+hinder | v | cản trở
+his | det | của anh ấy
+historical | adj | (thuộc) lịch sử
+home | n | nhà
+home-cooked | adj | nấu tại nhà
+hospital | n | bệnh viện
+hour | n | giờ
+household | n | hộ gia đình
+how | adv | như thế nào
+however | adv | tuy nhiên
+human | n/adj | con người
+humanity | n | nhân loại
+hundred | n | trăm (hundreds of: hàng trăm)
+i | pron | tôi
+idea | n | ý tưởng
+identify | v | xác định
+if | conj | nếu
+illustrate | v | minh họa
+image | n | hình ảnh
+immediate | adj | ngay lập tức, trước mắt
+immediately | adv | ngay lập tức
+impact | n | tác động
+imperative | adj | cấp thiết, bắt buộc
+implement | v | thực hiện, triển khai
+importance | n | tầm quan trọng
+important | adj | quan trọng
+importantly | adv | quan trọng là (more importantly: quan trọng hơn)
+impose | v | áp đặt (impose fines: phạt)
+improve | v | cải thiện
+improvement | n | sự cải thiện
+in | prep | trong, ở
+inaccessible | adj | không thể tiếp cận
+inaccurate | adj | không chính xác
+include | v | bao gồm
+income | n | thu nhập
+incomplete | adj | không đầy đủ
+increase | v/n | tăng; sự gia tăng
+increasingly | adv | ngày càng
+independence | n | sự độc lập
+independently | adv | một cách độc lập
+indicator | n | chỉ báo, thước đo
+individual | n/adj | cá nhân
+inevitably | adv | chắc chắn, không tránh khỏi
+inexperienced | adj | thiếu kinh nghiệm
+influence | v/n | ảnh hưởng
+informal | adj | không chính thức
+information | n | thông tin
+infrastructure | n | cơ sở hạ tầng
+initial | adj | ban đầu
+initially | adv | lúc đầu
+initiative | n | sáng kiến
+injure | v | làm bị thương
+innovation | n | sự đổi mới
+inquiry | n | câu hỏi, sự tìm hiểu
+inspect | v | kiểm tra
+instance | n | trường hợp (for instance: chẳng hạn)
+instead | adv | thay vào đó (instead of: thay vì)
+institution | n | tổ chức, cơ sở (giáo dục)
+institutional | adj | (thuộc) tổ chức, cơ quan
+insurmountable | adj | không thể vượt qua
+integration | n | sự hội nhập
+intelligently | adv | một cách khôn ngoan
+interact | v | tương tác
+interest | n | sự quan tâm, hứng thú
+international | adj | quốc tế
+internet | n | Internet
+internship | n | kỳ thực tập
+interpersonal | adj | giữa các cá nhân
+into | prep | vào trong
+introduce | v | giới thiệu, đưa vào
+invest | v | đầu tư
+investment | n | sự đầu tư
+involve | v | liên quan, có sự tham gia
+is | v | là (số ít)
+isolation | n | sự cô lập
+issue | n | vấn đề
+it | pron | nó
+its | det | của nó
+japan | n | Nhật Bản
+japanese | adj | (thuộc) Nhật Bản
+job | n | công việc
+join | v | tham gia
+junior | adj | cấp dưới, mới vào nghề
+justification | n | lý lẽ biện minh
+justify | v | biện minh, chứng minh là hợp lý
+keep | v | giữ, tiếp tục
+key | adj | then chốt
+knowledge | n | kiến thức
+lack | v/n | thiếu; sự thiếu hụt
+large | adj | lớn
+last-minute | adj | sát giờ, phút chót
+lasting | adj | lâu dài
+later | adj/adv | sau này
+latter | n | cái sau, phía sau (the latter)
+launch | v | phát động
+lay | v | đặt (lay a foundation: đặt nền móng)
+lead | v | dẫn đến (lead to); dẫn dắt
+leader | n | người lãnh đạo
+leadership | n | khả năng lãnh đạo
+learn | v | học
+learner | n | người học
+learning | n | việc học
+leave | v | rời đi, để lại
+leaver | n | người rời (school leaver: học sinh mới ra trường)
+left | v | (quá khứ của leave) để lại; left unregulated: bị bỏ mặc không quản lý
+legal | adj | (thuộc) pháp lý
+legislative | adj | (thuộc) lập pháp
+leisure | n | thời gian nghỉ ngơi
+level | n | mức, cấp độ
+life | n | cuộc sống
+lifestyle | n | lối sống
+likely | adj | có khả năng
+limit | v/n | hạn chế; giới hạn
+limited | adj | hạn chế
+link | v | liên kết
+list | n | danh sách
+literacy | n | khả năng đọc viết; năng lực (digital literacy: năng lực số)
+little | det | ít
+live | v | sống
+lives | n | cuộc sống (số nhiều của life)
+living | n/adj | sinh hoạt (living costs: chi phí sinh hoạt)
+local | adj | địa phương
+loneliness | n | sự cô đơn
+long | adj | dài
+long-term | adj | dài hạn
+look | v | nhìn
+lose | v | mất
+loss | n | sự mất mát
+low | adj | thấp
+lunch | n | bữa trưa
+machine | n | máy móc
+made | v | (quá khứ của make) được làm
+main | adj | chính
+mainly | adv | chủ yếu
+maintain | v | duy trì; giữ quan điểm
+major | adj | lớn, chính
+make | v | làm, khiến
+maker | n | nhà sản xuất (policy makers: nhà hoạch định chính sách)
+manage | v | quản lý
+manageable | adj | có thể kiểm soát
+management | n | sự quản lý
+manufacturer | n | nhà sản xuất
+manufacturing | n | ngành sản xuất
+many | det | nhiều
+market | n | thị trường
+match | v | phù hợp
+matter | v | có ý nghĩa, quan trọng
+may | modal | có thể
+meal | n | bữa ăn
+mean | v | có nghĩa là
+means | n | phương tiện, cách
+measure | n | biện pháp; thước đo
+media | n | truyền thông
+medicine | n | y khoa
+member | n | thành viên
+mental | adj | (thuộc) tinh thần
+mention | v | đề cập
+mentor | n | người cố vấn
+mentoring | n | việc kèm cặp, cố vấn
+merit | n | ưu điểm
+message | n | tin nhắn
+minor | adj | nhỏ, không đáng kể
+minute | n | phút
+mislead | v | gây hiểu lầm (misled: bị hiểu lầm)
+misled | v | (quá khứ phân từ của mislead) bị dẫn dắt sai
+mistake | n | lỗi, sai lầm
+misunderstand | v | hiểu sai
+mitigate | v | giảm nhẹ
+modern | adj | hiện đại
+modest | adj | khiêm tốn, vừa phải
+modify | v | thay đổi, điều chỉnh
+money | n | tiền
+more | det/adv | nhiều hơn, hơn
+moreover | adv | hơn nữa
+most | det | hầu hết, nhất
+motivate | v | thúc đẩy, tạo động lực
+motivation | n | động lực
+move | v | di chuyển, chuyển
+much | det | nhiều
+multi-faceted | adj | đa chiều, nhiều mặt
+multifaceted | adj | nhiều mặt
+multiple | adj | nhiều
+must | modal | phải
+mutual | adj | lẫn nhau
+my | det | của tôi
+narrow | adj | hẹp
+nationally | adv | trên toàn quốc
+navigate | v | xoay xở, định hướng
+nearby | adj | gần đó
+necessary | adj | cần thiết
+need | v/n | cần; nhu cầu
+negative | adj | tiêu cực
+neglect | n/v | sự bỏ qua; xem nhẹ
+network | n | mạng lưới
+nevertheless | adv | tuy nhiên
+new | adj | mới
+no | det | không
+not | adv | không
+noteworthy | adj | đáng chú ý
+now | adv | bây giờ
+nuclear | adj | hạt nhân
+number | n | số lượng
+nursing | n | điều dưỡng
+nutritional | adj | (thuộc) dinh dưỡng
+observe | v | quan sát
+obstacle | n | trở ngại
+occupation | n | nghề nghiệp
+of | prep | của
+offer | v | cung cấp, mang lại
+office | n | văn phòng
+often | adv | thường
+on | prep | trên, về
+once | adv | đã từng, một lần
+one | num | một
+online | adj/adv | trực tuyến
+only | adv | chỉ
+open | v | mở ra
+operational | adj | (thuộc) vận hành
+operation | n | ca phẫu thuật; hoạt động
+opinion | n | ý kiến
+opportunity | n | cơ hội
+opposing | adj | đối lập
+opposite | adj | trái ngược
+opt | v | chọn (opt to + V / opt for)
+optimize | v | tối ưu hóa
+optional | adj | không bắt buộc
+option | n | lựa chọn
+or | conj | hoặc
+order | v/n | ra lệnh; gọi món; thứ tự (in order to: để)
+ordinary | adj | bình thường
+organisation | n | tổ chức
+organise | v | tổ chức, sắp xếp
+origin | n | nguồn gốc
+original | adj | ban đầu, gốc
+other | det | khác
+otherwise | adv | nếu không thì
+ought | modal | nên (ought to)
+our | det | của chúng ta
+out | adv | ra ngoài
+outcome | n | kết quả
+outlet | n | cơ quan (media outlets: cơ quan truyền thông)
+output | n | sản lượng (research output: số công bố nghiên cứu)
+outweigh | v | lớn hơn, nặng ký hơn
+over | prep | qua, hơn
+overall | adj/adv | tổng thể
+overcome | v | vượt qua
+overlook | v | bỏ qua, xem nhẹ
+overly | adv | quá mức
+overwhelmingly | adv | áp đảo
+own | adj | riêng
+paid | adj | có lương (paid working hours: giờ làm có lương)
+paper | n | bài báo khoa học
+paraphrase | v/n | diễn đạt lại
+parent | n | cha mẹ
+part | n | phần (take part in: tham gia)
+part-time | adj | bán thời gian
+participate | v | tham gia
+participation | n | sự tham gia
+particularly | adv | đặc biệt là
+partly | adv | một phần
+pass | v | trôi qua
+past | n | quá khứ
+path | n | con đường, lộ trình
+pathway | n | lộ trình
+pay | v | trả tiền
+peer | n | bạn đồng trang lứa
+penalty | n | hình phạt
+people | n | mọi người, con người
+perform | v | thực hiện
+performance | n | kết quả, hiệu suất
+period | n | khoảng thời gian
+permissive | adj | dễ dãi
+permit | v | cho phép
+person | n | người
+personal | adj | cá nhân
+perspective | n | góc nhìn, quan điểm
+phenomenon | n | hiện tượng
+physical | adj | (thuộc) thể chất, vật lý
+picture | n | bức tranh
+place | n/v | nơi; đặt
+plan | n/v | kế hoạch; lập kế hoạch
+planning | n | việc lập kế hoạch
+plant | v/n | trồng; nhà máy (power plant)
+platform | n | nền tảng
+play | v | đóng (vai trò), chơi
+point | n | điểm, luận điểm
+policy | n | chính sách
+political | adj | (thuộc) chính trị
+pool | n | nguồn (talent pool: nguồn nhân tài)
+pose | v | gây ra (pose a threat)
+position | n | vị trí; quan điểm
+positive | adj | tích cực
+possibility | n | khả năng
+post | n | bài đăng
+potential | adj/n | tiềm năng
+power | n | sức mạnh (power plant: nhà máy điện)
+powerful | adj | mạnh mẽ
+practical | adj | thực tế, thiết thực
+practice | n | hoạt động, thực tiễn
+practise | v | luyện tập
+pragmatic | adj | thực dụng, thực tế
+predominantly | adv | chủ yếu
+preference | n | sở thích
+prefer | v | thích hơn
+preparation | n | sự chuẩn bị
+prepare | v | chuẩn bị
+presence | n | sự hiện diện
+present | v | trình bày, đặt ra
+preservation | n | sự bảo tồn
+preserve | v | bảo tồn
+pressing | adj | cấp bách
+pressure | n | áp lực
+prestige | n | uy tín, danh tiếng
+price | n | giá
+pride | n | niềm tự hào
+primary | adj | chính, chủ yếu
+principle | n | nguyên tắc
+prioritize | v | ưu tiên
+private | adj | tư nhân, riêng
+proactive | adj | chủ động
+problem | n | vấn đề
+problem-solving | n | giải quyết vấn đề
+procedure | n | quy trình
+process | n | quá trình
+produce | v | tạo ra
+product | n | sản phẩm
+productivity | n | năng suất
+profession | n | nghề nghiệp (chuyên môn)
+professional | adj | (thuộc) nghề nghiệp, chuyên môn
+profitable | adj | có lãi
+program | v | lập trình
+programme | n | chương trình
+progress | n | sự tiến bộ
+progression | n | sự thăng tiến
+project | n | dự án
+prominent | adj | nổi bật
+promote | v | thúc đẩy, quảng bá
+promotion | n | sự thăng chức
+proper | adj | phù hợp, đúng đắn
+proponent | n | người ủng hộ
+propose | v | đề xuất
+prospect | n | triển vọng
+prosperous | adj | thịnh vượng
+protect | v | bảo vệ
+protection | n | sự bảo vệ
+prove | v | chứng minh
+provide | v | cung cấp
+provided | conj | với điều kiện là (provided that)
+psychological | adj | (thuộc) tâm lý
+public | n/adj | công chúng; công cộng
+publish | v | xuất bản, công bố
+qualification | n | bằng cấp
+qualify | v | đủ điều kiện
+quality | n | chất lượng
+question | n | câu hỏi
+quick | adj | nhanh
+quickly | adv | nhanh chóng
+raise | v | nâng cao (raise awareness)
+range | n | loạt, phạm vi
+rank | v | xếp hạng
+ranking | n | bảng xếp hạng
+rapid | adj | nhanh chóng
+rarely | adv | hiếm khi
+rather | adv | thay vì (rather than), khá
+reach | v | đạt tới
+read | v | đọc
+real | adj | thực
+realistic | adj | thực tế
+reason | n | lý do
+reasonable | adj | hợp lý
+receive | v | nhận
+recent | adj | gần đây
+reckless | adj | liều lĩnh
+recognised | adj | được công nhận
+recognize | v | nhận ra, công nhận
+recruit | n/v | nhân viên mới; tuyển dụng
+reduce | v | giảm
+reduction | n | sự giảm
+reflect | v | phản ánh
+regarding | prep | về, liên quan đến
+region | n | vùng
+regular | adj | thường xuyên, định kỳ
+regularly | adv | thường xuyên
+regulation | n | quy định
+regulatory | adj | (thuộc) quản lý, quy định
+relate | v | liên quan (related to)
+relationship | n | mối quan hệ
+relative | n | người thân
+relevant | adj | liên quan, phù hợp
+reliable | adj | đáng tin cậy
+relocate | v | chuyển nơi ở
+rely | v | dựa vào (rely on)
+remain | v | vẫn, duy trì
+remote | adj | từ xa (remote work: làm việc từ xa)
+remove | v | loại bỏ
+rent | n | tiền thuê nhà
+repetitive | adj | lặp đi lặp lại
+replace | v | thay thế
+reproduce | v | tái tạo
+reputation | n | danh tiếng
+require | v | yêu cầu, đòi hỏi
+requirement | n | yêu cầu
+research | n/v | nghiên cứu
+resentment | n | sự bất mãn
+reshape | v | định hình lại
+resident | n | cư dân
+resource | n | nguồn lực
+respect | v | tôn trọng
+respected | adj | được kính trọng, có uy tín
+response | n | phản ứng
+responsibility | n | trách nhiệm
+responsibly | adv | một cách có trách nhiệm
+rest | n/v | sự nghỉ ngơi; nghỉ ngơi
+restate | v | nhắc lại
+restaurant | n | nhà hàng
+restrict | v | hạn chế
+result | n/v | kết quả; dẫn đến (result in)
+reward | n | phần thưởng
+right | n | quyền
+rigorous | adj | nghiêm ngặt
+rise | n | sự gia tăng
+risk | n | rủi ro
+risk-taking | n | việc chấp nhận rủi ro
+rival | adj/n | đối thủ
+robot | n | robot, người máy
+robotic | adj | (thuộc) robot
+robotics | n | ngành robot
+robust | adj | vững chắc
+role | n | vai trò
+root | n | gốc (root causes: nguyên nhân gốc rễ)
+route | n | con đường, lộ trình
+routine | n/adj | thói quen hằng ngày; thường lệ
+safe | adj | an toàn
+safety | n | sự an toàn
+salary | n | lương
+same | adj | giống nhau
+save | v | tiết kiệm
+saving | n | khoản tiết kiệm
+scale | n | quy mô
+schedule | n | lịch trình
+scholarship | n | học bổng
+school | n | trường học
+search | v | tìm kiếm
+second | adj | thứ hai
+secondly | adv | thứ hai
+section | n | bộ phận, phần
+secure | adj/v | ổn định; có được
+security | n | sự an toàn, ổn định
+see | v | nhìn, coi là
+select | v | chọn lọc
+self-awareness | n | sự tự nhận thức
+self-discipline | n | tính tự giác
+sell | v | bán
+sense | n | cảm giác
+serious | adj | nghiêm trọng
+serve | v | phục vụ, đóng vai trò
+session | n | buổi
+set | v | đặt ra (set goals)
+several | det | một số
+severe | adj | nghiêm trọng, nặng
+severely | adv | nghiêm trọng
+shallow | adj | nông cạn, hời hợt
+share | v | chia sẻ
+she | pron | cô ấy
+shift | n | sự chuyển dịch
+short | adj | ngắn
+short-term | adj | ngắn hạn
+shortcoming | n | thiếu sót
+shortlist | v | lập danh sách rút gọn
+should | modal | nên
+show | v | cho thấy
+side | n | phía, mặt
+signature | n | chữ ký
+significant | adj | quan trọng, đáng kể
+significantly | adv | đáng kể
+similar | adj | tương tự
+similarly | adv | tương tự
+simple | adj | đơn giản
+simplify | v | đơn giản hóa
+simply | adv | đơn giản là
+single | adj | duy nhất, một
+situation | n | tình huống
+skilled | adj | có tay nghề
+skill | n | kỹ năng
+sleep | n/v | giấc ngủ; ngủ
+small | adj | nhỏ
+smartphone | n | điện thoại thông minh
+so | conj | vì vậy
+social | adj | (thuộc) xã hội
+societal | adj | (thuộc) xã hội
+society | n | xã hội
+socio-economic | adj | kinh tế – xã hội
+solution | n | giải pháp
+some | det | một số
+someone | pron | ai đó
+something | pron | điều gì đó
+soon | adv | sớm (sooner: sớm hơn)
+spark | v | gây ra, khơi mào
+special | adj | đặc biệt
+specialised | adj | chuyên môn
+specific | adj | cụ thể
+spend | v | dành, tiêu (tiền/thời gian)
+spent | v | (quá khứ của spend) đã dành/tiêu
+sphere | n | lĩnh vực
+spread | n/v | sự lan rộng; lan rộng
+stability | n | sự ổn định
+stable | adj | ổn định
+staff | n | nhân viên
+stakeholder | n | bên liên quan
+stance | n | lập trường
+standard | n | tiêu chuẩn, mức
+start | v | bắt đầu
+statement | n | nhận định, câu phát biểu
+stem | v | bắt nguồn (stem from)
+still | adv | vẫn
+straight | adv | ngay (straight after: ngay sau)
+strain | n/v | sự căng thẳng; gây căng thẳng
+strategic | adj | chiến lược
+strategy | n | chiến lược
+street-food | n | đồ ăn đường phố
+strengthen | v | củng cố
+strength | n | điểm mạnh
+stress | n | căng thẳng
+stressed | adj | căng thẳng
+strict | adj | nghiêm ngặt
+strong | adj | mạnh
+strongly | adv | mạnh mẽ
+structured | adj | có cấu trúc
+struggle | v | gặp khó khăn
+student | n | sinh viên, học sinh
+study | v/n | học; nghiên cứu
+subject | n | chủ đề, môn học
+substantial | adj | đáng kể
+success | n | thành công
+successfully | adv | thành công
+such | det | như vậy (such as: chẳng hạn như)
+suggest | v | gợi ý, cho thấy
+suitable | adj | phù hợp
+suit | v | phù hợp với
+sum | v | tóm tắt (to sum up: tóm lại)
+summary | n | bản tóm tắt
+supervision | n | sự giám sát
+support | v/n | hỗ trợ, ủng hộ; sự hỗ trợ
+supporter | n | người ủng hộ
+supportive | adj | mang tính hỗ trợ
+surgeon | n | bác sĩ phẫu thuật
+surrounding | prep | xoay quanh
+survey | n | khảo sát
+sustainable | adj | bền vững
+sustained | adj | lâu dài, liên tục
+systemic | adj | mang tính hệ thống
+take | v | lấy, thực hiện (take part: tham gia)
+taken | v | (quá khứ phân từ của take)
+talent | n | tài năng
+talk | v | nói chuyện
+task | n | nhiệm vụ
+tax | n | thuế
+teach | v | dạy
+teacher | n | giáo viên
+teaching | n | việc giảng dạy
+team | n | nhóm
+technical | adj | kỹ thuật
+technological | adj | (thuộc) công nghệ
+technology | n | công nghệ
+television | n | tivi, truyền hình
+temporary | adj | tạm thời
+term | n | kỳ hạn; thuật ngữ (in terms of: về mặt)
+test | v | thử nghiệm
+than | conj | hơn
+that | det/conj | đó, rằng
+the | art | (mạo từ xác định)
+their | det | của họ
+them | pron | họ, chúng
+themselves | pron | chính họ
+then | adv | sau đó
+there | adv | ở đó (there is/are: có)
+thereby | adv | qua đó
+therefore | adv | vì vậy
+these | det | những... này
+they | pron | họ
+thing | n | điều, thứ
+think | v | nghĩ
+this | det | này
+though | conj | mặc dù (even though)
+thoughtful | adj | chu đáo, thận trọng
+threat | n | mối đe dọa
+threaten | v | đe dọa
+through | prep | qua, thông qua
+time | n | thời gian
+tired | adj | mệt
+to | prep | đến, để
+today | adv | hôm nay
+together | adv | cùng nhau
+top | adj | hàng đầu
+topic | n | chủ đề
+towards | prep | hướng tới
+town | n | thị trấn
+traditional | adj | truyền thống
+tradition | n | truyền thống
+training | n | sự đào tạo
+transferable | adj | có thể chuyển giao (transferable skills: kỹ năng dùng được ở nhiều việc)
+transformative | adj | mang tính chuyển đổi
+transport | n | giao thông, phương tiện đi lại
+travel | v | đi lại, du lịch
+travelling | n | việc đi du lịch, đi lại
+treat | v | đối xử, coi như
+tree | n | cây
+trend | n | xu hướng
+true | adj | đúng
+trust | n | sự tin tưởng
+tuition | n | học phí (tuition fees)
+turn | v | biến (turn into); chuyển (turning to)
+two | num | hai
+unavailable | adj | không có sẵn
+uncertain | adj | không chắc chắn
+uncertainty | n | sự bất định
+uncomfortable | adj | không thoải mái
+undeniable | adj | không thể phủ nhận
+underdeveloped | adj | kém phát triển
+underlying | adj | cơ bản, sâu xa
+understand | v | hiểu
+understandable | adj | có thể hiểu được
+understanding | n | sự hiểu biết
+unemployment | n | thất nghiệp
+unfamiliar | adj | xa lạ
+university | n | trường đại học
+unlikely | adj | không có khả năng
+unnecessary | adj | không cần thiết
+unparalleled | adj | chưa từng có
+unregulated | adj | không được quản lý
+unsuitable | adj | không phù hợp
+up | adv | lên (open up: mở ra)
+urgently | adv | khẩn cấp
+us | pron | chúng ta
+use | v/n | sử dụng; việc sử dụng
+useful | adj | hữu ích
+usually | adv | thường
+valid | adj | hợp lý, có cơ sở
+valuable | adj | có giá trị
+value | n | giá trị
+vehicle | n | phương tiện, xe
+vendor | n | người bán hàng
+venture | n | dự án kinh doanh
+very | adv | rất
+video | n | video
+vietnamese | adj | (thuộc) Việt Nam
+view | n | quan điểm
+viewer | n | người xem
+viewpoint | n | quan điểm
+violator | n | người vi phạm
+visit | v | thăm, đến
+vlog | n | video nhật ký (vlog)
+voice | n | giọng nói
+voluntary | adj | tự nguyện
+volunteer | v | tình nguyện
+vulnerable | adj | dễ bị tổn thương
+wage | n | tiền công
+want | v | muốn
+warrant | v | đáng được, cần được
+watch | v | xem
+way | n | cách
+we | pron | chúng ta
+weak | adj | yếu
+weaken | v | làm suy yếu
+weakness | n | điểm yếu
+weekend | n | cuối tuần
+weekly | adj | hằng tuần
+welfare | n | phúc lợi
+well | adv | tốt
+well-being | n | sức khỏe, hạnh phúc
+well-known | adj | nổi tiếng
+well-paid | adj | lương cao
+well-planned | adj | được lên kế hoạch kỹ
+well-run | adj | được quản lý tốt
+were | v | là (quá khứ số nhiều)
+western | adj | (thuộc) phương Tây
+what | pron | cái gì
+when | conj | khi
+where | adv | nơi mà
+whereas | conj | trong khi
+wherever | conj | bất cứ nơi nào
+whether | conj | liệu có... hay không
+which | pron | cái mà, điều mà
+while | conj | trong khi, mặc dù
+who | pron | người mà, ai
+whole | adj | toàn bộ (as a whole: nói chung)
+why | adv | tại sao
+wide | adj | rộng
+widely | adv | rộng rãi
+widen | v | mở rộng
+widespread | adj | lan rộng
+will | modal | sẽ
+win | v | giành, thắng
+with | prep | với
+within | prep | trong vòng
+without | prep | không có
+word | n | từ
+work | n/v | công việc; làm việc
+work-life | adj | công việc – cuộc sống (work-life balance)
+worker | n | người lao động
+workload | n | khối lượng công việc
+workplace | n | nơi làm việc
+world | n | thế giới
+worried | adj | lo lắng
+would | modal | sẽ (giả định)
+write | v | viết
+written | adj | bằng văn bản
+year | n | năm
+yet | conj | nhưng, tuy vậy
+yield | v | mang lại
+you | pron | bạn
+young | adj | trẻ
+your | det | của bạn
+youtube | n | YouTube

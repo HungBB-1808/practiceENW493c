@@ -1,0 +1,6 @@
+# Cấu hình riêng của máy
+.claude/
+__pycache__/
+*.pyc
+# File tạm khi tạo dữ liệu (tạo lại được bằng tools/parse.py)
+tools/out/*.txt

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ôn thi Writing ENW493c</title>
+<meta name="claude:search" content="Web app ôn và luyện thi môn Writing ENW493c: học 7 template essay có chỗ trống tô vàng và bản dịch từng câu, flashcard từ vựng lặp lại ngắt quãng, luyện nhận diện đề, tìm ý theo 12 khía cạnh, bài tập ngữ pháp và paraphrase, luyện viết có đồng hồ 60 phút và chấm bài theo checklist PEER. Giao diện tiếng Việt, nội dung tiếng Anh, sáng/tối, giống một cuốn sổ ôn thi có bút đánh dấu.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Literata:opsz,wght@7..72,400;7..72,600&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="app">
+  <header class="topbar">
+    <button type="button" id="menuBtn" aria-label="Mở menu điều hướng">☰</button>
+    <b id="topTitle">Ôn thi Writing ENW493c</b>
+    <button type="button" id="themeBtnTop" aria-label="Đổi chế độ sáng/tối">◐</button>
+  </header>
+  <nav class="side" id="side" aria-label="Điều hướng chính">
+    <div class="brand">ENW493c Writing<small>Ôn thi · 60 phút · PEER</small></div>
+    <div class="nav" id="nav"></div>
+    <div class="foot">
+      <button type="button" class="btn sm" id="themeBtn" aria-label="Đổi chế độ sáng/tối" style="background:transparent;color:#fff;border-color:rgba(255,255,255,.4)">Sáng / Tối</button>
+      <span id="aiState">AI: chưa bật</span>
+    </div>
+  </nav>
+  <main class="main" id="main" tabindex="-1">
+    <p>Đang tải dữ liệu ôn thi…</p>
+  </main>
+  <nav class="tabbar" id="tabbar" aria-label="Điều hướng nhanh"></nav>
+</div>
+<noscript>Ứng dụng cần JavaScript để chạy.</noscript>
+<script src="js/data.js"></script>
+<script src="js/core.js"></script>
+<script src="js/ai.js"></script>
+<script src="js/home.js"></script>
+<script src="js/templates.js"></script>
+<script src="js/vocab.js"></script>
+<script src="js/identify.js"></script>
+<script src="js/ideas.js"></script>
+<script src="js/grammar.js"></script>
+<script src="js/grader.js"></script>
+<script src="js/write.js"></script>
+<script src="js/history.js"></script>
+<script src="js/settings.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
