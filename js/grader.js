@@ -10,16 +10,22 @@
 const Grader = {
   /** Khung số từ từng đoạn (A3): bản dài và bản rút gọn. */
   FRAMES: {
-    long: { intro: [60, 80], body1: [160, 170], body2: [180, 190], conclusion: [50, 80] },
-    short: { intro: [50, 65], body1: [120, 135], body2: [130, 145], conclusion: [45, 60] }
+    long: { intro: [45, 70], body1: [160, 170], body2: [180, 190], conclusion: [45, 70] },
+    short: { intro: [45, 60], body1: [120, 135], body2: [130, 145], conclusion: [45, 55] }
   },
   PART_VI: { intro: 'Mở bài', body1: 'Body 1', body2: 'Body 2', conclusion: 'Kết bài' },
   RE: {
-    P: /\b(firstly|first of all|secondly|to begin with|furthermore|moreover|in addition|additionally|another (reason|advantage|benefit|drawback|disadvantage|problem|cause|solution|factor|way|point)|first and foremost|the (first|second) (reason|advantage|disadvantage|cause|problem|solution)|one (reason|advantage|benefit|cause|problem|solution|drawback))\b/gi,
-    E: /\b(this is because|this means that|this means|in other words|this can be explained|because|since this|the reason is)\b/gi,
-    X: /\b(for example|for instance|a clear example|a good example|such as|to illustrate)\b/gi,
-    R: /\b(as a result|consequently|therefore|thus|as a consequence|this leads to|this results in|which leads to|hence)\b/gi,
-    OPINION: /\b(i (strongly |firmly |would |generally )?(believe|think|argue|agree|disagree|feel|maintain|consider|support|prefer)|in my (view|opinion)|from my perspective|personally|more convincing|i am convinced|i am of the opinion|outweigh|outweighs|i (would )?side with|(greater|more significant|more important|stronger) than|a stronger (overall )?case|the latter|the former)\b/i
+    P: /\b(the first reason is that|a second reason is that|to start with|in addition|firstly|first of all|secondly|to begin with|furthermore|moreover|additionally|another (reason|advantage|benefit|drawback|disadvantage|problem|cause|solution|factor|way|point)|first and foremost|the (first|second) (reason|advantage|disadvantage|cause|problem|solution|factor)|a second (factor|cause|problem|advantage|disadvantage)|one (reason|advantage|benefit|cause|problem|solution|drawback))\b/gi,
+    E: /\b(the reasoning is simple|put another way|this matters because|what this means is that|this is because|this means that|this means|in other words|this can be explained|because(?! of)|since this|the reason is)\b/gi,
+    X: /\b(this can be seen when|a typical case is that|one illustration is that|another illustration is that|for example|for instance|a clear example|a good example|such as|to illustrate)\b/gi,
+    R: /\b(the outcome is that|in the end|because of this|therefore|over time|as a result|consequently|thus|as a consequence|this leads to|this results in|which leads to|hence)\b/gi,
+    OPINION: /\b(my own (position|view)|my position|i take a different position|i (strongly |firmly |would |generally )?(believe|think|argue|agree|disagree|feel|maintain|consider|support|prefer|reject)|in my (view|opinion)|from my perspective|personally|more convincing|i am convinced|i am of the opinion|outweigh|outweighs|i (would )?side with|(greater|more significant|more important|stronger) than|a stronger (overall )?case|the latter|the former)\b/i
+  },
+  /** Từ của các câu kết bài mẫu (Phần B) – coi là từ khung, không tính là ý mới. */
+  conclusionWords() {
+    if (Grader._cw) return Grader._cw;
+    const txt = D.templates.flatMap(t => t.parts.filter(p => p.id === 'conclusion').flatMap(p => p.paras.flatMap(q => q.sents.map(x => x.en)))).join(' ').replace(/\[[^\]]*\]/g, ' ');
+    return (Grader._cw = new Set(Text.content(txt)));
   },
   count(re, s) { return (String(s).match(new RegExp(re.source, 'gi')) || []).length; },
   frameKey(target) { return target && target[0] < 450 ? 'short' : 'long'; },
@@ -87,13 +93,13 @@ const Grader = {
       const copyOk = worst.ratio <= 0.5;
       add('copy', 'Mở bài paraphrase đề (không chép)', copyOk ? 8 : worst.ratio <= 0.7 ? 4 : 0, 8, `Chuỗi chép liên tiếp dài nhất từ đề: ${worst.run} từ (${Math.round(worst.ratio * 100)}% câu đề).${copyOk ? '' : ' Dùng 4 cách paraphrase ở Phần D.'}`, 'copy', 'intro');
       const TH = {
-        B1: /\b(partly|partially|to some extent|to a certain extent|while i (agree|accept)|although i agree|agree that .{0,60}(but|however))\b/i,
+        B1: /\b(only in part|in part|up to a point|partly|partially|to some extent|to a certain extent|while i (agree|accept)|although i agree|agree that .{0,60}(but|however))\b/i,
         B1b: /\b(completely|totally|strongly|fully|entirely|firmly)\s+(agree|disagree)\b|\bi (agree|disagree)\b/i,
-        B2: /\b(this essay will|i (believe|think|would argue)|the latter|the former|in my (view|opinion)|more convincing)\b/i,
+        B2: /\b(this essay will|in this essay|i will outline|i find the (second|first)|both deserve|i (believe|think|would argue)|the latter|the former|in my (view|opinion)|more convincing)\b/i,
         B3: /\b(causes?|reasons?|factors?)\b.*\b(solutions?|measures?|ways?|steps)\b|\bthis essay will\b/i,
         B4: /\b(problems?|issues?|challenges?|impacts?|effects?)\b.*\b(solutions?|measures?|ways?|steps)\b|\bthis essay will\b/i,
         B5: /\b(outweigh|outweighs)\b|\b(advantages|benefits)\b.*\b(disadvantages|drawbacks)\b/i,
-        B6: /\bthis essay will\b|\b(i believe|i think|in my (view|opinion))\b|\b(both|two) (questions|issues)\b/i
+        B6: /\bthis essay will\b|\bthis raises two\b|\btwo (separate )?questions\b|\b(i believe|i think|in my (view|opinion))\b|\b(both|two) (questions|issues)\b/i
       };
       const th = TH[type] ? TH[type].test(intro) : true;
       add('thesis', `Có thesis đúng dạng ${type}`, th ? 6 : 0, 6, th ? 'Mở bài có câu thesis / báo trước nội dung phù hợp dạng bài.' : `Câu 2–3 của mở bài cần thesis theo mẫu ${type} (Phần B${type === 'B5' ? ', nêu rõ phía nào outweigh' : ''}).`, 'thesis', 'intro');
@@ -103,7 +109,7 @@ const Grader = {
       const b = sp[p];
       const c = { P: Grader.count(Grader.RE.P, b), E: Grader.count(Grader.RE.E, b), X: Grader.count(Grader.RE.X, b), R: Grader.count(Grader.RE.R, b) };
       const pts = ['P', 'E', 'X', 'R'].reduce((n, k) => n + Math.min(2, c[k]) * 1.5, 0);
-      const missing = ['P', 'E', 'X', 'R'].filter(k => c[k] < 2).map(k => ({ P: 'Point (Firstly/Secondly)', E: 'Explain (This is because…)', X: 'Example (For example…)', R: 'Result (As a result…)' }[k]));
+      const missing = ['P', 'E', 'X', 'R'].filter(k => c[k] < 2).map(k => ({ P: 'Point (The first reason is that… / To start with,)', E: 'Explain (The reasoning is simple: / This matters because…)', X: 'Example (This can be seen when… / One illustration is that…)', R: 'Result (The outcome is that… / Because of this,)' }[k]));
       add('peer-' + p, `${Grader.PART_VI[p]}: 2 luận điểm, mỗi luận điểm đủ PEER`, pts * (isPara ? 8 / 12 * 2 : 1), isPara ? 16 : 12, `Đếm được P=${c.P}, E=${c.E}, Ex=${c.X}, R=${c.R} (cần ≥ 2 mỗi loại).${missing.length ? ' Thiếu: ' + missing.join(', ') + '.' : ''}`, 'peer', p);
     });
     // ý kiến
@@ -125,8 +131,8 @@ const Grader = {
       if (type === 'B3') { ok1 = has(CAUSE, sp.body1); ok2 = has(SOL, sp.body2); msg = 'Body 1 = nguyên nhân (vì sao xảy ra), Body 2 = giải pháp tương ứng.'; }
       else if (type === 'B4') { ok1 = has(PROB, sp.body1); ok2 = has(SOL, sp.body2); msg = 'Body 1 = vấn đề / hậu quả, Body 2 = giải pháp tương ứng.'; }
       else if (type === 'B5') { ok1 = has(DIS, sp.body1); ok2 = has(ADV, sp.body2); msg = 'Body 1 = Disadvantages, Body 2 = Advantages (phía bạn cho là lớn hơn đặt sau).'; }
-      else if (type === 'B2') { ok1 = /\b(some (people|argue|believe)|on the one hand|supporters|proponents|it is argued|many people)\b/i.test(sp.body1); ok2 = /\b(on the other hand|others|however|i (believe|think)|in my (view|opinion))\b/i.test(sp.body2); msg = 'Body 1 = quan điểm không chọn (On the one hand, some people…), Body 2 = quan điểm bạn chọn (On the other hand…).'; }
-      else if (type === 'B1') { ok1 = /\b(admittedly|it is true|agree that|some|undeniably|to some extent|on the one hand)\b/i.test(sp.body1); ok2 = /\b(however|nevertheless|on the other hand|i (believe|think)|in my (view|opinion)|despite)\b/i.test(sp.body2); msg = 'Body 1 = phần bạn đồng ý, Body 2 = quan điểm chính của bạn.'; }
+      else if (type === 'B2') { ok1 = /\b(some (people|argue|believe)|on the one hand|supporters|proponents|advocates|it is argued|many people|those who|put forward)\b/i.test(sp.body1); ok2 = /\b(on the other hand|others|however|personally|i side with|my own (position|view)|i am convinced|i (believe|think)|in my (view|opinion))\b/i.test(sp.body2); msg = 'Body 1 = quan điểm không chọn (Supporters of the first idea…), Body 2 = quan điểm bạn chọn (Personally, I side with the view that…).'; }
+      else if (type === 'B1') { ok1 = /\b(admittedly|it is true|agree that|i accept|the part of the claim|up to a point|some|undeniably|to some extent|on the one hand)\b/i.test(sp.body1); ok2 = /\b(however|nevertheless|my own position|personally|on the other hand|i (believe|think|maintain)|in my (view|opinion)|despite)\b/i.test(sp.body2); msg = 'Body 1 = phần bạn đồng ý, Body 2 = quan điểm chính của bạn.'; }
       else if (type === 'B6') {
         const qs = ctx.prompt.split(/\?|\band whether\b|\band (what|how|why)\b/i).map(x => Text.content(x)).filter(x => x.length >= 2).slice(-2);
         const cov = (b, q) => q.length ? q.filter(w => Text.content(b).includes(w)).length / q.length : 1;
@@ -138,15 +144,15 @@ const Grader = {
     // kết bài
     if (parts.includes('conclusion')) {
       const c = sp.conclusion;
-      const start = /^(in conclusion|to conclude|to sum up|overall|in summary|all things considered)\b/i.test(c.trim());
+      const start = /^(in conclusion|to conclude|to sum up|overall|in summary|in short|to summarise|to summarize|all things considered|on balance)\b/i.test(c.trim());
       let newRatio = 0;
       if (!isPara) {
         const rest = new Set(Text.content([sp.intro, sp.body1, sp.body2, ctx.prompt].join(' ')).flatMap(w => Text.lemmas(w)));
-        const cw = Text.content(c).filter(w => !/^(conclusion|conclude|overall|summary|believe|think|view|opinion)$/.test(w));
+        const filler = Grader.conclusionWords(); const cw = Text.content(c).filter(w => !/^(conclusion|conclude|overall|summary|believe|think|view|opinion)$/.test(w) && !filler.has(w));
         newRatio = cw.length ? cw.filter(w => !Text.lemmas(w).some(l => rest.has(l))).length / cw.length : 0;
       }
       const ok = newRatio <= 0.45;
-      add('newidea', 'Kết bài tóm tắt, không thêm ý mới', (start ? 2 : 0) + (ok ? 4 : newRatio <= 0.6 ? 2 : 0), 6, `${start ? '✓ Mở đầu bằng In conclusion…' : '✗ Nên mở đầu bằng “In conclusion,”'}${!isPara ? ` · ${Math.round(newRatio * 100)}% từ nội dung chưa xuất hiện trong bài${ok ? '' : ' – có thể đang thêm ý mới'}` : ''}.`, 'newidea', 'conclusion');
+      add('newidea', 'Kết bài tóm tắt, không thêm ý mới', (start ? 2 : 0) + (ok ? 4 : newRatio <= 0.6 ? 2 : 0), 6, `${start ? '✓ Mở đầu bằng To sum up / In conclusion…' : '✗ Nên mở đầu bằng “To sum up,” / “In conclusion,”'}${!isPara ? ` · ${Math.round(newRatio * 100)}% từ nội dung chưa xuất hiện trong bài${ok ? '' : ' – có thể đang thêm ý mới'}` : ''}.`, 'newidea', 'conclusion');
     }
     // hai luận điểm không trùng khía cạnh
     const asp = [];
@@ -199,7 +205,7 @@ const Grader = {
 THÔNG TIN BÀI
 - Dạng bài: ${typeName(ctx.typeCode)} (Body 1: ${D.typeInfo[ctx.typeCode].body1}; Body 2: ${D.typeInfo[ctx.typeCode].body2}; ý kiến: ${D.typeInfo[ctx.typeCode].opinion}).
 - Yêu cầu số từ: ${ctx.target[0]}–${ctx.target[1]}. Khung đoạn: Intro ${F.intro.join('–')}, Body 1 ${F.body1.join('–')}, Body 2 ${F.body2.join('–')}, Conclusion ${F.conclusion.join('–')} từ.
-- Tiêu chí PEER của môn: mỗi body có 2 luận điểm, mỗi luận điểm đủ Point – Explain (This is because…) – Example (For example…) – Result (As a result…, không lặp lại Main idea). Hai luận điểm không trùng khía cạnh. Mở bài paraphrase đề (không chép) + thesis. Kết bài tóm tắt, không thêm ý mới. Dạng có ý kiến phải nêu rõ ở Body 2 và Conclusion.
+- Tiêu chí PEER của môn: mỗi body có 2 luận điểm, mỗi luận điểm đủ Point (The first reason is that… / To start with,) – Explain (The reasoning is simple: / This matters because…) – Example (This can be seen when… / One illustration is that…) – Result (The outcome is that… / Because of this,, không lặp lại Main idea). Hai luận điểm không trùng khía cạnh. Mở bài paraphrase đề (không chép) + thesis. Kết bài tóm tắt, không thêm ý mới. Dạng có ý kiến phải nêu rõ ở Body 2 và Conclusion.
 ${ctx.mode === 'para' ? `- Đây chỉ là MỘT đoạn (${Grader.PART_VI[ctx.part]}), chấm theo vai trò của đoạn đó.\n` : ''}${sc.note ? '- Tiêu chí riêng của giáo viên: ' + sc.note + '\n' : ''}
 TEMPLATE MẪU CỦA DẠNG NÀY (tham khảo):
 ${t ? Templates.plainText(ctx.typeCode, fk) : ''}

@@ -2,13 +2,13 @@
    templates.js – Học Template (Phần B) + mẫu nâng cao (G5) + xem bài mẫu.
    ===================================================================== */
 'use strict';
-const LINKER_RE = /\b(Firstly|Secondly|To begin with|Furthermore|Moreover|First and foremost|This is because|In other words|This means that|This can be explained by the fact that|For example|For instance|A clear example of this is|A good example of this is|As a result|Consequently|Therefore|On the one hand|On the other hand|In conclusion|Admittedly|Despite|However|Nevertheless)\b/g;
+const LINKER_RE = new RegExp('\\b(' + PEER.P.concat(PEER.E, PEER.X, PEER.R, ['On the one hand', 'On the other hand', 'In conclusion', 'To sum up', 'To conclude', 'In summary', 'All things considered', 'On balance', 'Nevertheless', 'However', 'Even so']).map(x => x.replace(/ /g, '\\s+')).join('|') + ')\\b', 'g');
 
 /** Gợi ý chung cho chỗ trống không có trong bảng "Thay gì vào mẫu" (lấy từ bảng PEER Phần A4). */
 const GENERIC_PH = {
-  explanation: ['Vì sao? Điều đó xảy ra bằng cách nào? (Explain trong PEER)', 'This is because they do not need to pay for travelling abroad.'],
-  example: ['Ai làm gì, trong tình huống nào? Ví dụ khái quát (students, employees…) là đủ.', 'For example, students can learn about Japanese culture without paying for flights or accommodation.'],
-  result: ['Hệ quả cuối cùng (không lặp lại Main Idea). Ý tích cực → Result tích cực; ý tiêu cực → Result tiêu cực.', 'As a result, they can reduce financial pressure and have more money for other essential needs.'],
+  explanation: ['Vì sao? Điều đó xảy ra bằng cách nào? (Explain trong PEER)', 'The reasoning is simple: they do not need to pay for travelling abroad.'],
+  example: ['Ai làm gì, trong tình huống nào? Ví dụ khái quát (students, employees…) là đủ.', 'This can be seen when students learn about Japanese culture without paying for flights or accommodation.'],
+  result: ['Hệ quả cuối cùng (không lặp lại Main Idea). Ý tích cực → Result tích cực; ý tiêu cực → Result tiêu cực.', 'The outcome is that they reduce financial pressure and have more money for other essential needs.'],
   topic: ['Chủ đề gọn của đề, viết thành cụm danh từ.', 'working from home'],
   'main idea': ['Luận điểm 1 câu, chọn từ 12 khía cạnh (Phần C), hai ý không trùng bản chất.', 'the Internet helps people save money']
 };
@@ -145,7 +145,7 @@ const Templates = {
       <div class="notice info"><ul style="margin:0">${D.advancedWhen.map(x => `<li>${esc(x)}</li>`).join('')}</ul></div>
       ${D.advancedTemplates.map(a => `<h3>${esc(a.name)}</h3><div class="sheet">${a.parts.map(p => `<section class="part"><div class="part-h"><b>${esc(p.name)}</b>${p.focus ? `<span>${esc(p.focus)}</span>` : ''}</div>
         <div class="para en">${p.sents.map(s => Templates.sentHTML(Object.assign({ role: '' }, s), { part: '', all: S.translateMode === 'all', bi: false })).join('')}</div></section>`).join('')}</div>`).join('')}
-      <h3>Kế hoạch 60 phút (từ PDF)</h3><ul>${D.advancedPlan.map(x => `<li>${esc(x)}</li>`).join('')}</ul>`;
+      ${(D.advancedPlan || []).length ? `<h3>Kế hoạch 60 phút</h3><ul>${D.advancedPlan.map(x => `<li>${esc(x)}</li>`).join('')}</ul>` : ''}`;
   },
 
   /* ---------------- mini-quiz ---------------- */
@@ -214,7 +214,7 @@ const Essay = {
     UI.modal(`${q.id}. ${q.title}`, `
       <p class="en lk" style="font-size:16px">${q.prompt.map(esc).join('<br>')}</p>
       <p class="muted small">${esc(q.promptVi)}</p>
-      <div class="row"><span class="tag navy">${esc(q.typeText)}</span><span class="tag ${e.source === 'Tài liệu' ? 'ok' : ''}">${e.source === 'Tài liệu' ? 'Bài mẫu từ tài liệu' : 'Bài viết theo template'}</span><span class="tag">${words} từ (app đếm) · ${esc(e.words)}</span></div>
+      <div class="row"><span class="tag navy">${esc(q.typeText)}</span><span class="tag ok">Bài mẫu trong tài liệu (viết theo template Phần B)</span><span class="tag">${words} từ (app đếm) · ${esc(e.words)}</span></div>
       <details class="box"><summary>Quan điểm chọn & dàn ý</summary><ul>${q.stance.map(x => `<li>${esc(x)}</li>`).join('')}</ul>${q.guide.length ? `<b>Hướng dẫn làm bài (từ tài liệu)</b><ul>${q.guide.map(x => `<li>${esc(x)}</li>`).join('')}</ul>` : ''}${outline}</details>
       <h4>Bài mẫu</h4><p class="small muted">${esc(e.note)} Từ nối PEER in đậm. Nút VI dịch từng câu (cần AI).</p>
       ${Essay.parasHTML(e.paras, q.prompt.join(' '))}

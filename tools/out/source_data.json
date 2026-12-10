@@ -215,8 +215,8 @@
   "wordAlloc": [
    {
     "part": "Introduction",
-    "long": "60–80 từ (3 câu)",
-    "short": "50–65 từ (3 câu)"
+    "long": "45–70 từ (3 câu)",
+    "short": "45–60 từ (3 câu)"
    },
    {
     "part": "Body 1",
@@ -230,8 +230,8 @@
    },
    {
     "part": "Conclusion",
-    "long": "50–80 từ",
-    "short": "45–60 từ"
+    "long": "45–70 từ",
+    "short": "45–55 từ"
    },
    {
     "part": "Tổng",
@@ -241,8 +241,8 @@
   ],
   "shortenTip": [
    "Rút gọn từ mẫu 450–500 xuống 350–400 như thế nào?",
-   "Giữ nguyên 2 luận điểm PEER trong mỗi body. Chỉ thay câu khóa dài cuối mỗi body (khoảng 55 từ) bằng 1 câu khóa ngắn (có sẵn ở mục \"Bản rút gọn\" của từng dạng ở Phần B).",
-   "Mở bài và Conclusion giữ nguyên hoặc bỏ bớt câu đệm. Các bài mẫu Q1, Q3, Q9, Q10 ở Phần H đã viết theo cách này.",
+   "Giữ nguyên 2 luận điểm PEER trong mỗi body. Chỉ thay câu khóa cuối mỗi body (2 câu, khoảng 30 từ) bằng 1 câu khóa ngắn (có sẵn ở mục \"Bản rút gọn\" của từng dạng ở Phần B).",
+   "Mở bài và Conclusion giữ nguyên hoặc bỏ bớt câu đệm. Các bài mẫu Q1, Q2, Q3, Q9, Q10 ở Phần H (đề 350–400 từ) đã viết theo cách này.",
    "Thiếu từ: thêm vế Result vào cuối mỗi luận điểm. Dư từ: bỏ câu khóa dài hoặc ví dụ thứ hai."
   ],
   "peer": [
@@ -250,25 +250,25 @@
     "k": "P",
     "name": "Point (Main Idea)",
     "what": "Nêu luận điểm bằng 1 câu.",
-    "linkers": "Firstly, / Secondly, / To begin with, / Furthermore,"
+    "linkers": "The first reason is that… / A second reason is that… / To start with, / In addition,"
    },
    {
     "k": "E",
     "name": "Explain",
     "what": "Vì sao? Điều đó xảy ra bằng cách nào?",
-    "linkers": "This is because… / This means that… / In other words,"
+    "linkers": "The reasoning is simple: / Put another way, / This matters because / What this means is that"
    },
    {
     "k": "E",
     "name": "Example",
     "what": "Ai làm gì, trong tình huống nào?",
-    "linkers": "For example, / For instance, / A clear example of this is…"
+    "linkers": "This can be seen when… / A typical case is that… / One illustration is that…"
    },
    {
     "k": "R",
     "name": "Result",
     "what": "Hệ quả cuối cùng (không lặp lại Main Idea).",
-    "linkers": "As a result, / Consequently,"
+    "linkers": "The outcome is that… / In the end, / Because of this, / Therefore,"
    }
   ],
   "rules": [
@@ -289,15 +289,15 @@
      },
      {
       "k": "Explanation",
-      "en": "This is because they do not need to pay for travelling abroad."
+      "en": "The reasoning is simple: they do not need to pay for travelling abroad."
      },
      {
       "k": "Example",
-      "en": "For example, students can learn about Japanese culture without paying for flights or accommodation."
+      "en": "This can be seen when students learn about Japanese culture without paying for flights or accommodation."
      },
      {
       "k": "Result",
-      "en": "As a result, they can reduce financial pressure and have more money for other essential needs."
+      "en": "The outcome is that they reduce financial pressure and have more money for other essential needs."
      }
     ]
    },
@@ -310,15 +310,15 @@
      },
      {
       "k": "Explanation",
-      "en": "This is because students have to pay tuition fees and living expenses for several years."
+      "en": "The reasoning is simple: students have to pay tuition fees and living expenses for several years."
      },
      {
       "k": "Example",
-      "en": "For example, students from low-income families may need to borrow money to continue their studies."
+      "en": "This can be seen when students from low-income families need to borrow money to continue their studies."
      },
      {
       "k": "Result",
-      "en": "Consequently, this can increase the financial burden on their families."
+      "en": "The outcome is that the financial burden on their families increases."
      }
     ]
    }
@@ -632,8 +632,8 @@
      ],
      [
       "Introduction",
-      "60–80 từ (3 câu)",
-      "50–65 từ (3 câu)"
+      "45–70 từ (3 câu)",
+      "45–60 từ (3 câu)"
      ],
      [
       "Body 1",
@@ -647,8 +647,8 @@
      ],
      [
       "Conclusion",
-      "50–80 từ",
-      "45–60 từ"
+      "45–70 từ",
+      "45–55 từ"
      ],
      [
       "Tổng",
@@ -661,8 +661,8 @@
     "t": "box",
     "title": "Rút gọn từ mẫu 450–500 xuống 350–400 như thế nào?",
     "items": [
-     "Giữ nguyên 2 luận điểm PEER trong mỗi body. Chỉ thay câu khóa dài cuối mỗi body (khoảng 55 từ) bằng 1 câu khóa ngắn (có sẵn ở mục \"Bản rút gọn\" của từng dạng ở Phần B).",
-     "Mở bài và Conclusion giữ nguyên hoặc bỏ bớt câu đệm. Các bài mẫu Q1, Q3, Q9, Q10 ở Phần H đã viết theo cách này.",
+     "Giữ nguyên 2 luận điểm PEER trong mỗi body. Chỉ thay câu khóa cuối mỗi body (2 câu, khoảng 30 từ) bằng 1 câu khóa ngắn (có sẵn ở mục \"Bản rút gọn\" của từng dạng ở Phần B).",
+     "Mở bài và Conclusion giữ nguyên hoặc bỏ bớt câu đệm. Các bài mẫu Q1, Q2, Q3, Q9, Q10 ở Phần H (đề 350–400 từ) đã viết theo cách này.",
      "Thiếu từ: thêm vế Result vào cuối mỗi luận điểm. Dư từ: bỏ câu khóa dài hoặc ví dụ thứ hai."
     ]
    },
@@ -683,25 +683,25 @@
       "P",
       "Point (Main Idea)",
       "Nêu luận điểm bằng 1 câu.",
-      "Firstly, / Secondly, / To begin with, / Furthermore,"
+      "The first reason is that… / A second reason is that… / To start with, / In addition,"
      ],
      [
       "E",
       "Explain",
       "Vì sao? Điều đó xảy ra bằng cách nào?",
-      "This is because… / This means that… / In other words,"
+      "The reasoning is simple: / Put another way, / This matters because / What this means is that"
      ],
      [
       "E",
       "Example",
       "Ai làm gì, trong tình huống nào?",
-      "For example, / For instance, / A clear example of this is…"
+      "This can be seen when… / A typical case is that… / One illustration is that…"
      ],
      [
       "R",
       "Result",
       "Hệ quả cuối cùng (không lặp lại Main Idea).",
-      "As a result, / Consequently,"
+      "The outcome is that… / In the end, / Because of this, / Therefore,"
      ]
     ]
    },
@@ -748,18 +748,18 @@
      ],
      [
       "Explanation",
-      "This is because they do not need to pay for travelling abroad.",
-      "This is because students have to pay tuition fees and living expenses for several years."
+      "The reasoning is simple: they do not need to pay for travelling abroad.",
+      "The reasoning is simple: students have to pay tuition fees and living expenses for several years."
      ],
      [
       "Example",
-      "For example, students can learn about Japanese culture without paying for flights or accommodation.",
-      "For example, students from low-income families may need to borrow money to continue their studies."
+      "This can be seen when students learn about Japanese culture without paying for flights or accommodation.",
+      "This can be seen when students from low-income families need to borrow money to continue their studies."
      ],
      [
       "Result",
-      "As a result, they can reduce financial pressure and have more money for other essential needs.",
-      "Consequently, this can increase the financial burden on their families."
+      "The outcome is that they reduce financial pressure and have more money for other essential needs.",
+      "The outcome is that the financial burden on their families increases."
      ]
     ]
    }
@@ -768,9 +768,10 @@
  "B": {
   "general": [
    "Cấu trúc chung của cả 6 mẫu",
-   "Introduction (60–80 từ): câu 1 paraphrase đề, câu 2–3 nêu quan điểm hoặc báo trước nội dung bài.",
+   "Introduction (45–70 từ): câu 1 paraphrase đề, câu 2–3 nêu quan điểm hoặc báo trước nội dung bài.",
    "Body 1 (160–170 từ) và Body 2 (180–190 từ): mỗi body gồm 1 câu dẫn, 2 luận điểm theo PEER và 1 đoạn khóa (nền tím) nối sang body tiếp theo.",
-   "Conclusion (50–80 từ): nhắc lại các ý đã nêu, không thêm ý mới."
+   "Conclusion (45–70 từ): nhắc lại các ý đã nêu, không thêm ý mới.",
+   "Hai bộ từ nối: Body 1 dùng bộ A (The first reason is that… / A second reason is that…), Body 2 dùng bộ B (To start with, … / In addition, …) để bài đỡ lặp từ."
   ],
   "questionMap": [
    {
@@ -836,71 +837,67 @@
     "fill": [
      {
       "slot": "[paraphrase the topic]",
-      "what": "Viết lại câu đề bằng 4 cách paraphrase (Phần D).",
-      "example": "As Internet technology advances, people no longer need to visit foreign countries to learn how people there live."
+      "what": "Viết lại câu đề bằng cách đổi từ hoặc đổi cấu trúc (Phần D).",
+      "example": "Thanks to the Internet, people can now learn about foreign lifestyles without leaving home."
      },
      {
       "slot": "[aspect you agree with]",
       "what": "Phần đúng trong nhận định, viết thành 1 mệnh đề.",
-      "example": "the Internet allows people to learn about other cultures at a low cost"
+      "example": "the Internet lets people learn about other cultures cheaply"
      },
      {
       "slot": "[your main view]",
       "what": "Quan điểm chính của bạn (thường là phần không đồng ý).",
-      "example": "travelling remains necessary for a real and deep understanding of how others live"
+      "example": "travel remains necessary for a deep understanding of other societies"
      },
      {
       "slot": "Body 1: [first / second main idea]",
-      "what": "2 lý do ủng hộ phần bạn đồng ý (chọn khía cạnh ở Phần C).",
-      "example": "the Internet helps people save money / provides quick access to information"
+      "what": "2 lý do ủng hộ phần bạn đồng ý (chọn khía cạnh ở Phần C), mỗi lý do là một mệnh đề.",
+      "example": "online learning saves money / information is available instantly"
      },
      {
       "slot": "Body 2: [first / second main idea]",
       "what": "2 lý do bảo vệ quan điểm chính.",
-      "example": "the Internet cannot provide real experiences / online content may be incomplete"
+      "example": "screens cannot replace real experience / online content is often selective"
      },
      {
       "slot": "[explanation] [example] [result]",
       "what": "Hoàn thành PEER: vì sao → ví dụ cụ thể → kết quả (tích cực với ý tích cực, tiêu cực với ý tiêu cực).",
-      "example": "This is because they do not need to pay for flights. For example, … As a result, …"
+      "example": "The reasoning is simple: … This can be seen when … The outcome is that …"
      },
      {
       "slot": "Conclusion: [main idea 1 and 2]",
       "what": "Chép lại 2 ý của Body 1 và 2 ý của Body 2, không thêm ý mới.",
-      "example": "it saves money and provides quick access … / real experiences and the limits of online content"
+      "example": "low cost and instant access … / real experience and selective content"
      }
     ],
     "parts": [
      {
       "id": "intro",
       "name": "INTRODUCTION",
-      "words": "60–80",
+      "words": "45–65",
       "purpose": "",
       "paras": [
        {
         "kind": "background",
-        "label": "Background statement – Paraphrase the topic",
+        "label": "Câu 1 – Paraphrase đề",
         "sents": [
          {
-          "en": "It is true that [paraphrase the topic].",
-          "role": "background"
-         },
-         {
-          "en": "In recent years, this issue has become a subject of considerable debate.",
+          "en": "Nowadays, [paraphrase the topic].",
           "role": "background"
          }
         ]
        },
        {
         "kind": "thesis",
-        "label": "Thesis statement – Personal opinion",
+        "label": "Câu 2–3 – Quan điểm (đồng ý một phần)",
         "sents": [
          {
-          "en": "I partly agree with this statement.",
+          "en": "I agree with this claim only in part.",
           "role": "thesis"
          },
          {
-          "en": "While I acknowledge that [aspect you agree with], I maintain the opinion that [your main view].",
+          "en": "It is true that [aspect you agree with]; however, I believe that [your main view].",
           "role": "thesis"
          }
         ]
@@ -911,13 +908,13 @@
       "id": "body1",
       "name": "BODY 1",
       "words": "160–170",
-      "purpose": "Support the aspect you agree with",
+      "purpose": "Phần bạn đồng ý",
       "paras": [
        {
         "kind": "lead",
         "sents": [
          {
-          "en": "On the one hand, I acknowledge that [aspect you agree with] for several reasons.",
+          "en": "I will start with the part of the claim that I accept: [aspect you agree with].",
           "role": "lead"
          }
         ]
@@ -926,19 +923,19 @@
         "kind": "point",
         "sents": [
          {
-          "en": "Firstly, [first main idea].",
+          "en": "The first reason is that [first main idea].",
           "role": "P"
          },
          {
-          "en": "This is because [explanation].",
+          "en": "The reasoning is simple: [explanation].",
           "role": "E"
          },
          {
-          "en": "For example, [specific example].",
+          "en": "This can be seen when [specific example].",
           "role": "X"
          },
          {
-          "en": "As a result, [result].",
+          "en": "The outcome is that [result].",
           "role": "R"
          }
         ]
@@ -947,19 +944,19 @@
         "kind": "point",
         "sents": [
          {
-          "en": "Secondly, [second main idea].",
+          "en": "A second reason is that [second main idea].",
           "role": "P"
          },
          {
-          "en": "In other words, [further explanation].",
+          "en": "Put another way, [further explanation].",
           "role": "E"
          },
          {
-          "en": "A clear example of this is [example].",
+          "en": "A typical case is that [example].",
           "role": "X"
          },
          {
-          "en": "Consequently, [result].",
+          "en": "In the end, [result].",
           "role": "R"
          }
         ]
@@ -968,11 +965,11 @@
         "kind": "key",
         "sents": [
          {
-          "en": "Therefore, I acknowledge that [aspect you agree with / this viewpoint] is reasonable to a certain extent.",
+          "en": "These points show that the claim is reasonable up to a point.",
           "role": "key"
          },
          {
-          "en": "However, it is equally important to recognize that there are other significant aspects of the issue that should not be overlooked when forming a comprehensive and balanced opinion.",
+          "en": "Nevertheless, they leave out some important considerations, which the next paragraph addresses.",
           "role": "key"
          }
         ]
@@ -983,13 +980,13 @@
       "id": "body2",
       "name": "BODY 2",
       "words": "180–190",
-      "purpose": "Support your main view",
+      "purpose": "Quan điểm chính của bạn",
       "paras": [
        {
         "kind": "lead",
         "sents": [
          {
-          "en": "Despite the above-mentioned arguments, I firmly believe that [your main view] for several reasons.",
+          "en": "My own position is that [your main view], and I have two reasons for saying so.",
           "role": "lead"
          }
         ]
@@ -998,19 +995,19 @@
         "kind": "point",
         "sents": [
          {
-          "en": "To begin with, [first main idea].",
+          "en": "To start with, [first main idea].",
           "role": "P"
          },
          {
-          "en": "This means that [explanation].",
+          "en": "This matters because [explanation].",
           "role": "E"
          },
          {
-          "en": "For instance, [specific example].",
+          "en": "One illustration is that [specific example].",
           "role": "X"
          },
          {
-          "en": "Consequently, [result].",
+          "en": "Because of this, [result].",
           "role": "R"
          }
         ]
@@ -1019,19 +1016,19 @@
         "kind": "point",
         "sents": [
          {
-          "en": "Furthermore, [second main idea].",
+          "en": "In addition, [second main idea].",
           "role": "P"
          },
          {
-          "en": "This can be explained by the fact that [explanation].",
+          "en": "What this means is that [further explanation].",
           "role": "E"
          },
          {
-          "en": "A good example of this is [example].",
+          "en": "Another illustration is that [example].",
           "role": "X"
          },
          {
-          "en": "As a result, [result].",
+          "en": "Therefore, [result].",
           "role": "R"
          }
         ]
@@ -1040,15 +1037,11 @@
         "kind": "key",
         "sents": [
          {
-          "en": "Therefore, based on the arguments presented above, I firmly believe that [your main view / this issue should be considered from different perspectives].",
+          "en": "Taken together, these reasons carry more weight than the points made earlier.",
           "role": "key"
          },
          {
-          "en": "Although the original statement has some valid points, the arguments supporting my view are more convincing and reflect other important aspects of the issue.",
-          "role": "key"
-         },
-         {
-          "en": "For this reason, I cannot fully agree with the original statement.",
+          "en": "That is why I can accept the statement only to a limited extent.",
           "role": "key"
          }
         ]
@@ -1058,22 +1051,22 @@
      {
       "id": "conclusion",
       "name": "CONCLUSION",
-      "words": "50–60",
+      "words": "45–65",
       "purpose": "",
       "paras": [
        {
         "kind": "conclusion",
         "sents": [
          {
-          "en": "In conclusion, while it is undeniable that [aspect you agree with], especially because of [main idea 1 and main idea 2 of Body 1], I strongly believe that [your main view] due to [main idea 1 and main idea 2 of Body 2].",
+          "en": "To sum up, [aspect you agree with] is partly true, mainly because of [main idea 1 and main idea 2 of Body 1].",
           "role": "conclusion"
          },
          {
-          "en": "Although both sides have reasonable arguments, I find the latter more convincing.",
+          "en": "Even so, I maintain that [your main view], since [main idea 1 and main idea 2 of Body 2].",
           "role": "conclusion"
          },
          {
-          "en": "Therefore, I can only agree with the original statement to a certain extent.",
+          "en": "My agreement with the statement is therefore only partial.",
           "role": "conclusion"
          }
         ]
@@ -1082,14 +1075,14 @@
      }
     ],
     "short": {
-     "body1": "Therefore, I acknowledge that this viewpoint is reasonable to a certain extent. However, other aspects of the issue should not be overlooked.",
-     "body2": "For this reason, I cannot fully agree with the original statement."
+     "body1": "These points show that the claim is reasonable up to a point, but not the whole truth.",
+     "body2": "That is why I can accept the statement only to a limited extent."
     },
     "notes": [
      "Cả bài phải có một quan điểm nhất quán: Body 1 là phần bạn thừa nhận, Body 2 là phần bạn bảo vệ (Body 2 viết sâu hơn Body 1).",
      "Mỗi body có 2 ý chính, mỗi ý triển khai theo PEER. Hai ý trong bài không được trùng bản chất.",
-     "Main Idea tích cực → Explanation → Example → Result tích cực. Main Idea tiêu cực → … → Result tiêu cực.",
-     "Conclusion không thêm ý mới. Hợp với đề: Q8 (Internet và du lịch)."
+     "Ý tích cực → Result tích cực. Ý tiêu cực → Result tiêu cực. Result phát triển thêm, không lặp lại Main idea.",
+     "Hợp với đề: Q8 (Internet và du lịch)."
     ]
    },
    {
@@ -1099,62 +1092,68 @@
     "when": [
      "Đề có \"Do you agree or disagree?\" và bạn chọn đồng ý hẳn hoặc không đồng ý hẳn (không chia thành hai nửa).",
      "Body 1 = lý do 1, Body 2 = lý do 2, cả hai đều ủng hộ cùng một quan điểm. Không phân tích hai mặt như Discussion.",
-     "Mẫu này được xây dựng từ hình ghi chú \"Opinion Essay – Agree or Disagree\" trong 1_Template, dùng cùng khung câu với 5 mẫu còn lại."
+     "Dạng này không có sẵn trong tài liệu của khóa, nên khung câu được viết mới."
     ],
     "fill": [
      {
       "slot": "[paraphrase the statement]",
       "what": "Viết lại nhận định trong đề (Phần D).",
-      "example": "all university students should be required to join environmental projects in their free time"
+      "example": "university students should be obliged to take part in environmental projects outside class"
      },
      {
-      "slot": "[agree / disagree]",
-      "what": "Chọn MỘT và giữ nguyên cả bài.",
-      "example": "disagree  (viết: I completely disagree with this statement)"
+      "slot": "[fully agree / strongly disagree]",
+      "what": "Chọn MỘT phía và giữ nguyên đến hết bài.",
+      "example": "strongly disagree"
      },
      {
       "slot": "[reason 1] / [reason 2]",
-      "what": "Hai lý do lớn, mỗi lý do là một body. Viết thành 1 cụm ngắn.",
-      "example": "compulsory participation weakens commitment / students need free time for other activities"
+      "what": "Hai lý do lớn, mỗi lý do là một body. Viết thành 1 cụm danh từ ngắn.",
+      "example": "motivation / students' free time"
      },
      {
       "slot": "[first / second main idea]",
       "what": "Mỗi body có 2 ý nhỏ, mỗi ý theo PEER.",
-      "example": "forced participation reduces motivation / limits personal freedom"
+      "example": "forced participation lowers motivation / compulsion limits personal freedom"
+     },
+     {
+      "slot": "[justified / mistaken]",
+      "what": "Chọn từ phù hợp với phía bạn chọn (đồng ý → justified; không đồng ý → mistaken).",
+      "example": "mistaken"
      },
      {
       "slot": "[your position restated]",
       "what": "Câu khẳng định lại quan điểm ở cuối Body 2.",
-      "example": "environmental participation should remain voluntary"
+      "example": "environmental work should remain voluntary"
+     },
+     {
+      "slot": "[support / reject]",
+      "what": "Cuối Conclusion, khớp với phía bạn chọn.",
+      "example": "reject"
      }
     ],
     "parts": [
      {
       "id": "intro",
       "name": "INTRODUCTION",
-      "words": "60–80",
+      "words": "45–65",
       "purpose": "",
       "paras": [
        {
         "kind": "background",
-        "label": "Background statement – Paraphrase the topic",
+        "label": "Câu 1 – Paraphrase đề",
         "sents": [
          {
-          "en": "It is widely believed that [paraphrase the statement].",
-          "role": "background"
-         },
-         {
-          "en": "In recent years, this issue has become a subject of considerable debate.",
+          "en": "Nowadays, [paraphrase the statement].",
           "role": "background"
          }
         ]
        },
        {
         "kind": "thesis",
-        "label": "Thesis statement – Quan điểm + 2 lý do",
+        "label": "Câu 2–3 – Quan điểm + 2 lý do",
         "sents": [
          {
-          "en": "I completely [agree / disagree] with this statement for two main reasons: [reason 1] and [reason 2].",
+          "en": "I [fully agree / strongly disagree] with this view for two reasons: [reason 1] and [reason 2].",
           "role": "thesis"
          }
         ]
@@ -1171,7 +1170,7 @@
         "kind": "lead",
         "sents": [
          {
-          "en": "I completely [agree / disagree] with this view because [reason 1].",
+          "en": "My first reason concerns [reason 1].",
           "role": "lead"
          }
         ]
@@ -1180,19 +1179,19 @@
         "kind": "point",
         "sents": [
          {
-          "en": "Firstly, [first main idea].",
+          "en": "The first reason is that [first main idea].",
           "role": "P"
          },
          {
-          "en": "This is because [explanation].",
+          "en": "The reasoning is simple: [explanation].",
           "role": "E"
          },
          {
-          "en": "For example, [specific example].",
+          "en": "This can be seen when [specific example].",
           "role": "X"
          },
          {
-          "en": "As a result, [result].",
+          "en": "The outcome is that [result].",
           "role": "R"
          }
         ]
@@ -1201,19 +1200,19 @@
         "kind": "point",
         "sents": [
          {
-          "en": "Secondly, [second main idea].",
+          "en": "A second reason is that [second main idea].",
           "role": "P"
          },
          {
-          "en": "In other words, [further explanation].",
+          "en": "Put another way, [further explanation].",
           "role": "E"
          },
          {
-          "en": "A clear example of this is [example].",
+          "en": "A typical case is that [example].",
           "role": "X"
          },
          {
-          "en": "Consequently, [result].",
+          "en": "In the end, [result].",
           "role": "R"
          }
         ]
@@ -1222,7 +1221,7 @@
         "kind": "key",
         "sents": [
          {
-          "en": "Therefore, based on the reasons discussed above, this statement is [valid / not entirely reasonable].",
+          "en": "On this point alone, the statement seems [justified / mistaken], but there is a second issue that strengthens my position.",
           "role": "key"
          }
         ]
@@ -1236,11 +1235,11 @@
       "purpose": "Lý do 2",
       "paras": [
        {
-        "kind": "point",
+        "kind": "lead",
         "sents": [
          {
-          "en": "Moreover, I [agree / do not agree] with this view because [reason 2].",
-          "role": "P"
+          "en": "My second reason concerns [reason 2].",
+          "role": "lead"
          }
         ]
        },
@@ -1248,19 +1247,19 @@
         "kind": "point",
         "sents": [
          {
-          "en": "To begin with, [first main idea].",
+          "en": "To start with, [first main idea].",
           "role": "P"
          },
          {
-          "en": "This means that [explanation].",
+          "en": "This matters because [explanation].",
           "role": "E"
          },
          {
-          "en": "For instance, [specific example].",
+          "en": "One illustration is that [specific example].",
           "role": "X"
          },
          {
-          "en": "Consequently, [result].",
+          "en": "Because of this, [result].",
           "role": "R"
          }
         ]
@@ -1269,19 +1268,19 @@
         "kind": "point",
         "sents": [
          {
-          "en": "Furthermore, [second main idea].",
+          "en": "In addition, [second main idea].",
           "role": "P"
          },
          {
-          "en": "This can be explained by the fact that [explanation].",
+          "en": "What this means is that [further explanation].",
           "role": "E"
          },
          {
-          "en": "A good example of this is [example].",
+          "en": "Another illustration is that [example].",
           "role": "X"
          },
          {
-          "en": "As a result, [result].",
+          "en": "Therefore, [result].",
           "role": "R"
          }
         ]
@@ -1290,7 +1289,7 @@
         "kind": "key",
         "sents": [
          {
-          "en": "Therefore, based on the arguments presented above, I firmly believe that [your position restated].",
+          "en": "For both reasons, I firmly believe that [your position restated].",
           "role": "key"
          }
         ]
@@ -1300,18 +1299,18 @@
      {
       "id": "conclusion",
       "name": "CONCLUSION",
-      "words": "50–60",
+      "words": "45–65",
       "purpose": "",
       "paras": [
        {
         "kind": "conclusion",
         "sents": [
          {
-          "en": "In conclusion, I completely [agree / disagree] that [paraphrase the statement], because [reason 1] and [reason 2].",
+          "en": "All things considered, I [fully agree / strongly disagree] that [paraphrase the statement].",
           "role": "conclusion"
          },
          {
-          "en": "Therefore, I strongly [agree / disagree] with this statement.",
+          "en": "The key reasons are [reason 1] and [reason 2], which together lead me to [support / reject] this view.",
           "role": "conclusion"
          }
         ]
@@ -1320,13 +1319,13 @@
      }
     ],
     "short": {
-     "body1": "Therefore, this statement is not entirely reasonable.  (hoặc: … is valid.)",
-     "body2": "Therefore, I firmly believe that [your position restated]."
+     "body1": "On this point alone, the statement seems [justified / mistaken].",
+     "body2": "For both reasons, I firmly believe that [your position restated]."
     },
     "notes": [
-     "Không viết \"On the one hand / On the other hand\" vì bài chỉ bảo vệ MỘT phía.",
-     "Cụm hữu ích khi đồng ý: //I completely agree with this view because… / This statement is valid for several reasons. / Therefore, I strongly agree that…//",
-     "Cụm hữu ích khi không đồng ý: //I completely disagree with this statement because… / This view is not entirely reasonable. / Therefore, I do not agree with this statement.//",
+     "Không viết kiểu \"một mặt… mặt khác…\" vì bài chỉ bảo vệ MỘT phía.",
+     "Cụm hữu ích khi đồng ý: I fully agree with this view. / This statement is justified because… / For these reasons, I support…",
+     "Cụm hữu ích khi không đồng ý: I strongly disagree with this view. / This claim is mistaken because… / For these reasons, I reject…",
      "Hợp với đề: Q7 (sinh viên bắt buộc tham gia dự án môi trường)."
     ]
    },
@@ -1342,17 +1341,17 @@
      {
       "slot": "[opposite view]",
       "what": "Quan điểm bạn không chọn, viết thành mệnh đề.",
-      "example": "we should cooperate more rather than compete"
+      "example": "cooperation matters more than competition"
      },
      {
       "slot": "[your view]",
       "what": "Quan điểm bạn chọn.",
-      "example": "competition is a good thing at work, at school and in daily life"
+      "example": "competition is beneficial"
      },
      {
       "slot": "Body 1: [first / second main idea]",
       "what": "2 lý do mà người ủng hộ quan điểm đối lập đưa ra (khách quan).",
-      "example": "cooperation strengthens relationships / improves productivity"
+      "example": "cooperation builds trust / combines different strengths"
      },
      {
       "slot": "Body 2: [first / second main idea]",
@@ -1369,29 +1368,29 @@
      {
       "id": "intro",
       "name": "INTRODUCTION",
-      "words": "60–80",
+      "words": "50–70",
       "purpose": "",
       "paras": [
        {
         "kind": "background",
-        "label": "Background statement – Paraphrase the topic",
+        "label": "Câu 1 – Chia rẽ ý kiến",
         "sents": [
          {
-          "en": "Opinions are divided over whether [opposite view] or [your view].",
-          "role": "background"
-         },
-         {
-          "en": "Both perspectives have reasonable arguments, which makes this issue a subject of considerable debate.",
+          "en": "People hold different opinions about whether [opposite view] or [your view].",
           "role": "background"
          }
         ]
        },
        {
         "kind": "thesis",
-        "label": "Thesis statement – Personal opinion",
+        "label": "Câu 2–3 – Báo trước nội dung",
         "sents": [
          {
-          "en": "This essay will examine the arguments on both sides before explaining why I find the latter viewpoint more convincing.",
+          "en": "Each side has some merit, so both deserve a fair hearing.",
+          "role": "thesis"
+         },
+         {
+          "en": "In this essay, I will outline the case for each position and then explain why I find the second one stronger.",
           "role": "thesis"
          }
         ]
@@ -1402,13 +1401,13 @@
       "id": "body1",
       "name": "BODY 1",
       "words": "160–170",
-      "purpose": "Support the opposite view",
+      "purpose": "Quan điểm đối lập",
       "paras": [
        {
         "kind": "lead",
         "sents": [
          {
-          "en": "On the one hand, there are several reasons why some people support the idea that [opposite view].",
+          "en": "Supporters of the first idea, that [opposite view], put forward two main arguments.",
           "role": "lead"
          }
         ]
@@ -1417,19 +1416,19 @@
         "kind": "point",
         "sents": [
          {
-          "en": "Firstly, [first main idea].",
+          "en": "The first reason is that [first main idea].",
           "role": "P"
          },
          {
-          "en": "This is because [explanation].",
+          "en": "The reasoning is simple: [explanation].",
           "role": "E"
          },
          {
-          "en": "For example, [specific example].",
+          "en": "This can be seen when [specific example].",
           "role": "X"
          },
          {
-          "en": "As a result, [result].",
+          "en": "The outcome is that [result].",
           "role": "R"
          }
         ]
@@ -1438,19 +1437,19 @@
         "kind": "point",
         "sents": [
          {
-          "en": "Secondly, [second main idea].",
+          "en": "A second reason is that [second main idea].",
           "role": "P"
          },
          {
-          "en": "In other words, [further explanation].",
+          "en": "Put another way, [further explanation].",
           "role": "E"
          },
          {
-          "en": "A clear example of this is [example].",
+          "en": "A typical case is that [example].",
           "role": "X"
          },
          {
-          "en": "Consequently, [result].",
+          "en": "In the end, [result].",
           "role": "R"
          }
         ]
@@ -1459,15 +1458,11 @@
         "kind": "key",
         "sents": [
          {
-          "en": "Therefore, based on the reasons discussed above, it is understandable why some people believe that [opposite view / this viewpoint is reasonable].",
+          "en": "These arguments explain why this position has so many supporters.",
           "role": "key"
          },
          {
-          "en": "However, it is also important to recognize that there are several reasonable arguments supporting the other viewpoint.",
-          "role": "key"
-         },
-         {
-          "en": "These arguments should be carefully considered, as they can help us understand the issue more clearly and from different perspectives.",
+          "en": "They are, however, only half of the picture, and the opposing side deserves equal attention.",
           "role": "key"
          }
         ]
@@ -1478,13 +1473,13 @@
       "id": "body2",
       "name": "BODY 2",
       "words": "180–190",
-      "purpose": "Support your view",
+      "purpose": "Quan điểm bạn chọn",
       "paras": [
        {
         "kind": "lead",
         "sents": [
          {
-          "en": "On the other hand, I believe that [your view], as this viewpoint is supported by more convincing arguments.",
+          "en": "Personally, I side with the view that [your view], for reasons that I find more convincing.",
           "role": "lead"
          }
         ]
@@ -1493,19 +1488,19 @@
         "kind": "point",
         "sents": [
          {
-          "en": "To begin with, [first main idea].",
+          "en": "To start with, [first main idea].",
           "role": "P"
          },
          {
-          "en": "This means that [explanation].",
+          "en": "This matters because [explanation].",
           "role": "E"
          },
          {
-          "en": "For instance, [specific example].",
+          "en": "One illustration is that [specific example].",
           "role": "X"
          },
          {
-          "en": "Consequently, [result].",
+          "en": "Because of this, [result].",
           "role": "R"
          }
         ]
@@ -1514,19 +1509,19 @@
         "kind": "point",
         "sents": [
          {
-          "en": "Furthermore, another important reason is that [second main idea].",
+          "en": "In addition, [second main idea].",
           "role": "P"
          },
          {
-          "en": "This can be explained by the fact that [explanation].",
+          "en": "What this means is that [further explanation].",
           "role": "E"
          },
          {
-          "en": "A good example of this is [example].",
+          "en": "Another illustration is that [example].",
           "role": "X"
          },
          {
-          "en": "As a result, [result].",
+          "en": "Therefore, [result].",
           "role": "R"
          }
         ]
@@ -1535,15 +1530,7 @@
         "kind": "key",
         "sents": [
          {
-          "en": "Therefore, based on the arguments presented above, I firmly believe that [your view / this viewpoint should be given more attention].",
-          "role": "key"
-         },
-         {
-          "en": "This viewpoint not only considers many important factors but also helps us look at the issue in a balanced and practical way.",
-          "role": "key"
-         },
-         {
-          "en": "For these reasons, I believe that it is more reasonable and convincing than the other viewpoint.",
+          "en": "These reasons seem to me more practical and far-reaching than those of the other side, which is why I favour this position.",
           "role": "key"
          }
         ]
@@ -1553,22 +1540,22 @@
      {
       "id": "conclusion",
       "name": "CONCLUSION",
-      "words": "50–80",
+      "words": "45–65",
       "purpose": "",
       "paras": [
        {
         "kind": "conclusion",
         "sents": [
          {
-          "en": "In conclusion, although I understand why some people believe that [opposite view], especially because of [main idea 1 and main idea 2 of Body 1], I strongly believe that [your view] due to [main idea 1 and main idea 2 of Body 2].",
+          "en": "In summary, those who support [opposite view] point to [main idea 1 and main idea 2 of Body 1], and their concerns are understandable.",
           "role": "conclusion"
          },
          {
-          "en": "While both sides have reasonable arguments, I find the latter more convincing because it takes several important aspects of the issue into consideration.",
+          "en": "Nevertheless, I believe that [your view], because of [main idea 1 and main idea 2 of Body 2].",
           "role": "conclusion"
          },
          {
-          "en": "Therefore, I believe that this viewpoint is more reasonable and should be given more attention.",
+          "en": "On balance, this position seems to me the stronger one.",
           "role": "conclusion"
          }
         ]
@@ -1577,14 +1564,14 @@
      }
     ],
     "short": {
-     "body1": "Therefore, it is understandable why some people support this view.",
-     "body2": "For these reasons, I believe that this viewpoint is more convincing."
+     "body1": "These arguments explain why this position has so many supporters.",
+     "body2": "These reasons seem to me more convincing, which is why I favour this position."
     },
     "notes": [
      "Body 1 không có \"I think / I believe / In my opinion\". Ý kiến của bạn phải thấy rõ ở Body 2 và Conclusion.",
      "Không viết Body 1 quá mạnh và Body 2 quá yếu, vì sẽ lệch luận điểm. Body 2 phải sâu hơn Body 1.",
-     "Dùng \"On the one hand… On the other hand…\" để chuyển quan điểm. Không liệt kê ý, phải phân tích theo PEER.",
-     "Thiếu opinion thì mất điểm Task Response. Hợp với đề: Q1, Q3, Q5, Q6."
+     "Không liệt kê ý, phải phân tích theo PEER. Thiếu opinion thì mất điểm Task Response.",
+     "Hợp với đề: Q1, Q3, Q5, Q6."
     ]
    },
    {
@@ -1599,17 +1586,17 @@
      {
       "slot": "[paraphrase the topic]",
       "what": "Viết lại hiện tượng nêu trong đề.",
-      "example": "Western fast food chains have changed local eating habits"
+      "example": "Western fast food chains have changed the way local people eat"
      },
      {
       "slot": "[first cause] [second cause]",
-      "what": "Hai nguyên nhân khác nhau, trả lời \"vì sao xảy ra?\".",
-      "example": "powerful advertising / low price and convenience"
+      "what": "Hai nguyên nhân khác nhau, trả lời \"vì sao xảy ra?\", mỗi nguyên nhân là một mệnh đề.",
+      "example": "global brands advertise heavily / fast food is cheap and convenient"
      },
      {
       "slot": "[first solution] [second solution]",
-      "what": "Hai giải pháp, mỗi giải pháp xử lý một nguyên nhân (Cause 1 → Solution 1; Cause 2 → Solution 2).",
-      "example": "raise awareness of traditional food / support local food businesses"
+      "what": "Hai giải pháp, viết thành mệnh đề đủ chủ ngữ (Ai + should + làm gì). Mỗi giải pháp xử lý một nguyên nhân (Cause 1 → Solution 1).",
+      "example": "schools should teach children about local food / governments should support local food sellers"
      },
      {
       "slot": "[explanation] [example] [result]",
@@ -1626,29 +1613,29 @@
      {
       "id": "intro",
       "name": "INTRODUCTION",
-      "words": "60–80",
+      "words": "45–65",
       "purpose": "",
       "paras": [
        {
         "kind": "background",
-        "label": "Background statement – Paraphrase the topic",
+        "label": "Câu 1 – Paraphrase đề",
         "sents": [
          {
-          "en": "It is true that [paraphrase the topic].",
-          "role": "background"
-         },
-         {
-          "en": "This issue has become a growing concern, which makes it a subject of considerable debate.",
+          "en": "Nowadays, [paraphrase the topic].",
           "role": "background"
          }
         ]
        },
        {
         "kind": "thesis",
-        "label": "Thesis statement – Introduce causes and solutions",
+        "label": "Câu 2–3 – Báo trước nội dung",
         "sents": [
          {
-          "en": "This essay will examine the main causes of this issue before discussing several practical solutions that can be implemented to address it effectively.",
+          "en": "This has become a concern for many communities.",
+          "role": "thesis"
+         },
+         {
+          "en": "This essay will identify the main causes and then suggest realistic ways of dealing with them.",
           "role": "thesis"
          }
         ]
@@ -1665,7 +1652,7 @@
         "kind": "lead",
         "sents": [
          {
-          "en": "There are several reasons why this issue has become increasingly common.",
+          "en": "Two main factors help to explain why this is happening.",
           "role": "lead"
          }
         ]
@@ -1674,19 +1661,19 @@
         "kind": "point",
         "sents": [
          {
-          "en": "Firstly, [first cause].",
+          "en": "The first reason is that [first cause].",
           "role": "P"
          },
          {
-          "en": "This is because [explanation].",
+          "en": "The reasoning is simple: [explanation].",
           "role": "E"
          },
          {
-          "en": "For example, [specific example].",
+          "en": "This can be seen when [specific example].",
           "role": "X"
          },
          {
-          "en": "As a result, [result].",
+          "en": "The outcome is that [result].",
           "role": "R"
          }
         ]
@@ -1695,19 +1682,19 @@
         "kind": "point",
         "sents": [
          {
-          "en": "Secondly, [second cause].",
+          "en": "A second reason is that [second cause].",
           "role": "P"
          },
          {
-          "en": "In other words, [further explanation].",
+          "en": "Put another way, [further explanation].",
           "role": "E"
          },
          {
-          "en": "A clear example of this is [example].",
+          "en": "A typical case is that [example].",
           "role": "X"
          },
          {
-          "en": "Consequently, [result].",
+          "en": "In the end, [result].",
           "role": "R"
          }
         ]
@@ -1716,15 +1703,11 @@
         "kind": "key",
         "sents": [
          {
-          "en": "Therefore, based on the reasons discussed above, it is clear that these factors play a significant role in causing this issue.",
+          "en": "Together, these factors show how the situation has developed.",
           "role": "key"
          },
          {
-          "en": "However, it is also important to recognize that there are several practical solutions to address this problem.",
-          "role": "key"
-         },
-         {
-          "en": "These solutions should be carefully considered, as they can help reduce the negative effects of this issue and improve the current situation.",
+          "en": "Understanding them is the first step towards a solution, which the next paragraph proposes.",
           "role": "key"
          }
         ]
@@ -1741,7 +1724,7 @@
         "kind": "lead",
         "sents": [
          {
-          "en": "To address the causes mentioned above, I believe that several practical and effective measures should be considered.",
+          "en": "Each of these causes can be tackled directly through practical measures.",
           "role": "lead"
          }
         ]
@@ -1750,19 +1733,19 @@
         "kind": "point",
         "sents": [
          {
-          "en": "To begin with, [first solution].",
+          "en": "To start with, [first solution].",
           "role": "P"
          },
          {
-          "en": "This means that [explanation].",
+          "en": "This matters because [explanation].",
           "role": "E"
          },
          {
-          "en": "For instance, [specific example].",
+          "en": "One illustration is that [specific example].",
           "role": "X"
          },
          {
-          "en": "Consequently, [positive result].",
+          "en": "Because of this, [result].",
           "role": "R"
          }
         ]
@@ -1771,19 +1754,19 @@
         "kind": "point",
         "sents": [
          {
-          "en": "Furthermore, another effective solution would be to [second solution].",
+          "en": "In addition, [second solution].",
           "role": "P"
          },
          {
-          "en": "This can be explained by the fact that [explanation].",
+          "en": "What this means is that [further explanation].",
           "role": "E"
          },
          {
-          "en": "A good example of this is [example].",
+          "en": "Another illustration is that [example].",
           "role": "X"
          },
          {
-          "en": "As a result, [positive result].",
+          "en": "Therefore, [result].",
           "role": "R"
          }
         ]
@@ -1792,15 +1775,7 @@
         "kind": "key",
         "sents": [
          {
-          "en": "Therefore, based on the arguments presented above, I firmly believe that these solutions can play an important role in addressing this issue.",
-          "role": "key"
-         },
-         {
-          "en": "These measures not only help reduce the negative effects of the problem but also bring about positive changes in the long term.",
-          "role": "key"
-         },
-         {
-          "en": "For these reasons, I believe that these measures should be carefully considered and effectively implemented.",
+          "en": "Applied together, these measures address the roots of the problem rather than its symptoms, so they should lead to lasting improvement.",
           "role": "key"
          }
         ]
@@ -1810,26 +1785,22 @@
      {
       "id": "conclusion",
       "name": "CONCLUSION",
-      "words": "60–80",
+      "words": "45–65",
       "purpose": "",
       "paras": [
        {
         "kind": "conclusion",
         "sents": [
          {
-          "en": "In conclusion, it is clear that [topic] is mainly caused by [cause 1] and [cause 2].",
+          "en": "To conclude, [topic] is mainly driven by [cause 1] and [cause 2].",
           "role": "conclusion"
          },
          {
-          "en": "However, I believe that this issue can be effectively addressed through [solution 1] and [solution 2].",
+          "en": "These causes can be reduced through [solution 1] and [solution 2], each of which targets one of them directly.",
           "role": "conclusion"
          },
          {
-          "en": "While these causes should not be overlooked, it is equally important to take appropriate measures to address them.",
-          "role": "conclusion"
-         },
-         {
-          "en": "Therefore, if these solutions are implemented effectively, they can help improve the current situation and bring about long-term improvements.",
+          "en": "If such measures are applied consistently, the situation should improve over time.",
           "role": "conclusion"
          }
         ]
@@ -1838,14 +1809,14 @@
      }
     ],
     "short": {
-     "body1": "Therefore, these factors play a significant role in causing this issue.",
-     "body2": "Có thể bỏ câu khóa của Body 2 (như bài Q9), hoặc dùng: These measures can bring about long-term improvements."
+     "body1": "Understanding these factors is the first step towards a solution.",
+     "body2": "These measures address the roots of the problem and should lead to lasting improvement."
     },
     "notes": [
      "Causes ≠ Problems. Causes = vì sao hiện tượng này xảy ra. Problems = hiện tượng này gây ra hậu quả gì. Nếu đề hỏi causes mà viết hậu quả thì bị lạc đề.",
      "Giải pháp phải liên kết trực tiếp với nguyên nhân ở Body 1. Tư duy theo cặp: Cause 1 → Solution 1, Cause 2 → Solution 2.",
      "Công thức giải pháp: Ai thực hiện? → Làm gì? → Áp dụng như thế nào? → Kết quả gì? (chính phủ, trường học, doanh nghiệp, người dân).",
-     "Body 1 và Body 2 độ dài cân đối. Hợp với đề: Q9 (thức ăn nhanh phương Tây)."
+     "Hợp với đề: Q9 (thức ăn nhanh phương Tây)."
     ]
    },
    {
@@ -1860,17 +1831,17 @@
      {
       "slot": "[paraphrase the topic]",
       "what": "Viết lại hiện tượng trong đề.",
-      "example": "Cyberbullying is a growing concern among teenage Internet users"
+      "example": "More and more teenagers are being harassed on social media"
      },
      {
       "slot": "[first problem] [second problem]",
-      "what": "Hai hậu quả/vấn đề, trả lời \"gây ra điều gì?\".",
-      "example": "serious mental health problems / lower academic performance"
+      "what": "Hai hậu quả/vấn đề, trả lời \"gây ra điều gì?\", mỗi vấn đề là một mệnh đề.",
+      "example": "victims suffer mental health problems / their school results decline"
      },
      {
       "slot": "[first solution] [second solution]",
-      "what": "Hai giải pháp tương ứng với từng problem (Problem 1 → Solution 1).",
-      "example": "AI tools to detect harmful posts / school counselling programmes"
+      "what": "Hai giải pháp tương ứng với từng problem (Problem 1 → Solution 1), viết thành mệnh đề đủ chủ ngữ.",
+      "example": "platforms should detect harmful posts / schools should offer counselling"
      },
      {
       "slot": "[negative result] / [positive result]",
@@ -1882,29 +1853,29 @@
      {
       "id": "intro",
       "name": "INTRODUCTION",
-      "words": "60–80",
+      "words": "45–65",
       "purpose": "",
       "paras": [
        {
         "kind": "background",
-        "label": "Background statement – Paraphrase the topic",
+        "label": "Câu 1 – Paraphrase đề",
         "sents": [
          {
-          "en": "It is true that [paraphrase the topic].",
-          "role": "background"
-         },
-         {
-          "en": "This issue has become a growing concern, which makes it a subject of considerable debate.",
+          "en": "Nowadays, [paraphrase the topic].",
           "role": "background"
          }
         ]
        },
        {
         "kind": "thesis",
-        "label": "Thesis statement – Introduce problems and solutions",
+        "label": "Câu 2–3 – Báo trước nội dung",
         "sents": [
          {
-          "en": "This essay will examine the main problems caused by this issue before discussing several practical solutions that can be implemented to address them effectively.",
+          "en": "This development has caused several difficulties, and it is worth asking how they can be handled.",
+          "role": "thesis"
+         },
+         {
+          "en": "This essay will describe the main problems and then propose practical solutions to each one.",
           "role": "thesis"
          }
         ]
@@ -1921,7 +1892,7 @@
         "kind": "lead",
         "sents": [
          {
-          "en": "There are several serious problems associated with this issue.",
+          "en": "This development gives rise to two serious problems.",
           "role": "lead"
          }
         ]
@@ -1930,19 +1901,19 @@
         "kind": "point",
         "sents": [
          {
-          "en": "Firstly, [first problem].",
+          "en": "The first reason is that [first problem].",
           "role": "P"
          },
          {
-          "en": "This is because [explanation].",
+          "en": "The reasoning is simple: [explanation].",
           "role": "E"
          },
          {
-          "en": "For example, [specific example].",
+          "en": "This can be seen when [specific example].",
           "role": "X"
          },
          {
-          "en": "As a result, [negative result].",
+          "en": "The outcome is that [result].",
           "role": "R"
          }
         ]
@@ -1951,19 +1922,19 @@
         "kind": "point",
         "sents": [
          {
-          "en": "Secondly, [second problem].",
+          "en": "A second reason is that [second problem].",
           "role": "P"
          },
          {
-          "en": "In other words, [further explanation].",
+          "en": "Put another way, [further explanation].",
           "role": "E"
          },
          {
-          "en": "A clear example of this is [example].",
+          "en": "A typical case is that [example].",
           "role": "X"
          },
          {
-          "en": "Consequently, [negative result].",
+          "en": "In the end, [result].",
           "role": "R"
          }
         ]
@@ -1972,15 +1943,11 @@
         "kind": "key",
         "sents": [
          {
-          "en": "Therefore, based on the reasons discussed above, it is clear that these problems may have considerable negative effects.",
+          "en": "These problems show that the issue cannot be ignored.",
           "role": "key"
          },
          {
-          "en": "However, it is also important to recognize that there are several practical solutions to address these problems.",
-          "role": "key"
-         },
-         {
-          "en": "These solutions should be carefully considered, as they can help reduce the negative effects of this issue and improve the current situation.",
+          "en": "Fortunately, there are practical ways to respond to each of them.",
           "role": "key"
          }
         ]
@@ -1997,7 +1964,7 @@
         "kind": "lead",
         "sents": [
          {
-          "en": "To address the problems mentioned above, I believe that several practical and effective measures should be considered.",
+          "en": "Each of these problems can be addressed through practical action.",
           "role": "lead"
          }
         ]
@@ -2006,19 +1973,19 @@
         "kind": "point",
         "sents": [
          {
-          "en": "To begin with, [first solution].",
+          "en": "To start with, [first solution].",
           "role": "P"
          },
          {
-          "en": "This means that [explanation].",
+          "en": "This matters because [explanation].",
           "role": "E"
          },
          {
-          "en": "For instance, [specific example].",
+          "en": "One illustration is that [specific example].",
           "role": "X"
          },
          {
-          "en": "Consequently, [positive result].",
+          "en": "Because of this, [result].",
           "role": "R"
          }
         ]
@@ -2027,19 +1994,19 @@
         "kind": "point",
         "sents": [
          {
-          "en": "Furthermore, another effective solution would be to [second solution].",
+          "en": "In addition, [second solution].",
           "role": "P"
          },
          {
-          "en": "This can be explained by the fact that [explanation].",
+          "en": "What this means is that [further explanation].",
           "role": "E"
          },
          {
-          "en": "A good example of this is [example].",
+          "en": "Another illustration is that [example].",
           "role": "X"
          },
          {
-          "en": "As a result, [positive result].",
+          "en": "Therefore, [result].",
           "role": "R"
          }
         ]
@@ -2048,15 +2015,7 @@
         "kind": "key",
         "sents": [
          {
-          "en": "Therefore, based on the arguments presented above, I firmly believe that these solutions can play an important role in addressing this issue.",
-          "role": "key"
-         },
-         {
-          "en": "These measures not only help reduce the negative effects of the problem but also bring about positive changes in the long term.",
-          "role": "key"
-         },
-         {
-          "en": "For these reasons, I believe that these measures should be carefully considered and effectively implemented.",
+          "en": "Together, these steps respond directly to the problems described above and should bring lasting benefits.",
           "role": "key"
          }
         ]
@@ -2066,26 +2025,22 @@
      {
       "id": "conclusion",
       "name": "CONCLUSION",
-      "words": "60–80",
+      "words": "45–65",
       "purpose": "",
       "paras": [
        {
         "kind": "conclusion",
         "sents": [
          {
-          "en": "In conclusion, it is clear that [topic] can lead to several serious problems, particularly [problem 1] and [problem 2].",
+          "en": "To conclude, [topic] creates two main problems: [problem 1] and [problem 2].",
           "role": "conclusion"
          },
          {
-          "en": "However, I believe that these problems can be effectively addressed through [solution 1] and [solution 2].",
+          "en": "These can be addressed through [solution 1] and [solution 2], which respond to each problem in turn.",
           "role": "conclusion"
          },
          {
-          "en": "While these problems should not be overlooked, it is equally important to take appropriate measures to address them.",
-          "role": "conclusion"
-         },
-         {
-          "en": "Therefore, if these solutions are implemented effectively, they can help improve the current situation and bring about long-term improvements.",
+          "en": "With consistent action, the negative effects should gradually decrease.",
           "role": "conclusion"
          }
         ]
@@ -2094,8 +2049,8 @@
      }
     ],
     "short": {
-     "body1": "Therefore, these problems may have considerable negative effects.",
-     "body2": "These measures can bring about positive changes in the long term."
+     "body1": "These problems show that the issue cannot be ignored.",
+     "body2": "These steps respond directly to the problems above and should bring lasting benefits."
     },
     "notes": [
      "Problems = hậu quả. Nếu đề hỏi problems/impact mà bạn viết nguyên nhân thì dễ lạc đề.",
@@ -2117,22 +2072,22 @@
      {
       "slot": "[paraphrase the topic]",
       "what": "Viết lại xu hướng/hiện tượng trong đề.",
-      "example": "An increasing number of young people are opting to work from home"
+      "example": "Remote work is becoming the first choice of many young employees"
+     },
+     {
+      "slot": "[topic]",
+      "what": "Chủ đề gọn, dùng ở câu \"drawbacks of [topic]\" và Conclusion.",
+      "example": "remote work"
      },
      {
       "slot": "[first / second disadvantage]",
-      "what": "2 bất lợi khác bản chất.",
-      "example": "harder to learn from colleagues / weaker social connections"
+      "what": "2 bất lợi khác bản chất, mỗi bất lợi là một mệnh đề.",
+      "example": "home is full of distractions / workers feel isolated"
      },
      {
       "slot": "[first / second advantage]",
       "what": "2 lợi ích khác bản chất, đủ mạnh để thắng bất lợi.",
-      "example": "saves time and money / wider access to jobs"
-     },
-     {
-      "slot": "[topic]",
-      "what": "Chủ đề gọn, dùng ở câu \"associated with [topic]\" và Conclusion.",
-      "example": "working from home"
+      "example": "it gives flexible schedules / it cuts costs for employees and firms"
      },
      {
       "slot": "Conclusion: [disadvantage 1,2] [advantage 1,2]",
@@ -2144,29 +2099,29 @@
      {
       "id": "intro",
       "name": "INTRODUCTION",
-      "words": "60–80",
+      "words": "45–65",
       "purpose": "",
       "paras": [
        {
         "kind": "background",
-        "label": "Background statement – Paraphrase the topic",
+        "label": "Câu 1 – Paraphrase đề",
         "sents": [
          {
-          "en": "It is true that [paraphrase the topic].",
-          "role": "background"
-         },
-         {
-          "en": "This issue has both advantages and disadvantages, which makes it a subject of considerable debate.",
+          "en": "Nowadays, [paraphrase the topic].",
           "role": "background"
          }
         ]
        },
        {
         "kind": "thesis",
-        "label": "Thesis statement – Personal opinion",
+        "label": "Câu 2–3 – Quan điểm",
         "sents": [
          {
-          "en": "This essay will examine both the disadvantages and advantages before explaining why I believe that the latter are more significant.",
+          "en": "This development brings both drawbacks and benefits.",
+          "role": "thesis"
+         },
+         {
+          "en": "I will discuss the drawbacks first, and then explain why I believe the benefits are greater.",
           "role": "thesis"
          }
         ]
@@ -2183,7 +2138,7 @@
         "kind": "lead",
         "sents": [
          {
-          "en": "On the one hand, there are several disadvantages associated with [topic].",
+          "en": "The drawbacks of [topic] should be acknowledged first.",
           "role": "lead"
          }
         ]
@@ -2192,19 +2147,19 @@
         "kind": "point",
         "sents": [
          {
-          "en": "Firstly, [first disadvantage].",
+          "en": "The first reason is that [first disadvantage].",
           "role": "P"
          },
          {
-          "en": "This is because [explanation].",
+          "en": "The reasoning is simple: [explanation].",
           "role": "E"
          },
          {
-          "en": "For example, [specific example].",
+          "en": "This can be seen when [specific example].",
           "role": "X"
          },
          {
-          "en": "As a result, [negative result].",
+          "en": "The outcome is that [result].",
           "role": "R"
          }
         ]
@@ -2213,19 +2168,19 @@
         "kind": "point",
         "sents": [
          {
-          "en": "Secondly, [second disadvantage].",
+          "en": "A second reason is that [second disadvantage].",
           "role": "P"
          },
          {
-          "en": "In other words, [further explanation].",
+          "en": "Put another way, [further explanation].",
           "role": "E"
          },
          {
-          "en": "A clear example of this is [example].",
+          "en": "A typical case is that [example].",
           "role": "X"
          },
          {
-          "en": "Consequently, [negative result].",
+          "en": "In the end, [result].",
           "role": "R"
          }
         ]
@@ -2234,15 +2189,11 @@
         "kind": "key",
         "sents": [
          {
-          "en": "Therefore, based on the reasons discussed above, it is understandable why some people are concerned about these disadvantages.",
+          "en": "These drawbacks are genuine, so it is understandable that some people feel uneasy.",
           "role": "key"
          },
          {
-          "en": "However, it is also important to recognize that there are several significant advantages associated with this issue.",
-          "role": "key"
-         },
-         {
-          "en": "These advantages should be carefully considered, as they can help us understand the issue more clearly and from different perspectives.",
+          "en": "However, they are outweighed by the advantages discussed next.",
           "role": "key"
          }
         ]
@@ -2259,7 +2210,7 @@
         "kind": "lead",
         "sents": [
          {
-          "en": "On the other hand, I believe that [topic] offers more significant advantages, as these benefits can have a greater positive impact.",
+          "en": "In my view, however, the advantages of [topic] are more significant.",
           "role": "lead"
          }
         ]
@@ -2268,19 +2219,19 @@
         "kind": "point",
         "sents": [
          {
-          "en": "To begin with, [first advantage].",
+          "en": "To start with, [first advantage].",
           "role": "P"
          },
          {
-          "en": "This means that [explanation].",
+          "en": "This matters because [explanation].",
           "role": "E"
          },
          {
-          "en": "For instance, [specific example].",
+          "en": "One illustration is that [specific example].",
           "role": "X"
          },
          {
-          "en": "Consequently, [positive result].",
+          "en": "Because of this, [result].",
           "role": "R"
          }
         ]
@@ -2289,19 +2240,19 @@
         "kind": "point",
         "sents": [
          {
-          "en": "Furthermore, another important advantage is that [second advantage].",
+          "en": "In addition, [second advantage].",
           "role": "P"
          },
          {
-          "en": "This can be explained by the fact that [explanation].",
+          "en": "What this means is that [further explanation].",
           "role": "E"
          },
          {
-          "en": "A good example of this is [example].",
+          "en": "Another illustration is that [example].",
           "role": "X"
          },
          {
-          "en": "As a result, [positive result].",
+          "en": "Therefore, [result].",
           "role": "R"
          }
         ]
@@ -2310,15 +2261,7 @@
         "kind": "key",
         "sents": [
          {
-          "en": "Therefore, based on the arguments presented above, I firmly believe that [your view / this viewpoint should be given more attention].",
-          "role": "key"
-         },
-         {
-          "en": "This viewpoint not only considers many important factors but also helps us look at the issue in a balanced and practical way.",
-          "role": "key"
-         },
-         {
-          "en": "For these reasons, I believe that it is more reasonable and convincing than the other viewpoint.",
+          "en": "These benefits reach more people and last longer than the drawbacks above, which is why I consider them decisive.",
           "role": "key"
          }
         ]
@@ -2328,22 +2271,22 @@
      {
       "id": "conclusion",
       "name": "CONCLUSION",
-      "words": "60–80",
+      "words": "45–65",
       "purpose": "",
       "paras": [
        {
         "kind": "conclusion",
         "sents": [
          {
-          "en": "In conclusion, although I understand why some people are concerned about the disadvantages of [topic], especially [disadvantage 1 and disadvantage 2], I strongly believe that its advantages, such as [advantage 1 and advantage 2], are more significant.",
+          "en": "In conclusion, [topic] has some drawbacks, notably [disadvantage 1] and [disadvantage 2].",
           "role": "conclusion"
          },
          {
-          "en": "While both sides should be carefully considered, I believe that these benefits can have a greater positive impact.",
+          "en": "Nevertheless, its advantages, namely [advantage 1] and [advantage 2], count for more.",
           "role": "conclusion"
          },
          {
-          "en": "Therefore, I believe that the advantages outweigh the disadvantages.",
+          "en": "Overall, I believe the benefits outweigh the drawbacks.",
           "role": "conclusion"
          }
         ]
@@ -2352,14 +2295,14 @@
      }
     ],
     "short": {
-     "body1": "Therefore, it is understandable why some people are concerned about these disadvantages.",
-     "body2": "For these reasons, I believe that the advantages are more convincing."
+     "body1": "These drawbacks are genuine, but they are outweighed by the advantages discussed next.",
+     "body2": "These benefits reach more people and last longer, so I consider them decisive."
     },
     "notes": [
      "Body 1 chỉ bất lợi, Body 2 chỉ lợi ích. Hai body dài và sâu gần bằng nhau, không bỏ rơi bên nào.",
      "Mỗi body ≥ 2 luận điểm. Body 1: Main disadvantage → Explanation → Example → Negative result. Body 2: Main advantage → … → Positive result.",
      "Từ chỉ lợi ích: benefit, advantage, positive effect, merit. Từ chỉ bất lợi: drawback, disadvantage, negative effect, limitation.",
-     "Có thể thêm điều kiện cho quan điểm (xem bài mẫu Q2, Q4: \"provided that…\"). Hợp với đề: Q2, Q4."
+     "Muốn lập luận chắc hơn, có thể nêu điều kiện cho quan điểm (ví dụ \"as long as…\", \"provided that…\"). Hợp với đề: Q2, Q4."
     ]
    },
    {
@@ -2374,7 +2317,7 @@
      {
       "slot": "[paraphrase the topic]",
       "what": "Viết lại chủ đề chung của đề.",
-      "example": "University rankings often influence where students apply, although they may not reflect quality"
+      "example": "University rankings often shape where students apply, although they may not reflect quality"
      },
      {
       "slot": "[the main focus of question 1]",
@@ -2388,8 +2331,8 @@
      },
      {
       "slot": "[first / second main idea]",
-      "what": "2 ý để trả lời mỗi câu hỏi. Nếu câu hỏi yêu cầu opinion, phải nói rõ quan điểm.",
-      "example": "rankings simplify decision-making / link with prestige"
+      "what": "2 ý để trả lời mỗi câu hỏi, mỗi ý là một mệnh đề. Nếu câu hỏi yêu cầu opinion, phải nói rõ quan điểm.",
+      "example": "rankings simplify decision-making / rankings link with prestige"
      },
      {
       "slot": "Conclusion: [summary of the answer to question 1 / 2]",
@@ -2401,29 +2344,29 @@
      {
       "id": "intro",
       "name": "INTRODUCTION",
-      "words": "60–80",
+      "words": "45–65",
       "purpose": "",
       "paras": [
        {
         "kind": "background",
-        "label": "Background statement – Paraphrase the topic",
+        "label": "Câu 1 – Paraphrase đề",
         "sents": [
          {
-          "en": "It is true that [paraphrase the topic].",
-          "role": "background"
-         },
-         {
-          "en": "This issue has several important aspects, which makes it a subject of considerable debate.",
+          "en": "Nowadays, [paraphrase the topic].",
           "role": "background"
          }
         ]
        },
        {
         "kind": "thesis",
-        "label": "Thesis statement – Introduce the two questions",
+        "label": "Câu 2–3 – Báo trước hai câu hỏi",
         "sents": [
          {
-          "en": "This essay will examine both questions in detail and discuss the relevant arguments in order to provide a clearer and more balanced understanding of this issue.",
+          "en": "This raises two separate questions.",
+          "role": "thesis"
+         },
+         {
+          "en": "This essay will deal with [the main focus of question 1] first and then with [the main focus of question 2].",
           "role": "thesis"
          }
         ]
@@ -2440,7 +2383,7 @@
         "kind": "lead",
         "sents": [
          {
-          "en": "On the one hand, there are several important points related to [the main focus of question 1].",
+          "en": "Turning first to [the main focus of question 1], there are two points to make.",
           "role": "lead"
          }
         ]
@@ -2449,19 +2392,19 @@
         "kind": "point",
         "sents": [
          {
-          "en": "Firstly, [first main idea].",
+          "en": "The first reason is that [first main idea].",
           "role": "P"
          },
          {
-          "en": "This is because [explanation].",
+          "en": "The reasoning is simple: [explanation].",
           "role": "E"
          },
          {
-          "en": "For example, [specific example].",
+          "en": "This can be seen when [specific example].",
           "role": "X"
          },
          {
-          "en": "As a result, [result].",
+          "en": "The outcome is that [result].",
           "role": "R"
          }
         ]
@@ -2470,19 +2413,19 @@
         "kind": "point",
         "sents": [
          {
-          "en": "Secondly, [second main idea].",
+          "en": "A second reason is that [second main idea].",
           "role": "P"
          },
          {
-          "en": "In other words, [further explanation].",
+          "en": "Put another way, [further explanation].",
           "role": "E"
          },
          {
-          "en": "A clear example of this is [example].",
+          "en": "A typical case is that [example].",
           "role": "X"
          },
          {
-          "en": "Consequently, [result].",
+          "en": "In the end, [result].",
           "role": "R"
          }
         ]
@@ -2491,15 +2434,11 @@
         "kind": "key",
         "sents": [
          {
-          "en": "Therefore, based on the reasons discussed above, it is clear that these points play an important role in answering the first question.",
+          "en": "These points answer the first question.",
           "role": "key"
          },
          {
-          "en": "However, it is also important to recognize that there are several other important aspects related to the second question.",
-          "role": "key"
-         },
-         {
-          "en": "These aspects should be carefully considered, as they can help us understand the issue more clearly and from different perspectives.",
+          "en": "The second one, however, raises a different set of issues.",
           "role": "key"
          }
         ]
@@ -2516,7 +2455,7 @@
         "kind": "lead",
         "sents": [
          {
-          "en": "On the other hand, there are several important points related to [the main focus of question 2] that should be considered.",
+          "en": "Turning to [the main focus of question 2], two further points deserve attention.",
           "role": "lead"
          }
         ]
@@ -2525,19 +2464,19 @@
         "kind": "point",
         "sents": [
          {
-          "en": "To begin with, [first main idea].",
+          "en": "To start with, [first main idea].",
           "role": "P"
          },
          {
-          "en": "This means that [explanation].",
+          "en": "This matters because [explanation].",
           "role": "E"
          },
          {
-          "en": "For instance, [specific example].",
+          "en": "One illustration is that [specific example].",
           "role": "X"
          },
          {
-          "en": "Consequently, [result].",
+          "en": "Because of this, [result].",
           "role": "R"
          }
         ]
@@ -2546,19 +2485,19 @@
         "kind": "point",
         "sents": [
          {
-          "en": "Furthermore, another important point is that [second main idea].",
+          "en": "In addition, [second main idea].",
           "role": "P"
          },
          {
-          "en": "This can be explained by the fact that [explanation].",
+          "en": "What this means is that [further explanation].",
           "role": "E"
          },
          {
-          "en": "A good example of this is [example].",
+          "en": "Another illustration is that [example].",
           "role": "X"
          },
          {
-          "en": "As a result, [result].",
+          "en": "Therefore, [result].",
           "role": "R"
          }
         ]
@@ -2567,15 +2506,7 @@
         "kind": "key",
         "sents": [
          {
-          "en": "Therefore, based on the arguments presented above, it is clear that these points play an important role in answering the second question.",
-          "role": "key"
-         },
-         {
-          "en": "They not only highlight several important aspects of the issue but also help us look at it in a balanced and practical way.",
-          "role": "key"
-         },
-         {
-          "en": "For these reasons, I believe that these points should be carefully considered.",
+          "en": "These points complete the answer to the second question and show how the two issues are connected.",
           "role": "key"
          }
         ]
@@ -2585,26 +2516,22 @@
      {
       "id": "conclusion",
       "name": "CONCLUSION",
-      "words": "60–80",
+      "words": "45–65",
       "purpose": "",
       "paras": [
        {
         "kind": "conclusion",
         "sents": [
          {
-          "en": "In conclusion, regarding the first question, it is clear that [summary of the answer to question 1], particularly considering [main idea 1 and main idea 2 of Body 1].",
+          "en": "To sum up, in answer to the first question, [summary of the answer to question 1], mainly because of [main idea 1 and main idea 2 of Body 1].",
           "role": "conclusion"
          },
          {
-          "en": "Regarding the second question, [summary of the answer to question 2], especially considering [main idea 1 and main idea 2 of Body 2].",
+          "en": "As for the second, [summary of the answer to question 2], given [main idea 1 and main idea 2 of Body 2].",
           "role": "conclusion"
          },
          {
-          "en": "Both aspects play an important role in understanding this issue.",
-          "role": "conclusion"
-         },
-         {
-          "en": "Therefore, considering both questions can help us look at the issue in a more balanced and practical way.",
+          "en": "Together, these answers give a balanced picture of the issue.",
           "role": "conclusion"
          }
         ]
@@ -2613,14 +2540,14 @@
      }
     ],
     "short": {
-     "body1": "Therefore, these points play an important role in answering the first question.",
-     "body2": "Therefore, these points should be carefully considered."
+     "body1": "These points answer the first question.",
+     "body2": "These points complete the answer to the second question."
     },
     "notes": [
      "Xác định rõ Question 1 hỏi gì, Question 2 hỏi gì trước khi viết. Bỏ sót một câu là mất điểm Task Response.",
      "Body 1 chỉ trả lời câu hỏi 1, Body 2 chỉ trả lời câu hỏi 2 và không lặp lại ý của Body 1.",
      "Nếu một câu hỏi yêu cầu quan điểm (ví dụ \"whether… reliable\"), phải thể hiện rõ quan điểm cá nhân (xem Q10).",
-     "Từ nối nên dùng: Regarding the first question, Firstly, Secondly, Turning to the second question, Furthermore, Therefore, In conclusion."
+     "Từ nối nên dùng: Turning first to…, Turning to…, To start with, In addition, As for the second, To sum up."
     ]
    }
   ]
@@ -8279,43 +8206,51 @@
   ],
   "linkers": [
    {
-    "func": "Thêm ý / liệt kê",
+    "func": "Nêu luận điểm",
     "items": [
-     "Firstly",
-     "Secondly",
-     "To begin with",
+     "The first reason is that…",
+     "A second reason is that…",
+     "To start with",
+     "In addition",
      "Furthermore",
      "Moreover",
-     "In addition",
-     "Another important reason is that…"
+     "Firstly",
+     "Secondly"
     ]
    },
    {
     "func": "Giải thích",
     "items": [
+     "The reasoning is simple:",
+     "Put another way",
+     "This matters because…",
+     "What this means is that…",
      "This is because…",
-     "This means that…",
-     "In other words…",
-     "This can be explained by the fact that…"
+     "In other words,"
     ]
    },
    {
     "func": "Ví dụ",
     "items": [
+     "This can be seen when…",
+     "A typical case is that…",
+     "One illustration is that…",
+     "Another illustration is that…",
      "For example",
      "For instance",
-     "A clear example of this is…",
-     "A good example of this is…",
      "such as…"
     ]
    },
    {
     "func": "Kết quả",
     "items": [
+     "The outcome is that…",
+     "In the end",
+     "Because of this",
+     "Therefore",
+     "Over time",
      "As a result",
      "Consequently",
-     "Therefore",
-     "Thus",
      "This leads to…"
     ]
    },
@@ -8354,11 +8289,13 @@
    {
     "func": "Kết luận",
     "items": [
-     "In conclusion",
      "To sum up",
+     "To conclude",
+     "In summary",
+     "All things considered",
+     "On balance",
      "Overall",
-     "Therefore",
-     "I believe that…"
+     "In conclusion"
     ]
    }
   ],
@@ -8517,7 +8454,7 @@
   "when": [
    "Dùng phần này khi nào?",
    "Các mẫu ở Phần B đã đủ để làm bài. Phần G dành cho lúc bạn muốn thay câu bằng cách diễn đạt học thuật hơn. Hãy thay từng cụm vào mẫu ở Phần B, không cần học thuộc cả đoạn.",
-   "Các mẫu câu nâng cao dùng cho 4 dạng chính (Argumentative, Problem–Solution, Advantages–Disadvantages, Two-question). Bản dịch tiếng Việt có trong PDF gốc."
+   "Các mẫu câu nâng cao (G5) được viết riêng cho 4 dạng chính (Argumentative, Problem–Solution, Advantages–Disadvantages, Two-question). Các kho cụm G1–G4 là danh sách cụm từ tham khảo từ file PDF \"mẹo nâng cao\", đã chọn lọc và có nghĩa tiếng Việt."
   ],
   "causes": [
    {
@@ -8931,13 +8868,13 @@
       "focus": "",
       "sents": [
        {
-        "en": "In recent years, the debate surrounding whether [Topic] should be implemented or supported has attracted significant attention from policy makers, academics, and the public alike."
+        "en": "Few questions divide public opinion as sharply as whether [Topic]."
        },
        {
-        "en": "While a section of society contends that [Opposing View] offers practical short-term advantages, I firmly maintain that [Your Opinion] is fundamentally more beneficial."
+        "en": "Some argue that [Opposing View], pointing to its immediate practical appeal."
        },
        {
-        "en": "This stance is supported by its far-reaching positive impacts on both individual well-being and long-term societal progress."
+        "en": "I take a different position: [Your Opinion] serves both individuals and society far better over the long run."
        }
       ]
      },
@@ -8946,13 +8883,13 @@
       "focus": "",
       "sents": [
        {
-        "en": "On the one hand, it is understandable why some individuals advocate for [Opposing View / Point 1]."
+        "en": "It is easy to see why [Opposing View / Point 1] attracts supporters."
        },
        {
-        "en": "Proponents of this perspective argue that [Reason 1], which can immediately result in [Short-term Effect]."
+        "en": "Its advocates maintain that [Reason 1], which can deliver [Short-term Effect] without delay."
        },
        {
-        "en": "Furthermore, historical and empirical evidence suggests that [Supporting Example], thereby providing a compelling justification for this approach in specific economic or social contexts."
+        "en": "They also cite [Supporting Example] as proof that the approach works in particular circumstances."
        }
       ]
      },
@@ -8961,13 +8898,13 @@
       "focus": "",
       "sents": [
        {
-        "en": "On the other hand, I strongly align with the conviction that [Your Main Argument] is far more crucial for sustainable development."
+        "en": "Nevertheless, I am convinced that [Your Main Argument] deserves priority."
        },
        {
-        "en": "First and foremost, taking decisive action regarding [Action / Strategy] not only addresses the root causes of [Problem] but also lays a robust foundation for future growth."
+        "en": "Acting on [Action / Strategy] tackles the underlying causes of [Problem] instead of its symptoms, and it creates a stable base for later progress."
        },
        {
-        "en": "Consequently, failing to prioritize this strategy would inevitably exacerbate existing disparities and severely hinder overall societal advancement."
+        "en": "Ignoring this strategy would widen existing gaps and slow social development."
        }
       ]
      },
@@ -8976,13 +8913,10 @@
       "focus": "",
       "sents": [
        {
-        "en": "In conclusion, while there are valid arguments supporting [Opposing View] in certain limited situations, the long-term advantages of [Your View] are fundamentally more convincing."
+        "en": "To conclude, [Opposing View] may be useful in a few narrow situations, but the lasting benefits of [Your View] make it the stronger position."
        },
        {
-        "en": "It is imperative that governments, educational institutions, and community leaders collaborate to enforce comprehensive frameworks and educational initiatives."
-       },
-       {
-        "en": "Only through such coordinated efforts can society ensure a prosperous, equitable, and sustainable environment for future generations."
+        "en": "Governments, schools and community leaders therefore need to work together on clear rules and education programmes, so that future generations inherit a fairer and more sustainable society."
        }
       ]
      }
@@ -8996,13 +8930,13 @@
       "focus": "",
       "sents": [
        {
-        "en": "In the contemporary digital and globalized era, the rapid escalation of [Problem] has emerged as a formidable challenge that severely threatens environmental stability and public well-being."
+        "en": "The rapid growth of [Problem] has become one of the most pressing challenges of our time, affecting both public well-being and the wider environment."
        },
        {
-        "en": "This alarming issue stems from a combination of systemic shortcomings and individual behavior."
+        "en": "It results from a mix of weak institutions and everyday habits."
        },
        {
-        "en": "This essay will examine the primary underlying causes of this phenomenon and propose a range of pragmatic, multi-faceted solutions to mitigate its adverse impacts."
+        "en": "This essay explains the main causes and proposes a set of realistic, joined-up remedies."
        }
       ]
      },
@@ -9011,16 +8945,16 @@
       "focus": "CAUSES",
       "sents": [
        {
-        "en": "There are several major factors contributing to the aggravation of [Problem]."
+        "en": "Several factors keep [Problem] growing."
        },
        {
-        "en": "The primary cause stems from [Cause 1], which frequently leaves individuals lacking the necessary awareness and resources to protect themselves or act responsibly."
+        "en": "The first is [Cause 1]: many people lack the knowledge or resources needed to protect themselves or to act responsibly."
        },
        {
-        "en": "Additionally, the situation is further exacerbated by [Cause 2], creating a permissive environment where harmful practices can flourish without adequate institutional supervision."
+        "en": "A second factor is [Cause 2], which creates conditions where harmful behaviour goes largely unchecked."
        },
        {
-        "en": "As a result, affected communities endure severe psychological stress and financial loss."
+        "en": "Communities therefore face heavy emotional and financial costs."
        }
       ]
      },
@@ -9029,16 +8963,16 @@
       "focus": "SOLUTIONS",
       "sents": [
        {
-        "en": "To combat this multifaceted issue effectively, a coordinated response involving multiple stakeholders is urgently required."
+        "en": "Tackling a problem of this size takes action from several parties at once."
        },
        {
-        "en": "On a governmental level, authorities must enact strict regulatory legal frameworks and impose severe financial penalties on violators to serve as a powerful deterrent."
+        "en": "Governments should pass firm regulations and back them with meaningful penalties, so that offenders think twice."
        },
        {
-        "en": "Concurrently, educational institutions and media outlets should launch public awareness campaigns to equip citizens with essential life skills and digital literacy."
+        "en": "Schools and the media can run awareness campaigns that teach practical skills and digital literacy."
        },
        {
-        "en": "Furthermore, private corporations ought to invest in eco-friendly technology to eliminate potential risks at their origin."
+        "en": "Companies, for their part, should invest in cleaner technology that removes risks at the source."
        }
       ]
      },
@@ -9047,13 +8981,10 @@
       "focus": "",
       "sents": [
        {
-        "en": "To sum up, while [Problem] poses significant threats to human health, economic stability, and social harmony, it is by no means an insurmountable obstacle."
+        "en": "In short, although [Problem] threatens health, economic stability and social harmony, it can be overcome."
        },
        {
-        "en": "By combining rigorous legislative enforcement with continuous community education and technological innovation, society can successfully eradicate this pressing threat."
-       },
-       {
-        "en": "Taking these decisive actions today will ensure a safer, healthier, and more sustainable world for future generations."
+        "en": "Strong enforcement, continuous public education and technological innovation, used together, can bring it under control and leave a safer and more sustainable world for the next generation."
        }
       ]
      }
@@ -9067,13 +8998,13 @@
       "focus": "",
       "sents": [
        {
-        "en": "In recent years, the emergence of [Topic/Trend] has significantly reshaped how individuals live, work, and interact within modern society."
+        "en": "Over the past decade, [Topic/Trend] has changed the way people live, work and communicate."
        },
        {
-        "en": "While it is undeniable that this trend introduces certain drawbacks regarding social isolation and security risks, I firmly believe that its benefits are far more substantial."
+        "en": "It certainly carries risks, such as social isolation and security concerns."
        },
        {
-        "en": "The positive contributions it makes to economic efficiency, personal flexibility, and global connectivity far outweigh any potential shortcomings."
+        "en": "Even so, I believe its contribution to efficiency, flexibility and global connection is far greater."
        }
       ]
      },
@@ -9082,16 +9013,16 @@
       "focus": "DISADVANTAGES",
       "sents": [
        {
-        "en": "On the one hand, adopting [Topic/Trend] is not without its distinct disadvantages that warrant careful consideration."
+        "en": "The drawbacks of [Topic/Trend] deserve serious attention."
        },
        {
-        "en": "The most immediate concern is that [Disadvantage 1], which frequently leads to diminished physical health and reduced face-to-face interpersonal communication."
+        "en": "The most obvious one is that [Disadvantage 1], which can weaken physical health and reduce face-to-face contact."
        },
        {
-        "en": "Additionally, individuals may experience [Disadvantage 2], particularly when proper regulatory guidance and self-discipline are lacking."
+        "en": "Another is [Disadvantage 2], especially where guidance and self-discipline are missing."
        },
        {
-        "en": "Over time, these negative consequences can create considerable stress and disrupt work-life balance."
+        "en": "Over time, these effects can build stress and blur the line between work and rest."
        }
       ]
      },
@@ -9100,16 +9031,16 @@
       "focus": "ADVANTAGES",
       "sents": [
        {
-        "en": "On the other hand, the advantages associated with [Topic/Trend] are overwhelmingly positive and play a transformative role in contemporary development."
+        "en": "Yet the benefits are considerably larger."
        },
        {
-        "en": "First and foremost, it offers unparalleled convenience by allowing people to [Advantage 1], thereby saving substantial amounts of time and financial resources."
+        "en": "Above all, [Topic/Trend] makes it possible to [Advantage 1], which saves people both time and money."
        },
        {
-        "en": "Furthermore, this phenomenon opens up extensive career and educational opportunities for individuals in underdeveloped regions."
+        "en": "It also widens access to jobs and education for those living far from major cities."
        },
        {
-        "en": "Consequently, the long-term socio-economic gains clearly dwarf its initial drawbacks."
+        "en": "In the long run, these social and economic gains clearly exceed the initial costs."
        }
       ]
      },
@@ -9118,10 +9049,10 @@
       "focus": "",
       "sents": [
        {
-        "en": "In conclusion, while the expansion of [Topic/Trend] presents minor challenges concerning mental strain and digital security, these issues can be effectively managed through proper regulation and self-awareness."
+        "en": "Overall, [Topic/Trend] brings manageable challenges, mainly mental strain and digital security, and sensible regulation and personal awareness can deal with them."
        },
        {
-        "en": "The overall merits in terms of operational efficiency, global integration, and enhanced quality of life demonstrate that the advantages convincingly outweigh the disadvantages."
+        "en": "Given its gains in efficiency, integration and quality of life, I conclude that the advantages clearly outweigh the disadvantages."
        }
       ]
      }
@@ -9135,13 +9066,10 @@
       "focus": "",
       "sents": [
        {
-        "en": "In recent years, [Topic] has become an increasingly prominent phenomenon, sparking widespread discussion across academic, political, and social spheres."
+        "en": "[Topic] has moved to the centre of public debate in recent years, and it prompts two questions: why is it happening, and is it good or bad for society?"
        },
        {
-        "en": "This situation gives rise to two critical inquiries regarding the fundamental reasons behind this development and its long-term impact on community welfare."
-       },
-       {
-        "en": "This essay will address both questions by first analyzing the main factors driving this trend and then evaluating whether its overall consequences are positive or negative for society."
+        "en": "This essay answers the first by looking at the forces behind the trend, and the second by weighing its likely consequences."
        }
       ]
      },
@@ -9150,13 +9078,13 @@
       "focus": "QUESTION 1",
       "sents": [
        {
-        "en": "Regarding the primary reasons for [Topic], several key factors play a decisive role in accelerating this phenomenon."
+        "en": "Several forces explain [Topic]."
        },
        {
-        "en": "The main cause is that [Reason 1 for Question 1], which creates strong pressure on individuals to modify their lifestyle and decision-making processes."
+        "en": "The main one is [Reason 1 for Question 1], which pushes people to change their habits and choices."
        },
        {
-        "en": "Furthermore, this trend is further fueled by [Reason 2 for Question 1], as modern infrastructure and digital platforms make this choice significantly more accessible than in the past."
+        "en": "In addition, [Reason 2 for Question 1] has made the option far easier to access, thanks to modern infrastructure and digital platforms."
        }
       ]
      },
@@ -9165,16 +9093,13 @@
       "focus": "QUESTION 2",
       "sents": [
        {
-        "en": "Turning to the second issue regarding [Question 2 Topic], I firmly maintain that the outcomes of this phenomenon are predominantly [Positive/Negative]."
+        "en": "As for [Question 2 Topic], I believe the effects are mostly [Positive/Negative]."
        },
        {
-        "en": "On the one hand, it fosters [Key Effect 1], allowing society to optimize its resources and improve overall living standards."
+        "en": "On the positive side, [Key Effect 1] helps society use its resources more wisely and raises living standards."
        },
        {
-        "en": "On the other hand, if left unregulated, it may lead to [Key Effect 2], which could harm social cohesion and vulnerable demographics."
-       },
-       {
-        "en": "Therefore, implementing proactive policies is essential."
+        "en": "On the negative side, [Key Effect 2] may weaken social ties and hurt vulnerable groups if nobody regulates it, so early policy action is advisable."
        }
       ]
      },
@@ -9183,28 +9108,23 @@
       "focus": "",
       "sents": [
        {
-        "en": "In conclusion, [Topic] is driven by a combination of socio-economic shifts, technological developments, and changing consumer preferences."
+        "en": "To summarise, [Topic] arises from economic change, new technology and shifting preferences."
        },
        {
-        "en": "While this trend yields noteworthy advantages in terms of innovation and convenience, its potential negative side effects on public health and equity must not be overlooked."
+        "en": "It offers real gains in innovation and convenience, but its risks to public health and fairness should not be ignored."
        },
        {
-        "en": "Through thoughtful governance, educational guidance, and strategic investments, society can navigate these changes effectively and secure sustainable benefits for everyone."
+        "en": "With careful governance and good education, societies can enjoy the benefits while limiting the harm."
        }
       ]
      }
     ]
    }
   ],
-  "plan": [
-   "Kế hoạch 60 phút (từ PDF)",
-   "Bước 1 (5 phút) – Đọc đề và xác định dạng: chọn đúng 1 trong 4 template; xác định đúng số từ yêu cầu để điều chỉnh độ dài thân bài.",
-   "Bước 2 (45 phút) – Triển khai theo template: áp dụng câu mở bài, kết bài đã thuộc; ghép cụm từ nguyên nhân/lợi ích/bất lợi vào [Reason], [Advantage], [Disadvantage]; dùng câu ví dụ mẫu làm bằng chứng cho thân bài.",
-   "Bước 3 (10 phút) – Kiểm lỗi: hòa hợp chủ ngữ – động từ, thì, chính tả, từ nối giữa các câu."
-  ]
+  "plan": []
  },
  "H": {
-  "intro": "Mỗi đề có: đề gốc và bản dịch, dạng bài và mẫu dùng, quan điểm chọn, dàn ý đã điền mẫu (Khía cạnh → Main idea → Explanation → Example → Result), bài mẫu và từ vựng. Đề Q2, Q4, Q6 dùng bài mẫu có sẵn trong tài liệu (SU26, SP26, FA25); 7 đề còn lại là bài mới viết theo template.",
+  "intro": "Mỗi đề có: đề gốc và bản dịch, dạng bài và mẫu dùng, quan điểm chọn, dàn ý đã điền mẫu (Khía cạnh → Main idea → Explanation → Example → Result), bài mẫu và từ vựng. Cả 10 bài mẫu đều được viết mới theo template ở Phần B, nên khung câu và từ nối khớp với mẫu bạn đang học.",
   "questions": [
    {
     "id": "Q1",
@@ -9219,7 +9139,7 @@
     "stance": [
      "Chọn: robot quan trọng cho tương lai (Body 2). Quan điểm đối lập (Body 1): robot nguy hiểm, gây hại xã hội. Có thể đổi phía nếu bạn có ý riêng, nhưng Body 2 luôn là phía bạn chọn."
     ],
-    "paraphrase": "Opinions are divided over whether robots are dangerous to society or essential to humanity's future development.",
+    "paraphrase": "People hold different opinions about whether robots endanger society or are essential to humanity's future development.",
     "words": "350–400",
     "source": "Mới",
     "template": "B2",
@@ -9264,14 +9184,14 @@
       ]
      }
     ],
-    "essayNote": "Bài mới viết theo template B2. Từ nối khung PEER in đậm.",
+    "essayNote": "Bài viết theo template B2. Từ nối khung PEER in đậm.",
     "essay": [
-     "Opinions are divided over whether robots are dangerous to society or essential to humanity's future development. Both perspectives have reasonable arguments, which makes this issue a subject of considerable debate. This essay will examine the arguments on both sides before explaining why I find the latter viewpoint more convincing.",
-     "On the one hand, there are several reasons why some people support the idea that robots have negative effects on society. Firstly, robots may lead to job losses. This is because companies can use machines to perform repetitive tasks instead of employing workers. For example, many car factories now use robotic arms to assemble vehicles that were once built by hundreds of employees. As a result, workers without suitable skills may face the risk of unemployment. Secondly, people may become overly dependent on robots. In other words, individuals may rely on machines to carry out even simple tasks. A clear example of this is a household that uses robot cleaners and voice assistants for almost every chore. Consequently, its members may gradually lose practical skills. Therefore, it is understandable why some people are worried about robots.",
-     "On the other hand, I believe that robots are crucial for human development, as this viewpoint is supported by more convincing arguments. To begin with, robots improve safety and productivity. This means that machines can carry out work that is dangerous or exhausting for humans. For instance, robots inspect nuclear power plants and assist surgeons in complicated operations. Consequently, fewer people are injured and the quality of work improves. Furthermore, robots create new opportunities. This can be explained by the fact that the technology requires skilled workers to design, program and maintain it. A good example of this is the growing number of robotics engineers in healthcare and manufacturing. As a result, workers can move from repetitive jobs to better-paid and more creative careers. For these reasons, I believe that this viewpoint is more convincing.",
-     "In conclusion, although I understand why some people believe that robots are dangerous, especially because of job losses and technological dependence, I strongly believe that they are essential for the future due to their contribution to safety, productivity and new careers. While both sides have reasonable arguments, I find the latter more convincing."
+     "People hold different opinions about whether robots endanger society or are essential to humanity's future development. Each side has some merit, so both deserve a fair hearing. In this essay, I will outline the case for each position and then explain why I find the second one stronger.",
+     "Supporters of the first idea, that robots harm society, put forward two main arguments. The first reason is that robots may destroy jobs. The reasoning is simple: companies can use machines for repetitive tasks instead of paying workers. This can be seen when car factories replace hundreds of assembly workers with robotic arms. The outcome is that employees without suitable skills face the risk of unemployment. A second reason is that people may become overly dependent on machines. Put another way, individuals might let robots handle even simple chores. A typical case is that a household relies on robot cleaners and voice assistants for almost every task. In the end, its members may gradually lose practical skills such as cooking and basic repairs. These arguments explain why this position has so many supporters.",
+     "Personally, I side with the view that robots are essential for the future, for reasons that I find more convincing. To start with, robots make work safer and more productive. This matters because machines can take over tasks that are dangerous or exhausting for people. One illustration is that robots inspect nuclear power plants and assist surgeons during delicate operations. Because of this, fewer workers are injured and the quality of work improves, so output rises as well. In addition, robots create new kinds of employment. What this means is that the technology needs skilled people to design, program and maintain it. Another illustration is that hospitals and factories now recruit robotics engineers. Therefore, workers can move from repetitive jobs into better-paid and more creative careers. These reasons seem to me more convincing, which is why I favour this position.",
+     "In summary, those who fear robots point to job losses and technological dependence, and their concerns are understandable. Nevertheless, I believe that robots are essential to humanity's progress, because of their contribution to safety, productivity and new careers. On balance, this position seems to me the stronger one."
     ],
-    "essayWordsText": "Số từ: 373 từ (đề yêu cầu 350–400)",
+    "essayWordsText": "Số từ: 369 từ (đề yêu cầu 350–400)",
     "vocab": [
      {
       "en": "lead to job losses",
@@ -9327,36 +9247,36 @@
     "promptVi": "Việc chấp nhận rủi ro là quan trọng trong cả công việc và đời sống cá nhân. Theo bạn, lợi ích của việc chấp nhận rủi ro có lớn hơn những bất lợi không?",
     "typeText": "B5. ADVANTAGES AND DISADVANTAGES ESSAY – OUTWEIGH (xem Phần B). Yêu cầu 350–400 từ, 60 phút.",
     "stance": [
-     "Chọn: lợi ích lớn hơn khi có chuẩn bị (quan điểm có điều kiện). Giữ đủ cả hai phạm vi \"professional and personal\" ở mọi đoạn."
+     "Chọn: lợi ích lớn hơn, nếu rủi ro được chuẩn bị cẩn thận. Giữ đủ cả hai phạm vi \"professional and personal\" trong bài."
     ],
-    "paraphrase": "Taking risks can play an important role in both our careers and our personal lives.",
+    "paraphrase": "Nowadays, many people believe that taking risks, such as changing jobs or moving abroad, is important in both their careers and their personal lives.",
     "words": "350–400",
-    "source": "Tài liệu",
+    "source": "Mới",
     "template": "B5",
     "guide": [
-     "Đọc đề: khoanh \"professional and personal lives\" để giữ đủ hai phạm vi. Có thể so sánh theo mức độ kiểm soát tổn thất và thời gian duy trì lợi ích.",
-     "Mở bài: diễn đạt lại bằng \"play an important role\", \"our careers\". Dùng \"Although …, I believe …\" để thừa nhận bất lợi và nêu lợi ích lớn hơn khi có chuẩn bị. Câu 3 báo trước 2 lợi ích: phát triển kỹ năng và tìm cơ hội mới.",
-     "Thân bài 1: mở bằng \"Admittedly\" để thừa nhận bất lợi. Đặt mất thu nhập khi khởi nghiệp cạnh cô đơn khi chuyển nơi ở để bao quát hai phạm vi, rồi nêu cách giảm thiệt hại (quỹ dự phòng, thử ý tưởng quy mô nhỏ).",
-     "Thân bài 2: gắn nhiệm vụ khó với kỹ năng lãnh đạo, gắn sống xa nơi quen thuộc với khả năng thích nghi. Câu \"Even if promotion does not follow immediately\" cho thấy kỹ năng vẫn có giá trị khi phần thưởng chưa đến.",
-     "Kết bài: thừa nhận tổn thất có thật, khẳng định lợi ích lớn hơn nhờ kỹ năng và cơ hội. Nhắc cả công việc lẫn đời sống cá nhân, giữ điều kiện đã nêu ở mở bài."
+     "Đọc đề: \"both professional and personal lives\" nghĩa là các ý nên chạm được cả công việc lẫn đời sống riêng. Đề có \"outweigh\" nên phải kết luận rõ bên nào nặng hơn.",
+     "Mở bài: câu 1 paraphrase và nêu vài ví dụ rủi ro (đổi việc, ra nước ngoài). Câu 2–3 báo trước thứ tự: bất lợi trước, lợi ích sau, và lợi ích lớn hơn.",
+     "Body 1 (bất lợi): hai ý khác bản chất: mất tự tin sau thất bại (khía cạnh tâm lý) và lãng phí thời gian (khía cạnh thời gian). Kết đoạn bằng ý \"có thật nhưng bị lợi ích vượt qua\".",
+     "Body 2 (lợi ích): mở ra cơ hội mà lựa chọn an toàn không có (nghề nghiệp) và rèn khả năng phục hồi sau thất bại (kỹ năng sống). Kết đoạn bằng ý \"lợi ích bền hơn nên mang tính quyết định\".",
+     "Kết bài: nhắc lại 2 bất lợi + 2 lợi ích và thêm điều kiện \"chuẩn bị cẩn thận\" để quan điểm không tuyệt đối."
     ],
     "outline": [
      {
       "title": "BODY 1 – Disadvantages",
       "points": [
        {
-        "aspect": "Money / Career",
-        "main": "taking risks can cause financial loss",
-        "explain": "someone leaves a secure job and loses a dependable income before the venture is profitable",
-        "example": "starting a business",
-        "result": "financial problems → limit with an emergency fund"
+        "aspect": "Health / Skills",
+        "main": "a failed risk can damage confidence",
+        "explain": "people who invest heavily blame themselves when a decision goes wrong",
+        "example": "an entrepreneur closes a start-up and is afraid to try again",
+        "result": "anxiety and self-doubt; may avoid ambitious plans"
        },
        {
-        "aspect": "Relationships",
-        "main": "taking risks can cause loneliness and stress",
-        "explain": "moving to an unfamiliar city strains existing relationships",
-        "example": "people with dependants or limited savings",
-        "result": "prepare: research challenges, test ideas on a small scale"
+        "aspect": "Time / Career",
+        "main": "risks can waste time",
+        "explain": "years spent on a failed plan cannot be recovered",
+        "example": "a student switches degrees twice and graduates late",
+        "result": "begins a career behind peers"
        }
       ]
      },
@@ -9364,78 +9284,70 @@
       "title": "BODY 2 – Advantages",
       "points": [
        {
-        "aspect": "Skills / Career",
-        "main": "risks build lasting professional skills",
-        "explain": "demanding assignments give experience that routine duties rarely provide",
-        "example": "a junior employee leads an unfamiliar project",
-        "result": "leadership and problem-solving skills remain useful later"
+        "aspect": "Career",
+        "main": "risks open doors that safe choices never reach",
+        "explain": "routine decisions tend to produce routine results",
+        "example": "an employee applies for an overseas post and gets a senior role early",
+        "result": "career advances faster"
        },
        {
-        "aspect": "Skills / Culture",
-        "main": "risks build confidence and adaptability",
-        "explain": "living away from familiar support means solving problems independently",
-        "example": "studying abroad or joining a new community",
-        "result": "better later decisions and relationships"
+        "aspect": "Skills",
+        "main": "risks develop resilience",
+        "explain": "people who survive setbacks learn how to recover and adapt",
+        "example": "a founder whose first venture failed runs the second more carefully",
+        "result": "handles future uncertainty with confidence"
        }
       ]
      }
     ],
-    "essayNote": "Bài mẫu có sẵn trong tài liệu, được giữ nguyên nội dung.",
+    "essayNote": "Bài viết theo template B5. Từ nối khung PEER in đậm.",
     "essay": [
-     "Taking risks can play an important role in both our careers and our personal lives. Although taking risks can lead to financial problems or stress, I believe the benefits outweigh the drawbacks when people plan carefully. In both areas of life, taking a well-planned risk can help people develop new skills and find new opportunities.",
-     "Admittedly, taking risks can have serious consequences. Someone who leaves a secure position to start a business may lose a dependable income before the new venture becomes profitable. Similarly, moving to an unfamiliar city can create loneliness and strain existing relationships. These difficulties are especially significant for people with dependants or limited savings. However, they demonstrate the importance of preparation rather than proving that uncertainty should always be avoided. Maintaining an emergency fund, researching likely challenges and testing a business idea on a small scale can limit the damage. A calculated risk is therefore different from a reckless decision made without considering its consequences.",
-     "More importantly, accepting manageable uncertainty can produce lasting professional and personal benefits. In the workplace, employees who volunteer for demanding assignments gain experience that routine duties rarely provide. For example, a junior employee who agrees to lead an unfamiliar project may initially make mistakes, but the process can strengthen leadership and problem-solving skills. Even if promotion does not follow immediately, these abilities remain useful in future roles. In personal life, a similar principle applies to studying abroad or joining a new community. Living away from familiar support networks can be uncomfortable, yet dealing with practical problems independently often builds confidence and adaptability. These gains can improve later decisions and relationships long after the initial discomfort has passed. Compared with temporary difficulties that can often be reduced through planning, such lasting capabilities offer a stronger reason to accept carefully chosen risks. Avoiding every uncertain opportunity, by contrast, may protect immediate comfort while restricting future possibilities.",
-     "In conclusion, risk-taking can cause genuine losses, particularly when people neglect their responsibilities or lack preparation. Nevertheless, I consider its benefits greater because carefully chosen challenges develop valuable abilities and open opportunities in both professional and personal life. The aim should be to manage uncertainty intelligently rather than eliminate it entirely."
+     "Nowadays, many people believe that taking risks, such as changing jobs or moving abroad, is important in both their careers and their personal lives. Taking risks brings both drawbacks and benefits. I will discuss the drawbacks first, and then explain why I believe the benefits are greater.",
+     "The drawbacks of taking risks should be acknowledged first. The first reason is that a failed risk can damage confidence. The reasoning is simple: people who invest heavily in a decision often blame themselves when it goes wrong. This can be seen when an entrepreneur closes a start-up after two years and feels ashamed to try again. The outcome is that anxiety and self-doubt may follow, and the person may avoid ambitious plans in the future. A second reason is that risks can waste time. Put another way, years spent on a failed plan cannot be recovered. A typical case is that a student switches degrees twice and graduates later than classmates. In the end, he or she may begin a career behind peers. These drawbacks are genuine, but they are outweighed by the advantages discussed next.",
+     "In my view, however, the advantages of taking risks are more significant. To start with, risks open doors that safe choices never reach. This matters because routine decisions tend to produce routine results. One illustration is that an employee who applies for an overseas post may gain a senior role earlier than expected, while colleagues who stayed in familiar positions wait years for promotion. Because of this, a career can advance much faster. In addition, risks develop resilience. What this means is that people who survive setbacks learn how to recover and adapt. Another illustration is that a founder whose first venture failed often runs the second one more carefully. Therefore, such people handle future uncertainty with more confidence. These benefits last longer than the drawbacks above, so I consider them decisive.",
+     "In conclusion, taking risks has some drawbacks, notably damaged confidence and wasted time. Nevertheless, its advantages, namely new opportunities and greater resilience, count for more. Overall, I believe the benefits outweigh the drawbacks, in professional and personal life alike, as long as risks are prepared with care."
     ],
-    "essayWordsText": "Số từ: 364 từ (đề yêu cầu 350–400)",
+    "essayWordsText": "Số từ: 363 từ (đề yêu cầu 350–400)",
     "vocab": [
      {
-      "en": "play an important role",
-      "vi": "đóng vai trò quan trọng"
+      "en": "take a risk",
+      "vi": "chấp nhận rủi ro"
      },
      {
-      "en": "the benefits outweigh the drawbacks",
-      "vi": "lợi ích lớn hơn bất lợi"
+      "en": "damage confidence",
+      "vi": "làm tổn hại sự tự tin"
      },
      {
-      "en": "a well-planned risk",
-      "vi": "rủi ro đã được chuẩn bị và cân nhắc kỹ"
+      "en": "blame oneself",
+      "vi": "tự trách mình"
      },
      {
-      "en": "a dependable income",
-      "vi": "nguồn thu nhập ổn định"
+      "en": "waste time",
+      "vi": "lãng phí thời gian"
      },
      {
-      "en": "strain existing relationships",
-      "vi": "gây căng thẳng cho các mối quan hệ hiện có"
+      "en": "fall behind one's peers",
+      "vi": "tụt lại so với bạn bè cùng tuổi"
      },
      {
-      "en": "on a small scale",
-      "vi": "ở quy mô nhỏ"
+      "en": "open up opportunities",
+      "vi": "mở ra cơ hội"
      },
      {
-      "en": "a calculated risk",
-      "vi": "rủi ro đã được cân nhắc"
+      "en": "routine decisions",
+      "vi": "các quyết định quen thuộc, lặp lại"
      },
      {
-      "en": "demanding assignments",
-      "vi": "nhiệm vụ đòi hỏi nhiều năng lực"
+      "en": "develop resilience",
+      "vi": "rèn khả năng phục hồi"
      },
      {
-      "en": "strengthen leadership and problem-solving skills",
-      "vi": "củng cố kỹ năng lãnh đạo và giải quyết vấn đề"
+      "en": "recover from setbacks",
+      "vi": "vượt qua thất bại"
      },
      {
-      "en": "confidence and adaptability",
-      "vi": "sự tự tin và khả năng thích nghi"
-     },
-     {
-      "en": "lasting capabilities",
-      "vi": "năng lực có giá trị lâu dài"
-     },
-     {
-      "en": "manage uncertainty intelligently",
-      "vi": "quản lý sự bất định một cách có cân nhắc"
+      "en": "as long as … prepared with care",
+      "vi": "miễn là được chuẩn bị cẩn thận"
      }
     ],
     "hardWords": []
@@ -9453,7 +9365,7 @@
     "stance": [
      "Chọn: cạnh tranh là điều tốt (Body 2). Body 1: người ủng hộ hợp tác. Bạn có thể chọn ngược lại (hợp tác tốt hơn), khi đó đổi chỗ hai body."
     ],
-    "paraphrase": "Opinions are divided over whether people should cooperate more rather than compete or whether competition is a good thing at work, at school and in daily life.",
+    "paraphrase": "People hold different opinions about whether people should cooperate more rather than compete or whether competition is a good thing at work, at school and in daily life.",
     "words": "350–400",
     "source": "Mới",
     "template": "B2",
@@ -9498,14 +9410,14 @@
       ]
      }
     ],
-    "essayNote": "Bài mới viết theo template B2. Từ nối khung PEER in đậm.",
+    "essayNote": "Bài viết theo template B2. Từ nối khung PEER in đậm.",
     "essay": [
-     "Opinions are divided over whether people should cooperate more rather than compete or whether competition is a good thing at work, at school and in daily life. Both perspectives have reasonable arguments, which makes this issue a subject of considerable debate. This essay will examine the arguments on both sides before explaining why I find the latter viewpoint more convincing.",
-     "On the one hand, there are several reasons why some people support the idea that we should cooperate more. Firstly, cooperation strengthens relationships. This is because people share ideas and support each other instead of treating colleagues as rivals. For example, students who work on group assignments can help classmates who are struggling. As a result, they build mutual trust and create a supportive learning environment. Secondly, cooperation improves productivity. In other words, team members can divide tasks and combine their different strengths. A clear example of this is a project team in which each employee handles the work he or she does best. Consequently, tasks are completed on time and to a higher standard. Therefore, it is understandable why some people favour cooperation.",
-     "On the other hand, I believe that competition is a good thing, as this viewpoint is supported by more convincing arguments. To begin with, competition motivates people to improve themselves. This means that individuals work harder when they want to reach a higher level than others. For instance, students who compete for scholarships usually spend more time studying and practising. Consequently, they achieve better academic results. Furthermore, competition benefits consumers and society. This can be explained by the fact that companies must improve quality and reduce prices to win customers. A good example of this is the smartphone market, where rival manufacturers keep offering better products at lower prices. As a result, people save money and enjoy a higher quality of life. For these reasons, I believe that this viewpoint is more convincing.",
-     "In conclusion, although I understand why some people believe that we should cooperate more, especially because of stronger relationships and higher productivity, I strongly believe that competition is a good thing due to its power to motivate individuals and benefit consumers. While both sides have reasonable arguments, I find the latter more convincing."
+     "People hold different opinions about whether people should cooperate more rather than compete or whether competition is a good thing at work, at school and in daily life. Each side has some merit, so both deserve a fair hearing. In this essay, I will outline the case for each position and then explain why I find the second one stronger.",
+     "Supporters of the first idea, that cooperation matters more than competition, put forward two main arguments. The first reason is that cooperation strengthens relationships. The reasoning is simple: people who share ideas and support each other do not treat colleagues as rivals. This can be seen when students work on group assignments and help classmates who struggle. The outcome is that mutual trust and a supportive learning environment develop. A second reason is that cooperation improves productivity. Put another way, team members can divide tasks and combine their strengths. A typical case is that every employee in a project team does what he or she does best. In the end, tasks are completed on time and to a higher standard. These arguments explain why this position has so many supporters.",
+     "Personally, I side with the view that competition is beneficial, for reasons that I find more convincing. To start with, competition motivates people to improve. This matters because individuals work harder when they want to reach a higher level than others. One illustration is that students compete for scholarships and therefore study longer and more carefully. Because of this, their academic results improve. In addition, competition benefits consumers and society. What this means is that companies must raise quality and cut prices to win customers. Another illustration is that rival smartphone makers keep releasing better products at lower prices. Therefore, people save money and enjoy a higher quality of life. These reasons seem to me more convincing, which is why I favour this position.",
+     "In summary, those who support cooperation point to stronger relationships and higher productivity, and their concerns are understandable. Nevertheless, I believe that competition is beneficial, because of its power to motivate individuals and to benefit consumers. On balance, this position seems to me the stronger one."
     ],
-    "essayWordsText": "Số từ: 370 từ (đề yêu cầu 350–400)",
+    "essayWordsText": "Số từ: 360 từ (đề yêu cầu 350–400)",
     "vocab": [
      {
       "en": "strengthen relationships",
@@ -9557,36 +9469,36 @@
     "promptVi": "Ở một số quốc gia, ngày càng nhiều người trẻ chọn làm việc tại nhà thay vì đến văn phòng. Lợi ích của xu hướng này có lớn hơn những bất lợi không?",
     "typeText": "B5. ADVANTAGES AND DISADVANTAGES ESSAY – OUTWEIGH (xem Phần B). Yêu cầu 450–500 từ, 60 phút.",
     "stance": [
-     "Chọn: lợi ích lớn hơn, với điều kiện người sử dụng lao động hỗ trợ nhân viên trẻ (provided that…)."
+     "Chọn: lợi ích lớn hơn bất lợi. Công ty hỗ trợ tốt nhân viên làm từ xa còn giúp giảm thêm các bất lợi (có thể nhắc ở Conclusion)."
     ],
-    "paraphrase": "In some countries, more and more young people are choosing to do their jobs from home instead of going to the office.",
+    "paraphrase": "Nowadays, thanks to fast Internet connections, in several countries an increasing number of young people are choosing to work from home instead of going to the office.",
     "words": "450–500",
-    "source": "Tài liệu",
+    "source": "Mới",
     "template": "B5",
     "guide": [
-     "Đọc đề: khoanh vùng \"young people\" và \"work from home\". So sánh khó khăn trong học việc, kết nối đồng nghiệp với lợi ích về chi phí, thời gian và khả năng tiếp cận việc làm.",
-     "Mở bài: viết lại \"a growing number of young people\" thành \"more and more young people\". Câu 2 nêu khó khăn khi học hỏi từ đồng nghiệp. Câu 3 trả lời \"I believe the benefits outweigh the drawbacks\" rồi dùng \"provided that\" nêu điều kiện.",
-     "Thân bài 1 (bất lợi): vấn đề phát triển nghề nghiệp (hỏi nhanh ở văn phòng so với tin nhắn/cuộc gọi lên lịch), ví dụ nhân viên mới hiểu sai quy trình; rồi khó khăn kết nối và ranh giới giờ làm, gắn với cố vấn định kỳ và khung giờ phản hồi thống nhất.",
-     "Thân bài 2 (lợi ích): giảm chi phí và mở rộng cơ hội ứng tuyển. Ví dụ người mới tốt nghiệp ở lại thị trấn chi phí thấp, người ở xa trung tâm ứng tuyển mà chưa cần chuyển nhà.",
-     "Kết bài: tóm lược hạn chế, chốt lợi thế dài hạn và giữ điều kiện \"for suitable occupations\" để không suy rộng sang mọi nghề."
+     "Đọc đề: khoanh \"young people\" và \"work from home\". Đề có \"outweigh\" nên phải chọn phía và kết luận rõ. Hai bên đều nêu 2 ý khác bản chất.",
+     "Mở bài: paraphrase \"a growing number of\" thành \"an increasing number of\", \"opting to\" thành \"choosing to\". Câu 2–3 báo trước bất lợi trước, lợi ích sau.",
+     "Body 1 (bất lợi): nhà nhiều thứ gây xao nhãng (năng suất) và cảm giác cô lập (tâm lý, quan hệ). Mỗi ý có ví dụ cụ thể và kết quả tiêu cực.",
+     "Body 2 (lợi ích): lịch làm việc linh hoạt (thời gian, cân bằng cuộc sống) và tiết kiệm chi phí cho cả nhân viên lẫn công ty (tiền, môi trường). Đoạn này phải sâu hơn Body 1.",
+     "Kết bài: nhắc lại 2 bất lợi + 2 lợi ích, khẳng định lợi ích lớn hơn."
     ],
     "outline": [
      {
       "title": "BODY 1 – Disadvantages",
       "points": [
        {
-        "aspect": "Knowledge / Career",
-        "main": "harder for new employees to learn from colleagues",
-        "explain": "informal learning (observing, quick questions, immediate feedback) is hard to reproduce online",
-        "example": "a new recruit misunderstands a procedure for hours",
-        "result": "slower professional development → fix with mentoring"
+        "aspect": "Productivity",
+        "main": "home is full of distractions",
+        "explain": "housework, family members and television compete for attention",
+        "example": "an employee writing a report is interrupted by deliveries and noise",
+        "result": "tasks take longer; quality falls; reputation may suffer"
        },
        {
         "aspect": "Relationships / Health",
-        "main": "weaker social connections and blurred work-life boundary",
-        "explain": "remote work reduces trust; home distractions; no clear boundary",
-        "example": "excessive working hours",
-        "result": "isolation → fix with clear expectations and agreed availability"
+        "main": "remote workers can feel isolated",
+        "explain": "they lose casual conversations that build friendships and team spirit",
+        "example": "a designer meets nobody from the company face to face for weeks",
+        "result": "lower motivation and weaker mental health"
        }
       ]
      },
@@ -9594,82 +9506,70 @@
       "title": "BODY 2 – Advantages",
       "points": [
        {
-        "aspect": "Money / Time",
-        "main": "working from home cuts costs and saves time",
-        "explain": "no daily commute; less need for expensive housing near an office",
-        "example": "a graduate stays in an affordable town and builds savings",
-        "result": "money and time for rest, exercise and further training"
+        "aspect": "Time",
+        "main": "remote work offers flexible schedules",
+        "explain": "employees arrange hours around peak periods and personal commitments",
+        "example": "a programmer works early, then exercises or studies in the afternoon",
+        "result": "better work-life balance and less stress"
        },
        {
-        "aspect": "Career",
-        "main": "remote work widens access to suitable jobs",
-        "explain": "people far from commercial centres can apply without relocating",
-        "example": "employers recruit from a broader talent pool",
-        "result": "stronger overall case for remote work"
+        "aspect": "Money / Environment",
+        "main": "remote work cuts costs for employees and employers",
+        "explain": "workers save commuting money and hours; firms pay less for office space",
+        "example": "a firm with a smaller office funds salary rises or training",
+        "result": "both sides gain financially; fewer cars help the environment"
        }
       ]
      }
     ],
-    "essayNote": "Bài mẫu có sẵn trong tài liệu, được giữ nguyên nội dung.",
+    "essayNote": "Bài viết theo template B5. Từ nối khung PEER in đậm.",
     "essay": [
-     "In some countries, more and more young people are choosing to do their jobs from home instead of going to the office. Working from home can make it harder for new employees to learn from their colleagues. However, I believe the benefits outweigh the drawbacks in jobs that can be done from home, provided that employers give young staff regular support.",
-     "The strongest argument against working from home concerns professional development. Young employees often learn by observing experienced colleagues, asking brief questions and receiving immediate feedback. These informal learning opportunities are harder to reproduce when everyone communicates through scheduled calls or written messages. A new recruit, for instance, may spend hours misunderstanding a procedure that a nearby colleague could explain in minutes. Remote work can also weaken social connections, making it more difficult for employees to build trust or feel part of an organisation. Furthermore, an unsuitable home environment may cause distractions, while the absence of a clear boundary between work and leisure can encourage excessive working hours. These problems should not be dismissed. However, regular mentoring sessions, clear expectations and agreed periods of availability can reduce them. The main difficulties therefore arise partly from how remote work is organised, rather than from working at home alone.",
-     "Despite these concerns, the practical benefits are more substantial for many young workers. Removing the daily commute saves time that can be used for rest, exercise or further training. It also reduces transport expenses and, in some cases, the need to rent expensive accommodation close to an office. Such savings matter particularly to people at the beginning of their careers, who may spend much of their starting salary on basic living costs. A graduate who can remain in a more affordable town, for example, may build savings while completing a professional qualification instead of spending most of their income on rent. Remote employment can also widen access to suitable positions. Young people living far from major commercial centres can apply for jobs that match their abilities without immediately relocating. Employers, in turn, can recruit from a broader talent pool. Although not every occupation permits this arrangement, its value is considerable wherever physical presence is unnecessary. Better mentoring can address the main weakness of remote work, whereas even a well-run office still requires employees to commute and often to live nearby. The continuing gains in affordability and access therefore provide a stronger overall case for remote work.",
-     "In conclusion, working from home can limit informal learning and create isolation, especially for inexperienced employees. However, these problems can be reduced through deliberate management. For suitable occupations, the sustained savings in time and money, together with wider access to employment, make the advantages greater than the disadvantages. Employers should preserve these benefits while providing structured support for young staff."
+     "Nowadays, thanks to fast Internet connections, in several countries an increasing number of young people are choosing to work from home instead of going to the office. This development brings both drawbacks and benefits for workers and for companies. I will discuss the drawbacks first, and then explain why I believe the benefits are greater.",
+     "The drawbacks of working from home should be acknowledged first. The first reason is that home is full of distractions. The reasoning is simple: housework, family members and a nearby television compete for attention that would otherwise go to the job. This can be seen when an employee who plans to finish a report in the morning is interrupted by deliveries, noisy neighbours and chores. The outcome is that tasks take longer and the quality of work may fall, which can disappoint managers and damage the employee's reputation. A second reason is that remote workers can feel isolated. Put another way, they lose the casual conversations that build friendships and team spirit. A typical case is that a young designer spends weeks without meeting anyone from the company face to face. In the end, loneliness may reduce motivation and affect mental health. These drawbacks are genuine, so it is understandable that some people feel uneasy. However, they are outweighed by the advantages discussed next.",
+     "In my view, however, the advantages of working from home are more significant. To start with, remote work offers flexible schedules. This matters because employees can arrange their working hours around their most productive periods and personal commitments, such as caring for a relative or attending classes. One illustration is that a programmer who concentrates best in the early morning can finish the main tasks by noon and still exercise or study in the afternoon. Because of this, work-life balance improves and stress is reduced, so people return to their tasks with more energy. In addition, remote work cuts costs for both employees and employers. What this means is that workers save the money and hours once spent commuting, which can amount to several hours a week, while companies pay less for office space and utilities. Another illustration is that a firm that rents a smaller office can use the savings to raise salaries or fund training. Therefore, both sides gain financially, and fewer cars on the road also help the environment. These benefits reach more people and last longer than the drawbacks above, which is why I consider them decisive.",
+     "In conclusion, working from home has some drawbacks, notably constant distractions and a feeling of isolation. Nevertheless, its advantages, namely flexible schedules and lower costs, count for more. Overall, I believe the benefits outweigh the drawbacks, and companies that support their remote staff properly can reduce the weaknesses even further."
     ],
-    "essayWordsText": "Số từ: 463 từ (đề yêu cầu 450–500)",
+    "essayWordsText": "Số từ: 460 từ (đề yêu cầu 450–500)",
     "vocab": [
      {
-      "en": "more and more young people",
-      "vi": "ngày càng nhiều người trẻ"
+      "en": "work from home / remote work",
+      "vi": "làm việc tại nhà / làm việc từ xa"
      },
      {
-      "en": "the benefits outweigh the drawbacks",
-      "vi": "lợi ích lớn hơn bất lợi"
+      "en": "be full of distractions",
+      "vi": "đầy thứ gây xao nhãng"
      },
      {
-      "en": "provided that",
-      "vi": "với điều kiện là"
+      "en": "compete for attention",
+      "vi": "tranh giành sự chú ý"
      },
      {
-      "en": "informal learning opportunities",
-      "vi": "cơ hội học hỏi qua tương tác thường ngày"
+      "en": "feel isolated",
+      "vi": "cảm thấy bị cô lập"
      },
      {
-      "en": "a new recruit",
-      "vi": "nhân viên mới"
+      "en": "team spirit",
+      "vi": "tinh thần đồng đội"
      },
      {
-      "en": "a clear boundary between work and leisure",
-      "vi": "ranh giới rõ giữa công việc và thời gian nghỉ"
+      "en": "flexible schedule",
+      "vi": "lịch làm việc linh hoạt"
      },
      {
-      "en": "agreed periods of availability",
-      "vi": "khung giờ thống nhất để có thể liên lạc"
+      "en": "work-life balance",
+      "vi": "cân bằng công việc và cuộc sống"
      },
      {
-      "en": "the daily commute",
-      "vi": "chuyến đi làm hằng ngày"
+      "en": "cut costs",
+      "vi": "cắt giảm chi phí"
      },
      {
-      "en": "widen access to suitable positions",
-      "vi": "mở rộng cơ hội tiếp cận vị trí phù hợp"
+      "en": "office space and utilities",
+      "vi": "không gian văn phòng và chi phí điện nước"
      },
      {
-      "en": "without immediately relocating",
-      "vi": "mà chưa phải chuyển nơi ở ngay"
-     },
-     {
-      "en": "a broader talent pool",
-      "vi": "nguồn ứng viên rộng hơn"
-     },
-     {
-      "en": "a stronger overall case for remote work",
-      "vi": "lập luận tổng thể thuyết phục hơn cho làm việc từ xa"
-     },
-     {
-      "en": "sustained savings in time and money",
-      "vi": "khoản tiết kiệm thời gian và tiền bạc duy trì lâu dài"
+      "en": "fund training",
+      "vi": "chi trả cho đào tạo"
      }
     ],
     "hardWords": []
@@ -9686,7 +9586,7 @@
     "stance": [
      "Đề hơi mơ hồ, nên tách thành 2 quan điểm: (1) lập kế hoạch là then chốt; (2) chăm chỉ + quan hệ hỗ trợ quan trọng hơn. Chọn (2) là quan điểm của bạn (Body 2)."
     ],
-    "paraphrase": "Opinions are divided over whether good planning is the key factor to success in life or whether hard work and supportive relationships matter more.",
+    "paraphrase": "People hold different opinions about whether good planning is the key factor in success or whether hard work and supportive relationships matter more.",
     "words": "450–500",
     "source": "Mới",
     "template": "B2",
@@ -9731,14 +9631,14 @@
       ]
      }
     ],
-    "essayNote": "Bài mới viết theo template B2. Từ nối khung PEER in đậm.",
+    "essayNote": "Bài viết theo template B2. Từ nối khung PEER in đậm.",
     "essay": [
-     "Opinions are divided over whether good planning is the key factor to success in life or whether hard work and supportive relationships matter more. Here, success means achieving one's personal and professional goals. Both perspectives have reasonable arguments, which makes this issue a subject of considerable debate. This essay will examine the arguments on both sides before explaining why I find the latter viewpoint more convincing.",
-     "On the one hand, there are several reasons why some people support the idea that good planning is the key factor to success. Firstly, planning helps people use their time efficiently. This is because a clear plan allows individuals to identify important tasks and organise their time. For example, a student with a weekly study schedule can avoid last-minute pressure before examinations. As a result, he or she can complete tasks on time and achieve better results. Secondly, planning reduces risks in the long term. In other words, people who set clear goals can make more suitable choices. A clear example of this is a graduate who chooses internships that match a planned career path. Consequently, this person may find a stable and well-paid job more easily. Therefore, based on the reasons discussed above, it is understandable why some people believe that planning is the key factor. However, it is also important to recognize that there are several reasonable arguments supporting the other viewpoint. These arguments should be carefully considered, as they can help us understand the issue from different perspectives.",
-     "On the other hand, I believe that hard work and supportive relationships are more decisive, as this viewpoint is supported by more convincing arguments. To begin with, hard work turns plans into real achievements. This means that even the best plan fails without consistent effort. For instance, an athlete may design an excellent training programme but will only win competitions by practising every day. Consequently, hard-working people develop their skills and reach their goals. Furthermore, another important reason is that supportive relationships provide help that planning alone cannot offer. This can be explained by the fact that family members, teachers and mentors give advice, encouragement and opportunities. A good example of this is a young entrepreneur who receives guidance and financial support from an experienced mentor. As a result, he or she can overcome difficulties and feel more confident. Therefore, based on the arguments presented above, I firmly believe that hard work and supportive relationships should be given more attention. For these reasons, I believe that it is more convincing than the other viewpoint.",
-     "In conclusion, although I understand why some people believe that good planning is the key factor, especially because of better time management and reduced risks, I strongly believe that hard work and supportive relationships matter more due to their power to turn plans into results and to provide guidance. While both sides have reasonable arguments, I find the latter more convincing."
+     "People hold different opinions about whether good planning is the key factor in success or whether hard work and supportive relationships matter more. Each side has some merit, so both deserve a fair hearing. In this essay, I will outline the case for each position and then explain why I find the second one stronger.",
+     "Supporters of the first idea, that good planning is the key to success, put forward two main arguments. The first reason is that planning helps people use their time efficiently. The reasoning is simple: a clear plan lets individuals identify the most important tasks and organise their days around them. This can be seen when a student follows a weekly study schedule and therefore avoids last-minute pressure before exams. The outcome is that tasks are finished on time and results improve. A second reason is that planning reduces risks in the long term. Put another way, people with clear goals make choices that fit their ambitions instead of drifting from one option to another. A typical case is that a graduate selects internships that match a planned career path. In the end, such a person finds a stable, well-paid job more easily. These arguments explain why this position has so many supporters. They are, however, only half of the picture, and the opposing side deserves equal attention.",
+     "Personally, I side with the view that hard work and supportive relationships matter more, for reasons that I find more convincing. To start with, hard work turns plans into real achievements. This matters because even the best plan is only a piece of paper unless someone follows it every day with consistent effort. One illustration is that an athlete with an excellent training programme wins competitions only by practising for hours, even when tired or discouraged. Because of this, skills develop gradually and ambitious goals become reachable. In addition, supportive relationships offer help that planning alone cannot provide. What this means is that family members, teachers and mentors give advice, encouragement and useful opportunities at the moments when plans go wrong. Another illustration is that a young entrepreneur receives guidance and start-up funding from an experienced mentor. Therefore, he or she overcomes difficulties more quickly, makes better decisions and feels more confident about the future. These reasons seem to me more practical and far-reaching than those of the other side, which is why I favour this position.",
+     "In summary, those who support careful planning point to efficient use of time and lower long-term risks, and their concerns are understandable. Nevertheless, I believe that hard work and supportive relationships matter more, because of their power to turn plans into achievements and to provide help when it is needed. On balance, this position seems to me the stronger one."
     ],
-    "essayWordsText": "Số từ: 482 từ (đề yêu cầu 450–500)",
+    "essayWordsText": "Số từ: 459 từ (đề yêu cầu 450–500)",
     "vocab": [
      {
       "en": "organise their time effectively",
@@ -9790,18 +9690,18 @@
     "promptVi": "Một số người cho rằng bằng đại học mang lại cơ hội việc làm tốt hơn và thu nhập cao hơn. Những người khác cho rằng đi làm ngay sau THPT giúp tự chủ tài chính sớm hơn. Hãy thảo luận cả hai quan điểm và nêu ý kiến của bạn.",
     "typeText": "B2. DISCUSSION ESSAY – WITH PERSONAL OPINION (xem Phần B). Yêu cầu 450–500 từ, 60 phút.",
     "stance": [
-     "Chọn: đại học tốt hơn khi bằng cấp liên quan đến nghề muốn theo và người học có thể chi trả. Body 1 = đi làm sớm, Body 2 = đại học + ý kiến."
+     "Chọn: đại học là lựa chọn tốt hơn (Body 2). Body 1 = đi làm sớm (độc lập tài chính, kinh nghiệm thực tế), chỉ trình bày, không nêu ý kiến."
     ],
-    "paraphrase": "Some people believe that going to university can lead to better jobs and higher pay, while others argue that starting work straight after high school helps young people support themselves sooner.",
+    "paraphrase": "People hold different opinions about whether starting work straight after high school brings quicker financial independence or a university degree leads to better jobs and higher pay.",
     "words": "450–500",
-    "source": "Tài liệu",
+    "source": "Mới",
     "template": "B2",
     "guide": [
-     "Đọc đề: có hai thước đo khác nhau: thời điểm bắt đầu tự trang trải và triển vọng nghề nghiệp, thu nhập về sau. Dành một đoạn cho mỗi quan điểm.",
-     "Mở bài: câu 1 dùng \"Some people believe that …, while others argue that …\" để trình bày đủ hai phía. Cuối đoạn dùng \"In my view\" nêu lựa chọn đại học với hai điều kiện: nghề cần bằng cấp và người học chi trả được.",
-     "Thân bài 1 (đi làm sớm): nối nhận lương sớm với góp tiền sinh hoạt và tích lũy kinh nghiệm; ví dụ học nghề có trả lương. Cuối đoạn nêu việc làm phổ thông thường lương thấp để phân biệt \"có thu nhập sớm\" với \"tự chủ ổn định\".",
-     "Thân bài 2 (đại học): bắt đầu từ ngành cần bằng cấp, giải thích vai trò kiến thức kỹ thuật và thực tập; ví dụ kỹ sư. Thừa nhận học phí và đầu ra yếu có thể làm chậm ổn định tài chính, rồi chốt \"In my view\".",
-     "Kết bài: nhắc lại thu nhập sớm (đi làm) và cơ hội nghề nghiệp dài hạn (đại học); khẳng định ưu tiên chương trình phù hợp và vừa khả năng tài chính."
+     "Đọc đề: có hai thước đo khác nhau: độc lập tài chính sớm (đi làm) và cơ hội việc làm, thu nhập về sau (đại học). Mỗi quan điểm một đoạn.",
+     "Mở bài: viết lại hai quan điểm bằng \"whether … or …\". Đặt quan điểm bạn không chọn (đi làm sớm) trước, quan điểm bạn chọn (đại học) sau.",
+     "Body 1 (đi làm sớm): nhận lương từ năm 18 và tránh nợ học phí; học việc tại chỗ tạo kinh nghiệm thực tế. Không viết \"I think\" ở đoạn này.",
+     "Body 2 (đại học): bằng cấp mở rộng nghề nghiệp và mức lương; kỹ năng và mạng lưới quan hệ kéo dài cả sự nghiệp. Nêu ý kiến rõ ở cuối đoạn.",
+     "Kết bài: nhắc lại hai phía, rồi khẳng định đại học là lựa chọn khôn ngoan hơn."
     ],
     "outline": [
      {
@@ -9809,17 +9709,17 @@
       "points": [
        {
         "aspect": "Money",
-        "main": "starting work gives earlier financial independence",
-        "explain": "no tuition fees or family support for years; contribute to living costs immediately",
-        "example": "an apprenticeship: training + wage + recognised competence",
-        "result": "more realistic for those who prefer practical learning or support relatives"
+        "main": "early work brings financial independence sooner",
+        "explain": "a young employee earns a salary at eighteen instead of paying tuition and relying on parents",
+        "example": "a school-leaver pays rent and helps with family expenses",
+        "result": "confidence with money; avoids student debt"
        },
        {
-        "aspect": "Career",
-        "main": "but early jobs may limit progression",
-        "explain": "entry-level jobs often offer low wages and limited progression",
-        "example": "workers still rely on families despite being employed",
-        "result": "value depends on transferable skills and a path to higher earnings"
+        "aspect": "Career / Skills",
+        "main": "early work builds practical experience",
+        "explain": "learning on the job teaches workplace habits that classrooms can hardly imitate",
+        "example": "a shop assistant becomes a supervisor by twenty-three",
+        "result": "a longer record of achievement than a new graduate"
        }
       ]
      },
@@ -9827,78 +9727,70 @@
       "title": "BODY 2 – Đại học (quan điểm của bạn)",
       "points": [
        {
-        "aspect": "Career",
-        "main": "a degree gives access to specialised occupations",
-        "explain": "in medicine and engineering, formal qualifications are essential",
-        "example": "an engineering graduate qualifies for technical roles closed to general work experience",
-        "result": "stronger prospects for salary growth"
+        "aspect": "Career / Money",
+        "main": "a degree widens job choices and pay",
+        "explain": "many professions (accounting, teaching, engineering) require a qualification",
+        "example": "a finance graduate applies to banks and consultancies with higher entry salaries",
+        "result": "extra years of study are repaid by higher lifetime earnings"
        },
        {
-        "aspect": "Money / Skills",
-        "main": "but cost and weak employment prospects must be considered",
-        "explain": "an expensive course with poor prospects can delay security (debt)",
-        "example": "choose the course carefully and finance it responsibly",
-        "result": "long-term career development outweighs a sooner first salary"
+        "aspect": "Skills / Relationships",
+        "main": "a degree builds skills and contacts for a whole career",
+        "explain": "students learn to analyse problems, write reports and work in teams, and meet future contacts",
+        "example": "alumni networks pass vacancies to recent graduates",
+        "result": "graduates move up more quickly"
        }
       ]
      }
     ],
-    "essayNote": "Bài mẫu có sẵn trong tài liệu, được giữ nguyên nội dung.",
+    "essayNote": "Bài viết theo template B2. Từ nối khung PEER in đậm.",
     "essay": [
-     "Some people believe that going to university can lead to better jobs and higher pay, while others argue that starting work straight after high school helps young people support themselves sooner. Both options can make sense, depending on what the student wants to do. In my view, university is the better choice when a degree is needed for the job the student wants and the cost of studying is affordable.",
-     "Starting work after high school can provide earlier financial independence. Rather than paying tuition fees and relying on family support for several more years, young people can begin contributing to their living expenses immediately. They also gain practical experience, learn workplace expectations and develop contacts while their peers are still studying. An apprenticeship illustrates this advantage particularly well: a school leaver can receive training, earn a wage and work towards recognised professional competence at the same time. For someone who prefers practical learning or needs to support relatives, this route may be more realistic than university. However, earning an income should not automatically be equated with lasting independence. Some entry-level jobs offer low wages and limited progression, so workers may continue relying on their families despite being employed. The long-term value of starting early therefore depends on whether the position provides transferable skills and a credible path to higher earnings.",
-     "Supporters of university place greater emphasis on access to specialised occupations and future advancement. In fields such as medicine and engineering, formal qualifications can be essential requirements rather than optional advantages. A relevant degree also gives students time to develop technical knowledge, analytical skills and the ability to evaluate complex information. When this education is combined with internships, graduates may enter positions that offer more responsibility and stronger prospects for salary growth. For example, an engineering graduate may qualify for technical roles that remain inaccessible to someone with only general work experience. This does not mean that every graduate will earn more than every school leaver. An expensive course with weak employment prospects can delay financial security, particularly if it creates substantial debt. Nevertheless, where a degree provides a clear route into a skilled profession, its initial cost can be justified by opportunities that would otherwise be unavailable. In my view, this potential for sustained career development is more important than simply receiving a first salary sooner, provided that the student chooses the course carefully and can finance it responsibly.",
-     "In conclusion, immediate employment offers earlier earnings and valuable experience, whereas university can provide access to careers with stronger long-term prospects. I generally support the latter when qualifications are relevant and affordable. However, young people should compare realistic training and employment pathways rather than assume that either a degree or an early start guarantees financial independence."
+     "People hold different opinions about whether starting work straight after high school brings quicker financial independence or a university degree leads to better jobs and higher pay. Each side has some merit, so both deserve a fair hearing. In this essay, I will outline the case for each position and then explain why I find the second one stronger.",
+     "Supporters of the first idea, that starting work right after high school is better, put forward two main arguments. The first reason is that early work brings financial independence sooner. The reasoning is simple: a young employee earns a salary at eighteen instead of paying tuition fees and depending on parents for several more years. This can be seen when a school-leaver pays rent and contributes to family expenses before most graduates have even started to earn. The outcome is that he or she gains confidence in handling money and avoids student debt. A second reason is that early work builds practical experience. Put another way, learning on the job teaches workplace habits that classrooms can hardly imitate. A typical case is that a shop assistant who joins at eighteen becomes a supervisor by twenty-three. In the end, such a person may have a longer record of achievement than a newly qualified graduate. These arguments explain why this position has so many supporters. They are, however, only half of the picture, and the opposing side deserves equal attention.",
+     "Personally, I side with the view that a university degree is the better choice, for reasons that I find more convincing. To start with, a degree widens the range of jobs and the level of pay that people can reach. This matters because many professions, such as accounting, teaching and engineering, simply do not recruit applicants without a qualification. One illustration is that a graduate in finance can apply to banks and consultancies whose entry-level salaries are well above those of unskilled posts. Because of this, the extra years of study are usually repaid over a lifetime of higher earnings. In addition, university develops skills and contacts that last a whole career. What this means is that students learn to analyse problems, write reports and work in teams, and they meet lecturers and classmates who later become useful professional contacts. Another illustration is that alumni networks often pass job vacancies to recent graduates. Therefore, graduates tend to move up more quickly once their first job is secured. These reasons seem to me more practical and far-reaching than those of the other side, which is why I favour this position.",
+     "In summary, those who prefer early work point to financial independence and practical experience, and their concerns are understandable. Nevertheless, I believe that a university degree is the wiser choice, because of the wider job market and the lasting skills and contacts it provides. On balance, this position seems to me the stronger one."
     ],
-    "essayWordsText": "Số từ: 456 từ (đề yêu cầu 450–500)",
+    "essayWordsText": "Số từ: 480 từ (đề yêu cầu 450–500)",
     "vocab": [
      {
-      "en": "lead to better jobs and higher pay",
-      "vi": "mở ra cơ hội có việc tốt hơn và lương cao hơn"
+      "en": "financial independence",
+      "vi": "độc lập về tài chính"
      },
      {
-      "en": "straight after high school",
-      "vi": "ngay sau khi tốt nghiệp THPT"
+      "en": "depend on one's parents",
+      "vi": "phụ thuộc vào cha mẹ"
      },
      {
-      "en": "support themselves sooner",
-      "vi": "tự trang trải chi phí sinh hoạt sớm hơn"
+      "en": "tuition fees / student debt",
+      "vi": "học phí / nợ sinh viên"
      },
      {
-      "en": "earlier financial independence",
-      "vi": "khả năng tự chủ tài chính sớm hơn"
+      "en": "practical experience",
+      "vi": "kinh nghiệm thực tế"
      },
      {
-      "en": "an apprenticeship",
-      "vi": "chương trình học nghề kết hợp làm việc"
+      "en": "entry-level salary",
+      "vi": "lương khởi điểm"
      },
      {
-      "en": "limited progression",
-      "vi": "ít cơ hội thăng tiến"
+      "en": "recruit applicants",
+      "vi": "tuyển ứng viên"
      },
      {
-      "en": "transferable skills",
-      "vi": "kỹ năng có thể vận dụng ở nhiều công việc"
+      "en": "lifetime earnings",
+      "vi": "tổng thu nhập cả đời"
      },
      {
-      "en": "access to specialised occupations",
-      "vi": "cơ hội tiếp cận nghề chuyên môn"
+      "en": "alumni network",
+      "vi": "mạng lưới cựu sinh viên"
      },
      {
-      "en": "formal qualifications",
-      "vi": "bằng cấp chính thức"
+      "en": "professional contacts",
+      "vi": "các mối quan hệ nghề nghiệp"
      },
      {
-      "en": "stronger prospects for salary growth",
-      "vi": "triển vọng tăng lương tốt hơn"
-     },
-     {
-      "en": "a clear route into a skilled profession",
-      "vi": "lộ trình rõ để vào nghề đòi hỏi chuyên môn"
-     },
-     {
-      "en": "long-term prospects",
-      "vi": "triển vọng dài hạn"
+      "en": "move up the career ladder",
+      "vi": "thăng tiến trong sự nghiệp"
      }
     ],
     "hardWords": []
@@ -9916,7 +9808,7 @@
      "Chọn: không đồng ý (bắt buộc là không hợp lý). Lưu ý đề nói \"required\" (bắt buộc), \"free time\" (thời gian rảnh), \"both the individual and society\" – bài nên chạm vào cả cá nhân và xã hội.",
      "Nếu chọn đồng ý: Environment (bảo vệ môi trường, nâng nhận thức) + Skills (làm việc nhóm, trách nhiệm xã hội) + Society (cộng đồng được hưởng lợi từ lực lượng trẻ)."
     ],
-    "paraphrase": "It is widely believed that all university students should be required to join environmental protection projects in their free time, and that this would benefit both individuals and society.",
+    "paraphrase": "Nowadays, it is argued that all university students should be obliged to join environmental projects in their free time for the good of themselves and society.",
     "words": "450–500",
     "source": "Mới",
     "template": "B1b",
@@ -9961,14 +9853,14 @@
       ]
      }
     ],
-    "essayNote": "Bài mới viết theo template B1b. Từ nối khung PEER in đậm.",
+    "essayNote": "Bài viết theo template B1b. Từ nối khung PEER in đậm.",
     "essay": [
-     "It is widely believed that all university students should be required to join environmental protection projects in their free time, and that this would benefit both individuals and society. In recent years, this issue has become a subject of considerable debate. I completely disagree with this statement for two main reasons: compulsory participation weakens students' commitment, and students need their free time for other important activities.",
-     "I completely disagree with this view because compulsion is unlikely to create real environmental responsibility. Firstly, forced participation reduces motivation. This is because people who are ordered to do something often treat it as a task to finish rather than a value to follow. For example, students required to join a beach clean-up may attend only to receive a signature and leave without caring about the results. As a result, projects may achieve little and students may develop negative feelings about environmental issues. Secondly, compulsory projects limit personal freedom. In other words, students lose the right to choose how they contribute to society. A clear example of this is a student who prefers to teach children or volunteer at a hospital but must plant trees instead. Consequently, resentment may grow and the benefit to society may be smaller than expected. Therefore, based on the reasons discussed above, this statement is not entirely reasonable.",
-     "Moreover, I do not agree because students need their free time for activities that are equally important. To begin with, free time protects students' health. This means that young people already face heavy workloads and need time to rest. For instance, students who attend classes all day and then must join weekend projects may have little time to sleep or exercise. Consequently, they may feel tired and stressed, and their academic performance may decline. Furthermore, many students use their free time to earn money. This can be explained by the fact that tuition fees and living costs are high. A good example of this is a student who works part-time in a café at weekends to pay the rent. As a result, compulsory projects could increase his or her financial pressure, because time spent on required activities may reduce paid working hours and make it harder to cover basic living costs. Therefore, based on the arguments presented above, I firmly believe that environmental participation should remain voluntary. Universities can encourage students through clubs, rewards and course credits instead of requiring them to join.",
-     "In conclusion, I completely disagree that all university students should be required to take part in environmental protection projects, because compulsion weakens motivation and limits freedom, and because students need free time for rest and work. Therefore, I believe that universities should encourage voluntary participation rather than force students to join. Such an approach would respect students' choices while still benefiting society."
+     "Nowadays, it is argued that all university students should be obliged to join environmental projects in their free time for the good of themselves and society. I strongly disagree with this view for two reasons: compulsion weakens motivation, and students need their free time for rest and for earning money.",
+     "My first reason concerns the effect of compulsion on motivation. The first reason is that forced participation reduces genuine commitment. The reasoning is simple: people who are ordered to do something treat it as a task to finish rather than a value to follow. This can be seen when students attend a beach clean-up only to get a signature and spend most of the morning on their phones. The outcome is that very little is achieved and negative feelings about environmental issues may develop, which is the opposite of the intended goal. A second reason is that compulsory projects limit personal freedom. Put another way, students lose the right to choose how they want to contribute to society. A typical case is that a student who would prefer to volunteer in a hospital must plant trees instead. In the end, resentment grows and the benefit to society is smaller than expected. On this point alone, the statement seems mistaken, but there is a second issue that strengthens my position.",
+     "My second reason concerns students' free time. To start with, free time protects students' health. This matters because young people already face heavy workloads and need hours of rest to stay productive. One illustration is that a student who has lectures all week and is then required to spend every Saturday on a project has no day left to recover. Because of this, he or she becomes tired and stressed, and academic performance falls. Over a whole semester, such a pattern could even discourage students from finishing their studies. In addition, many students use their free time to earn money. What this means is that tuition fees and living costs are high, so part-time work is a necessity for many families. Another illustration is that a student who works in a café at weekends would lose income if forced to attend compulsory activities. Therefore, the requirement would add financial pressure to those who can least afford it, and some might have to choose between an assigned project and a paid shift. For both reasons, I firmly believe that environmental work should remain voluntary.",
+     "All things considered, I strongly disagree that all university students should be obliged to join environmental projects in their free time. The key reasons are the loss of motivation and the loss of students' own time, which together lead me to reject this view. Environmental awareness is better encouraged through voluntary and well-supported activities."
     ],
-    "essayWordsText": "Số từ: 464 từ (đề yêu cầu 450–500)",
+    "essayWordsText": "Số từ: 456 từ (đề yêu cầu 450–500)",
     "vocab": [
      {
       "en": "be required to participate in",
@@ -10024,9 +9916,9 @@
     "promptVi": "Sự phát triển của công nghệ Internet có nghĩa là con người không cần đi du lịch nước ngoài để hiểu cách người dân ở những nơi khác sinh sống. Bạn đồng ý hay không đồng ý ở mức độ nào?",
     "typeText": "B1. OPINION ESSAY – PARTLY AGREE (đồng ý một phần) (xem Phần B). Yêu cầu 450–500 từ, 60 phút.",
     "stance": [
-     "Chọn: đồng ý một phần. Body 1: Internet giúp hiểu văn hóa (phần đồng ý). Body 2 (quan điểm chính): vẫn cần đi để hiểu sâu. Có thể xem thêm PEER mẫu trong 1_Template."
+     "Chọn: đồng ý một phần. Body 1: Internet giúp hiểu văn hóa (phần đồng ý). Body 2 (quan điểm chính): vẫn cần đi để hiểu sâu."
     ],
-    "paraphrase": "As Internet technology advances, people no longer need to visit foreign countries to learn how people there live.",
+    "paraphrase": "Nowadays, thanks to the Internet, people can learn about foreign lifestyles without leaving home.",
     "words": "450–500",
     "source": "Mới",
     "template": "B1",
@@ -10071,14 +9963,14 @@
       ]
      }
     ],
-    "essayNote": "Bài mới viết theo template B1. Từ nối khung PEER in đậm.",
+    "essayNote": "Bài viết theo template B1. Từ nối khung PEER in đậm.",
     "essay": [
-     "It is true that, as Internet technology advances, people no longer need to visit foreign countries to learn how people there live. In recent years, this issue has become a subject of considerable debate. I partly agree with this statement. While I acknowledge that the Internet allows people to learn about other cultures at a low cost, I maintain the opinion that travelling remains necessary for a real and deep understanding of how others live.",
-     "On the one hand, I acknowledge that the Internet helps people understand foreign ways of life for several reasons. Firstly, the Internet helps people save money. This is because they can search for information and watch videos without paying for flights or accommodation. For example, Vietnamese students can learn about Japanese food and customs through YouTube without travelling to Japan. As a result, even people with low incomes have the opportunity to expand their knowledge of other cultures. Secondly, the Internet provides quick access to a wide range of information. In other words, people can read articles, watch documentaries and join online forums within minutes. A clear example of this is a learner who can compare daily life in several countries in a single evening. Consequently, they can gain a broad understanding of different societies. Therefore, I acknowledge that this viewpoint is reasonable to a certain extent. However, it is equally important to recognize that there are other significant aspects of the issue that should not be overlooked when forming a comprehensive and balanced opinion.",
-     "Despite the above-mentioned arguments, I firmly believe that travelling cannot be replaced when it comes to a deep understanding of other cultures, for several reasons. To begin with, the Internet cannot provide real experiences. This means that online information mainly consists of images and videos, so people cannot take part in cultural activities or talk with local residents. For instance, a person can watch a video of a traditional festival in Japan but cannot feel its atmosphere or join the celebrations. Consequently, their understanding may remain limited and shallow. Furthermore, online content may give an incomplete picture. This can be explained by the fact that videos and posts are often selected and edited. A good example of this is travel vlogs that show only famous attractions rather than the daily lives of ordinary people. As a result, viewers may develop inaccurate ideas about foreign cultures. Therefore, based on the arguments presented above, I firmly believe that people should still travel to understand other places. For this reason, I cannot fully agree with the original statement.",
-     "In conclusion, while it is undeniable that the Internet helps people learn about other cultures, especially because it saves money and provides quick access to information, I strongly believe that travelling is necessary due to the value of real experiences and the limits of online content. Although both sides have reasonable arguments, I find the latter more convincing. Therefore, I can only agree with the original statement to a certain extent."
+     "Nowadays, thanks to the Internet, people can learn about foreign lifestyles without leaving home. I agree with this claim only in part. It is true that the Internet gives people a cheap and quick way to learn about other cultures; however, I believe that travel remains necessary for a deep understanding of other societies.",
+     "I will start with the part of the claim that I accept: the Internet lets people learn about other cultures cheaply and quickly. The first reason is that the Internet saves money. The reasoning is simple: nobody has to pay for flights or hotels to find out how foreign communities live. This can be seen when students learn about Japanese food and customs by watching videos on YouTube. The outcome is that even people on low incomes can broaden their knowledge. A second reason is that online information is available within minutes. Put another way, articles, documentaries and discussion forums can be consulted at any hour. A typical case is that a learner compares daily life in several countries during a single evening. In the end, he or she gains a broad picture of how different societies live and work. These points show that the claim is reasonable up to a point. Nevertheless, they leave out some important considerations, which the next paragraph addresses.",
+     "My own position is that travel remains necessary for a deep understanding of other societies, and I have two reasons for saying so. To start with, the Internet cannot provide real experience. This matters because screens offer images and videos, but they do not allow viewers to join activities, taste local dishes, smell street markets or talk to residents. One illustration is that watching a festival video from Japan is very different from standing in the crowd and feeling the atmosphere. Because of this, the understanding gained online stays shallow and limited, however many videos a person watches. In addition, online content may be incomplete. What this means is that videos and posts are selected and edited to attract viewers, so they rarely show ordinary life. Another illustration is that travel vlogs usually feature famous attractions rather than the everyday routines of local families. Therefore, viewers may form inaccurate or one-sided ideas about foreign cultures. Taken together, these reasons carry more weight than the points made earlier. That is why I can accept the statement only to a limited extent.",
+     "To sum up, the claim is partly true, mainly because of low cost and quick access to information. Even so, I maintain that travel is still needed, since real experience and complete, unedited information cannot be found online. My agreement with the statement is therefore only partial, because online learning can support travel but cannot replace it."
     ],
-    "essayWordsText": "Số từ: 496 từ (đề yêu cầu 450–500)",
+    "essayWordsText": "Số từ: 455 từ (đề yêu cầu 450–500)",
     "vocab": [
      {
       "en": "understand how people live",
@@ -10136,7 +10028,7 @@
     "stance": [
      "Đề yêu cầu nguyên nhân (vì sao thức ăn nhanh lan rộng) và giải pháp (bảo tồn ẩm thực), không yêu cầu hậu quả. Ghép cặp: Cause 1 (quảng cáo) → Solution 1 (nâng nhận thức); Cause 2 (giá rẻ, tiện) → Solution 2 (hỗ trợ kinh doanh ẩm thực địa phương)."
     ],
-    "paraphrase": "Western fast food chains have become increasingly common and have changed local eating habits and culinary traditions.",
+    "paraphrase": "Nowadays, Western fast food chains have become more and more common and have changed the way local people eat.",
     "words": "350–400",
     "source": "Mới",
     "template": "B3",
@@ -10181,14 +10073,14 @@
       ]
      }
     ],
-    "essayNote": "Bài mới viết theo template B3. Từ nối khung PEER in đậm.",
+    "essayNote": "Bài viết theo template B3. Từ nối khung PEER in đậm.",
     "essay": [
-     "It is true that Western fast food chains have become increasingly common and have changed local eating habits and culinary traditions. This issue has become a growing concern, which makes it a subject of considerable debate. This essay will examine the main causes of this trend before discussing several practical solutions that can be implemented to address it effectively.",
-     "There are several reasons why this issue has become increasingly common. Firstly, global fast food companies rely on powerful advertising. This is because they have large budgets and promote their brands through television and social media. For example, special offers and children's meals attract young customers every day. As a result, many young people see foreign brands as modern and lose interest in traditional dishes. Secondly, fast food is cheap and convenient. In other words, busy people can buy a meal quickly without cooking. A clear example of this is office workers who order burgers during a short lunch break instead of preparing a traditional meal. Consequently, fast food gradually replaces home-cooked food in daily routines. Therefore, these factors play a significant role in the spread of fast food.",
-     "To address the causes mentioned above, I believe that several practical and effective measures should be considered. To begin with, governments and schools should raise public awareness of traditional food. This means that people need to understand its cultural and nutritional value. For instance, schools can organise cooking classes and local food festivals, and authorities can limit advertising aimed at children. Consequently, young people may take pride in their culinary heritage and make healthier choices. Furthermore, another effective solution would be to support local food businesses. This can be explained by the fact that traditional meals must become as affordable and convenient as fast food. A good example of this is tax reductions for family restaurants and street-food vendors, which allow them to sell dishes at lower prices. As a result, more customers can enjoy traditional food regularly.",
-     "In conclusion, it is clear that the spread of Western fast food is mainly caused by powerful advertising and the low price and convenience of fast food. However, I believe that this issue can be effectively addressed through awareness campaigns and support for local food businesses. If these solutions are implemented effectively, they can bring about long-term improvements."
+     "Nowadays, Western fast food chains have become more and more common and have changed the way local people eat. This has become a concern for many communities. This essay will identify the main causes and then suggest realistic ways of dealing with them.",
+     "Two main factors help to explain why this is happening. The first reason is that global brands advertise heavily. The reasoning is simple: these companies have enormous budgets and promote themselves on television and social media. This can be seen when special offers and children's meals attract young customers every day. The outcome is that many young people see foreign brands as modern and lose interest in traditional dishes. A second reason is that fast food is cheap and convenient. Put another way, busy people can buy a meal in minutes without cooking. A typical case is that office workers order burgers during a short lunch break. In the end, fast food gradually replaces home-cooked meals in daily routines, even in families with a strong cooking tradition. Understanding these factors is the first step towards a solution.",
+     "Each of these causes can be tackled directly through practical measures. To start with, governments and schools should raise awareness of traditional food. This matters because people protect what they understand and value. One illustration is that schools can run cooking classes and local food festivals, while authorities limit advertising aimed at children. Because of this, young people may take pride in their culinary heritage and make healthier choices. In addition, authorities should support local food businesses. What this means is that traditional meals must become as affordable and convenient as fast food. Another illustration is that tax reductions help family restaurants and street-food vendors sell dishes at lower prices. Therefore, more customers can enjoy traditional food regularly. These measures address the roots of the problem and should lead to lasting improvement.",
+     "To conclude, the spread of Western fast food is mainly driven by heavy advertising and by low prices and convenience. These causes can be reduced through awareness campaigns and support for local food businesses, each of which targets one of them directly. If such measures are applied consistently, local culinary traditions should survive over time."
     ],
-    "essayWordsText": "Số từ: 384 từ (đề yêu cầu 350–400)",
+    "essayWordsText": "Số từ: 367 từ (đề yêu cầu 350–400)",
     "vocab": [
      {
       "en": "culinary traditions",
@@ -10246,7 +10138,7 @@
     "stance": [
      "Đề có 2 câu hỏi: (1) rankings ảnh hưởng thế nào đến lựa chọn? (2) có phải thước đo đáng tin cậy không? Body 1 trả lời (1), Body 2 trả lời (2). Câu (2) cần nêu rõ quan điểm: chỉ đáng tin một phần."
     ],
-    "paraphrase": "University rankings often influence where students choose to apply and enrol, although they may not be the best indicator of academic quality.",
+    "paraphrase": "Nowadays, university rankings often shape where students apply and enrol, although they may not reflect academic quality.",
     "words": "350–400",
     "source": "Mới",
     "template": "B6",
@@ -10291,14 +10183,14 @@
       ]
      }
     ],
-    "essayNote": "Bài mới viết theo template B6. Từ nối khung PEER in đậm.",
+    "essayNote": "Bài viết theo template B6. Từ nối khung PEER in đậm.",
     "essay": [
-     "It is true that university rankings often influence where students choose to apply and enrol, although they may not be the best indicator of academic quality. This issue has several important aspects, which makes it a subject of considerable debate. This essay will examine both questions in detail and discuss the relevant arguments in order to provide a clearer and more balanced understanding of this issue.",
-     "On the one hand, there are several important points related to the effects of rankings on students' choices. Firstly, rankings simplify decision-making. This is because students can compare hundreds of universities in a single list instead of searching for information on each one. For example, international students often shortlist institutions from the top 100 before reading anything else. As a result, highly ranked universities receive far more applications. Secondly, rankings are linked with prestige and career prospects. In other words, students and parents believe that employers value graduates from well-known universities. A clear example of this is a student who chooses a famous university in another city even though a cheaper local one offers the same course. Consequently, students may pay higher fees because of a university's reputation.",
-     "On the other hand, there are several important points related to whether rankings are a reliable measure of quality. To begin with, rankings use narrow criteria. This means that they often focus on research output and reputation surveys rather than teaching quality. For instance, a university with many published papers may still have large classes where students receive little individual attention. Consequently, students may be misled about their daily learning experience. Furthermore, rankings do not reflect individual needs. This can be explained by the fact that a university with a modest overall position may have an excellent programme in one subject. A good example of this is a small institution with a nationally respected nursing course. As a result, students who rely only on rankings may overlook the course that suits them best.",
-     "In conclusion, regarding the first question, rankings strongly influence students' choices, particularly because they save time and suggest prestige. Regarding the second question, they are only a partly reliable measure, especially considering their narrow criteria and neglect of individual needs. Therefore, students should use rankings together with other information about courses, teaching and employment outcomes."
+     "Nowadays, university rankings often shape where students apply and enrol, although they may not reflect academic quality. This raises two separate questions. This essay will deal with the effects of rankings on students' choices first and then with whether rankings are a reliable measure of quality.",
+     "Turning first to the effects of rankings on students' choices, there are two points to make. The first reason is that rankings simplify decision-making. The reasoning is simple: one list lets applicants compare hundreds of institutions without studying each of them. This can be seen when international students shortlist the top hundred universities before reading anything else. The outcome is that highly ranked universities receive far more applications. A second reason is that rankings suggest prestige and career prospects. Put another way, students and parents assume that employers prefer famous names. A typical case is that a student chooses a well-known university in another city over a cheaper local one offering the same course. In the end, the student may pay higher fees mainly for reputation. These points answer the first question.",
+     "Turning to whether rankings are a reliable measure of quality, two further points deserve attention. To start with, rankings use narrow criteria. This matters because they rely heavily on research output and reputation surveys, which say little about teaching. One illustration is that a university with many published papers may still have large classes and little individual attention. Because of this, students may be misled about their daily learning experience. In addition, rankings ignore individual needs. What this means is that a modest overall position can hide an excellent programme in one subject. Another illustration is that a small institution may run a highly respected nursing course. Therefore, students who rely only on rankings may overlook the best course for them. In my view, rankings are reliable only to a limited extent. These points complete the answer to the second question.",
+     "To sum up, in answer to the first question, rankings strongly influence applications, mainly because of simple comparison and the promise of prestige. As for the second, they are only a partly reliable measure, given their narrow criteria and neglect of individual needs. Together, these answers give a balanced picture of the issue."
     ],
-    "essayWordsText": "Số từ: 382 từ (đề yêu cầu 350–400)",
+    "essayWordsText": "Số từ: 372 từ (đề yêu cầu 350–400)",
     "vocab": [
      {
       "en": "influence application and enrolment choices",
@@ -10498,7 +10390,7 @@
      ],
      [
       "1_Template_ENW493c.docx",
-      "6 template, bảng khi nào dùng, ghi chú từng dạng (Phần B)"
+      "Tham khảo 6 dạng bài và điều kiện dùng (Phần B); khung câu đã được viết lại"
      ],
      [
       "2_Paraphrase_ENW493c.docx",
@@ -10521,12 +10413,8 @@
       "Thứ tự học: Template → Paraphrase → Body Thinking → Grammar → Vocabulary"
      ],
      [
-      "ENW493C SAMPLE WRITING FA25 / SP26 / SU26 FE",
-      "Bài mẫu và từ vựng của Q6, Q4, Q2 (Phần H)"
-     ],
-     [
       "mẹo nâng cao.pdf",
-      "Phần G (mẫu câu và kho cụm nâng cao)"
+      "Tham khảo kho cụm ở Phần G (G1–G4); mẫu câu G5 được viết lại"
      ],
      [
       "Từ vựng dùng trong văn phong học thuật; Từ xuồng xã…",
@@ -10537,6 +10425,10 @@
       "Tham khảo cho phần đọc hiểu đề (A2)"
      ]
     ]
+   },
+   {
+    "t": "p",
+    "x": "Khung template (Phần B, G5) và 10 bài mẫu (Phần H) được viết lại bằng câu chữ riêng; các bài mẫu có sẵn trong tài liệu của khóa không được dùng lại."
    },
    {
     "t": "p",

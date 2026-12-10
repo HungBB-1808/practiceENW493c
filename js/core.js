@@ -326,26 +326,44 @@ const Lookup = {
   }
 };
 
+/* ---------------------------------------------------------- PEER linkers (A4, F2)
+   Bộ từ nối của tài liệu: Body 1 dùng bộ A, Body 2 dùng bộ B. Vẫn nhận các
+   từ nối cũ (Firstly, This is because…) để chấm bài viết theo cách khác. */
+const PEER = {
+  P: ['The first reason is that', 'A second reason is that', 'To start with', 'In addition', 'Firstly', 'Secondly', 'To begin with', 'Furthermore', 'Moreover', 'First and foremost'],
+  E: ['The reasoning is simple', 'Put another way', 'This matters because', 'What this means is that', 'This is because', 'In other words', 'This means that', 'This can be explained by the fact that'],
+  X: ['This can be seen when', 'A typical case is that', 'One illustration is that', 'Another illustration is that', 'For example', 'For instance', 'A clear example of this is', 'A good example of this is'],
+  R: ['The outcome is that', 'In the end', 'Because of this', 'Therefore', 'Over time', 'As a result', 'Consequently'],
+  /** Gợi ý ngắn theo bộ A (Body 1) / bộ B (Body 2). */
+  hint: {
+    P: 'The first reason is that… / A second reason is that… (Body 1) · To start with, / In addition, (Body 2)',
+    E: 'The reasoning is simple: … / Put another way, … (Body 1) · This matters because… / What this means is that… (Body 2)',
+    X: 'This can be seen when… / A typical case is that… (Body 1) · One illustration is that… / Another illustration is that… (Body 2)',
+    R: 'The outcome is that… / In the end, … (Body 1) · Because of this, … / Therefore, … (Body 2)'
+  },
+  setA: { P: 'The first reason is that', E: 'The reasoning is simple:', X: 'This can be seen when', R: 'The outcome is that' },
+  setB: { P: 'To start with,', E: 'This matters because', X: 'One illustration is that', R: 'Because of this,' },
+  /** Biểu thức bắt câu mở đầu bằng từ nối loại k. */
+  starts(k) { return new RegExp('^(' + PEER[k].map(x => x.replace(/ /g, '\\s+')).join('|') + ')\\b', 'i'); },
+  any(k) { return new RegExp('\\b(' + PEER[k].map(x => x.replace(/ /g, '\\s+')).join('|') + ')\\b', 'i'); }
+};
+
 /* ---------------------------------------------------------- explain (offline first) */
 const Explain = {
   ROLE_VI: {
-    P: 'Point (Main Idea) – nêu luận điểm bằng 1 câu. Từ nối hay dùng: Firstly, Secondly, To begin with, Furthermore.',
-    E: 'Explain – vì sao? Điều đó xảy ra bằng cách nào? Từ nối: This is because…, This means that…, In other words…',
-    X: 'Example – ai làm gì, trong tình huống nào? Từ nối: For example, For instance, A clear example of this is…',
-    R: 'Result – hệ quả cuối cùng, không lặp lại Main Idea. Từ nối: As a result, Consequently.',
+    P: 'Point (Main Idea) – nêu luận điểm bằng 1 câu. Từ nối: The first reason is that… / A second reason is that… / To start with, / In addition,',
+    E: 'Explain – vì sao? Điều đó xảy ra bằng cách nào? Từ nối: The reasoning is simple: / Put another way, / This matters because / What this means is that',
+    X: 'Example – ai làm gì, trong tình huống nào? Từ nối: This can be seen when… / A typical case is that… / One illustration is that…',
+    R: 'Result – hệ quả cuối cùng, không lặp lại Main Idea. Từ nối: The outcome is that… / In the end, / Because of this, / Therefore,',
     key: 'Câu khóa cuối thân bài (nền tím): chốt lại body và nối sang đoạn tiếp theo.',
     lead: 'Câu dẫn đầu thân bài: giới thiệu nội dung của body (2 luận điểm sẽ trình bày).',
-    background: 'Background statement: câu 1 của mở bài – paraphrase lại đề (Phần D).',
-    thesis: 'Thesis statement: nêu quan điểm hoặc báo trước nội dung bài.',
+    background: 'Câu 1 của mở bài – paraphrase lại đề (Phần D).',
+    thesis: 'Câu 2–3 của mở bài: nêu quan điểm hoặc báo trước nội dung bài.',
     conclusion: 'Conclusion: nhắc lại các ý đã nêu và quan điểm, không thêm ý mới.'
   },
   roleOf(s) {
-    if (/^(Firstly|Secondly|To begin with|Furthermore|Moreover|First and foremost)\b/.test(s)) return 'P';
-    if (/^(This is because|In other words|This means|This can be explained)/.test(s)) return 'E';
-    if (/^(For example|For instance|A clear example|A good example)/.test(s)) return 'X';
-    if (/^(As a result|Consequently)/.test(s)) return 'R';
-    if (/^Therefore/.test(s)) return 'key';
-    if (/^In conclusion/.test(s)) return 'conclusion';
+    for (const k of ['P', 'E', 'X', 'R']) if (PEER.starts(k).test(s)) return k;
+    if (/^(In conclusion|To sum up|To conclude|In summary|All things considered|Overall)\b/.test(s)) return 'conclusion';
     return null;
   },
   sentence(en, ctx) {
@@ -379,7 +397,8 @@ const ICON = {
   write: '<path d="M4 20h4L19 9l-4-4L4 16z"/><path d="M13 7l4 4"/>',
   history: '<path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/>',
   caidat: '<circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1L7 17M17 7l2.1-2.1"/>',
-  docs: '<path d="M4 4h7v16H4zM13 4h7v16h-7z"/>'
+  docs: '<path d="M4 4h7v16H4zM13 4h7v16h-7z"/>',
+  more: '<circle cx="5" cy="12" r="1.6"/><circle cx="12" cy="12" r="1.6"/><circle cx="19" cy="12" r="1.6"/>'
 };
 const svg = k => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICON[k]}</svg>`;
 
@@ -388,6 +407,8 @@ const NAV = [
   ['home', 'Trang chủ'], ['templates', 'Template'], ['identify', 'Nhận diện đề'], ['ideas', 'Tìm ý'], ['vocab', 'Từ vựng'],
   ['grammar', 'Ngữ pháp & Paraphrase'], ['write', 'Luyện viết'], ['history', 'Lịch sử'], ['docs', 'Tài liệu gốc'], ['caidat', 'Cài đặt']
 ];
+/** Nhóm menu: học → luyện → theo dõi. */
+const NAV_GROUPS = [['', ['home']], ['Học', ['templates', 'identify', 'ideas', 'docs']], ['Luyện', ['write', 'vocab', 'grammar']], ['Theo dõi', ['history', 'caidat']]];
 const Router = {
   current: null,
   parse() { const h = (location.hash || '#home').slice(1); const i = h.indexOf('-'); return i < 0 ? [h, ''] : [h.slice(0, i), h.slice(i + 1)]; },
@@ -397,21 +418,29 @@ const Router = {
     if (!Views[name]) name = 'home';
     Router.current = name;
     UI.closePop();
-    $$('#nav a, #tabbar a').forEach(a => { if (a.dataset.v === name) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); });
+    const tabOf = { identify: 'templates', ideas: 'templates', docs: 'templates', grammar: 'vocab' }[name] || name;
+    $$('#nav a').forEach(a => { if (a.dataset.v === name) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); });
+    $$('#tabbar a').forEach(a => { if (a.dataset.v === tabOf) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); });
     const main = $('#main');
     const label = (NAV.find(n => n[0] === name) || [])[1] || '';
     $('#topTitle').textContent = label || 'Ôn thi Writing ENW493c';
     document.title = (label ? label + ' · ' : '') + 'Ôn thi Writing ENW493c';
     $('#side').classList.remove('open');
+    if (name !== 'write') document.body.classList.remove('focus');
     try { Views[name].render(main, decodeURIComponent(param || '')); }
     catch (e) { console.error(e); main.innerHTML = `<div class="notice bad">Lỗi khi mở trang: ${esc(e.message)}</div>`; }
     if (Router._focus) main.focus({ preventScroll: true });
+    // trên điện thoại hàng tab cuộn ngang: đưa tab đang chọn vào giữa
+    $$('#main [role=tablist]').forEach(tl => { const on = tl.querySelector('[aria-pressed=true], [aria-selected=true]'); if (on && tl.scrollWidth > tl.clientWidth) tl.scrollLeft = on.offsetLeft - (tl.clientWidth - on.offsetWidth) / 2 - tl.offsetLeft; });
     window.scrollTo(0, 0);
   },
   init() {
-    $('#nav').innerHTML = NAV.map(([k, l]) => `<a href="#${k}" data-v="${k}">${svg(k)}<span>${l}</span></a>`).join('');
-    $('#tabbar').innerHTML = [['home', 'Trang chủ'], ['templates', 'Template'], ['vocab', 'Từ vựng'], ['write', 'Luyện viết'], ['history', 'Lịch sử']]
-      .map(([k, l]) => `<a href="#${k}" data-v="${k}">${svg(k)}<span>${l}</span></a>`).join('');
+    const lab = k => (NAV.find(n => n[0] === k) || [])[1];
+    $('#nav').innerHTML = NAV_GROUPS.map(([g, ks]) => (g ? `<div class="nav-g">${g}</div>` : '') + ks.map(k => `<a href="#${k}" data-v="${k}">${svg(k)}<span>${lab(k)}</span></a>`).join('')).join('');
+    $('#tabbar').innerHTML = [['home', 'Trang chủ'], ['templates', 'Học'], ['write', 'Viết'], ['vocab', 'Từ vựng']]
+      .map(([k, l]) => `<a href="#${k}" data-v="${k}" class="${k === 'write' ? 'tb-main' : ''}">${svg(k)}<span>${l}</span></a>`).join('')
+      + `<button type="button" id="tbMore" aria-label="Mở toàn bộ menu">${svg('more')}<span>Thêm</span></button>`;
+    $('#tbMore').onclick = e => { e.stopPropagation(); $('#side').classList.add('open'); };
     window.addEventListener('hashchange', () => { Router._focus = true; Router.render(); });
     $('#menuBtn').onclick = () => $('#side').classList.toggle('open');
     document.addEventListener('click', e => { const s = $('#side'); if (s.classList.contains('open') && !e.target.closest('#side, #menuBtn')) s.classList.remove('open'); });

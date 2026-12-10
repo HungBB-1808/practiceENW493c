@@ -89,7 +89,7 @@ const Grammar = {
     if (/\b(who|which|that|where|whose)\b/i.test(t)) h.push('Mệnh đề quan hệ: who (người), which (vật), that, where, whose (E4).');
     if (/\b(more|less)\s+\w+\s+than\b|\b\w+er than\b/i.test(t)) h.push('So sánh hơn: more/less + Adj + than; Adj-er + than (E4).');
     if (/\b(lead to|leads to|result in|results in)\b/i.test(t)) h.push('Lead to / result in + N hoặc V-ing (E4).');
-    if (/^(Therefore|As a result|Consequently),/i.test(en.trim())) h.push('Therefore / As a result + dấu phẩy + S + V khi đứng đầu câu (E4).');
+    if (/^(Therefore|As a result|Consequently|Because of this|In the end|Put another way),/i.test(en.trim())) h.push('Therefore / Because of this / In the end + dấu phẩy + S + V khi đứng đầu câu (E4).');
     return h;
   },
 

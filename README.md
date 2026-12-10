@@ -31,17 +31,17 @@ Trang có tên “Ôn thi Writing ENW493c”. Trang đang để riêng tư. Mu�
 
 ## 2. Các mục trong app
 
-Menu bên trái (trên điện thoại là thanh dưới cùng và nút ☰) gồm:
+Menu bên trái chia 3 nhóm **Học · Luyện · Theo dõi**. Trên điện thoại, thanh dưới cùng có **Trang chủ · Học · Viết · Từ vựng · Thêm** (nút **Thêm** mở toàn bộ menu). Các mục gồm:
 
 | Mục | Dùng để làm gì |
 |---|---|
-| **Trang chủ** | Xem số từ đã nhớ, số đề đã luyện, điểm trung bình, chuỗi ngày học, dạng bài còn yếu. Có lộ trình 30–45 phút mỗi ngày và nút xuất tiến độ. |
+| **Trang chủ** | Thẻ **Viết tiếp** (bài đang viết dở) hoặc đề gợi ý nên viết, số thẻ từ đến hạn, số từ đã nhớ, số đề đã luyện, điểm trung bình, chuỗi ngày học, dạng bài còn yếu. Có lộ trình 30–45 phút mỗi ngày và nút xuất tiến độ. |
 | **Template** | Học 7 mẫu bài (B1, B1b, B2–B6) và mẫu câu nâng cao G5. |
 | **Nhận diện đề** | Luyện đọc đề: gạch chân câu lệnh, chọn dạng bài, chọn có cần nêu ý kiến không. |
 | **Tìm ý** | Lập dàn ý theo 12 khía cạnh và khung PEER. |
 | **Từ vựng** | Ôn thẻ từ theo hộp Leitner, xem danh sách, quản lý “Từ của tôi”. |
 | **Ngữ pháp & Paraphrase** | Làm bài tập ngữ pháp, kiểm tra câu paraphrase, dò lỗi câu tự viết. |
-| **Luyện viết** | Viết cả bài hoặc từng đoạn, có đồng hồ 60 phút, chấm bài. |
+| **Luyện viết** | Phòng viết 4 ô theo khung đoạn, chip từ nối PEER, đồng hồ 60 phút 3 bước, dàn ý nhanh, soát lỗi, chấm bài và so sánh với bài mẫu. |
 | **Lịch sử** | Xem bài đã nộp, biểu đồ điểm, lỗi hay mắc. |
 | **Tài liệu gốc** | Đọc lại Phần A, D, E, I của tài liệu. |
 | **Cài đặt** | Sáng/tối, AI, thang điểm giáo viên, sao lưu dữ liệu. |
@@ -133,33 +133,42 @@ Dàn ý được lưu lại. Ở mục Luyện viết có nút chèn dàn ý nà
   Nút **Gợi ý cách viết** đưa ra hướng viết lại theo 4 cách và 10 cấu trúc của Phần D. Sau khi kiểm tra có thể xem câu mẫu trong tài liệu.
 - **Dò lỗi câu của tôi:** dán đoạn văn của bạn để app gạch các lỗi hay gặp ở Phần E. Mục này chạy hoàn toàn trên máy.
 
-### 3.6. Luyện viết
+### 3.6. Luyện viết (Phòng viết bài)
 
-1. Chọn đề, hoặc dán đề mới. App tự nhận dạng bài; nếu sai thì đổi lại ở ô **Dạng bài**.
-2. Chọn **Cả bài** hoặc **Luyện một đoạn** (Mở bài, Body 1, Body 2, Kết bài).
-3. Chọn mục tiêu **350–400** hoặc **450–500** từ.
-4. Chọn mức trợ giúp:
-   - **Chỉ có đề**;
-   - **Template có chỗ trống**: có nút chép template vào ô viết;
-   - **Gợi ý từng đoạn**;
-   - **Xem bài mẫu sau khi nộp**: chỉ mở được sau khi nộp bài.
-5. Bấm **Bắt đầu** ở đồng hồ 60 phút. Còn 10 phút app sẽ nhắc chuyển sang soát lỗi.
-6. Viết bài. **Mỗi đoạn cách nhau một dòng trống.** Khung bên phải cho biết:
-   - số từ tổng và từng đoạn so với khung chuẩn;
-   - số từ nối PEER trong mỗi body;
-   - các [chỗ trống] còn quên chưa thay.
-7. Bấm **Nộp & chấm checklist** để chấm ngay (xem mục 5).
+1. Bấm **Đổi đề** để chọn một trong 10 đề Q1–Q10 hoặc đề bạn đã dán. Mỗi thẻ đề cho biết dạng bài, số từ, đã viết mấy lần và điểm cao nhất. Có nút **Dán đề mới** và **Đề ngẫu nhiên**.
+2. Nếu app nhận sai dạng bài, mở **Dịch đề · đổi dạng bài** dưới đề để chọn lại.
+3. Hàng thiết lập:
+   - **Cả bài** hoặc **Một đoạn** (Mở bài, Body 1, Body 2, Kết bài);
+   - **4 ô** (mỗi đoạn một ô, mặc định) hoặc **1 ô** (cả bài trong một ô, các đoạn cách nhau một dòng trống);
+   - mục tiêu **350–400** hoặc **450–500** từ;
+   - **Trợ giúp**: Chỉ có đề · Khung template (hiện khung của đúng đoạn đó ngay trên ô viết) · Gợi ý từng đoạn · Bài mẫu (chỉ mở sau khi nộp).
+4. **Dàn ý nhanh** (5 phút đầu): ghi 2 ý cho mỗi body. Ý được lưu chung với mục Tìm ý. Nút **Chèn dàn ý vào bài** đưa ý vào Body 1 và Body 2, kèm từ nối mở luận điểm.
+5. Bấm **Bắt đầu** ở đồng hồ 60 phút. Thanh tiến độ chia 3 bước theo Phần A3 (đọc đề 5′ · viết theo template 45′ · kiểm lỗi 10′), app nhắc khi chuyển bước.
+6. Viết vào từng ô. Mỗi ô có:
+   - nhãn số từ của đoạn, đổi màu xanh / vàng / đỏ theo khung chuẩn;
+   - các chip từ nối PEER lấy từ template của dạng bài (Body 1 dùng bộ A: *The first reason is that… / The reasoning is simple: / This can be seen when… / The outcome is that…*; Body 2 dùng bộ B: *To start with, / This matters because… / One illustration is that… / Because of this,*). Bấm chip để chèn vào chỗ con trỏ;
+   - nút **＋ Khung đoạn** chèn nguyên khung câu của đoạn đó;
+   - với Body 1 và Body 2: ô đếm P · E · Ex · R, xanh khi đủ 2 mỗi loại.
+7. Bảng theo dõi (bên phải trên máy tính, phía dưới trên điện thoại) cho biết số từ tổng và từng đoạn, khung PEER, các [chỗ trống] còn quên thay. Nút **Soát lỗi** liệt kê lỗi hay gặp ở Phần E và câu quá dài; bấm vào lỗi để bôi đen đúng chỗ trong bài.
+8. Bấm **Nộp & chấm checklist** (hoặc **Ctrl + Enter**). Kết quả có điểm %, so với lần nộp trước và 3 mục nên sửa trước. Sau đó có thể:
+   - **So sánh với bài mẫu**: đặt từng đoạn của bạn cạnh đoạn mẫu trong tài liệu;
+   - **Chấm bằng Claude** (nếu đã bật AI);
+   - **Viết lại bản mới**: xóa bản nháp để viết lại; bài đã nộp vẫn còn trong Lịch sử.
 
-Bài nháp được tự lưu, đóng trình duyệt mở lại vẫn còn.
+Khác:
 
-**Khung số từ từng đoạn:**
+- **⛶ Tập trung** ẩn menu để chỉ còn đề và ô viết.
+- Trên điện thoại có thanh nhỏ ở dưới cùng: đồng hồ (chạm để bắt đầu / tạm dừng), số từ, PEER và nút **Nộp**.
+- Bài nháp tự lưu sau mỗi lần gõ (Ctrl + S để lưu ngay). Đóng trình duyệt mở lại vẫn còn.
+
+**Khung số từ từng đoạn (Phần A3):**
 
 | Đoạn | Bản 450–500 | Bản 350–400 |
 |---|---|---|
-| Mở bài | 60–80 | 50–65 |
+| Mở bài | 45–70 | 45–60 |
 | Body 1 | 160–170 | 120–135 |
 | Body 2 | 180–190 | 130–145 |
-| Kết bài | 50–80 | 45–60 |
+| Kết bài | 45–70 | 45–55 |
 
 ### 3.7. Lịch sử
 
@@ -205,7 +214,7 @@ Bài được chấm trên thang 100 điểm theo quy tắc của tài liệu:
 | Không còn [chỗ trống] của template | 2 |
 | Dùng cụm từ trong ngân hàng của tài liệu | 4 |
 
-**Lưu ý:** lớp 1 chấm bằng quy tắc, nhận PEER chủ yếu qua **từ nối** (Firstly, This is because, For example, As a result…). Bài viết tự nhiên, ít từ nối có thể bị chấm thấp hơn thực tế. Ví dụ ba bài mẫu gốc Q2, Q4, Q6 chỉ đạt khoảng 72–78%. Hãy dùng kết quả này để rà soát, không coi là điểm thật.
+**Lưu ý:** lớp 1 chấm bằng quy tắc, nhận PEER chủ yếu qua **từ nối** của tài liệu (The first reason is that…, The reasoning is simple:, This can be seen when…, The outcome is that…; vẫn nhận các từ nối quen thuộc như Firstly, This is because, For example, As a result). Bài viết tự nhiên, ít từ nối có thể bị chấm thấp hơn thực tế. 10 bài mẫu trong tài liệu đạt 93–100%. Hãy dùng kết quả này để rà soát, không coi là điểm thật.
 
 ### Lớp 2: chấm bằng Claude (tùy chọn)
 
@@ -274,9 +283,9 @@ Trước ngày thi: luyện nhận diện cả 10 đề, viết lại ít nhất
 
 Những phần dưới đây tài liệu gốc chưa có, app tự thêm. Trong app chúng có nhãn **“bản dịch bổ sung”**, **“bổ sung”** hoặc **“câu bổ sung”**. Nên nhờ giáo viên xem lại:
 
-- bản dịch tiếng Việt của 125 câu template và 52 câu mẫu nâng cao G5;
+- bản dịch tiếng Việt của 106 câu template (7 mẫu, cả câu khóa bản rút gọn) và 48 câu mẫu nâng cao G5, dịch lại theo tài liệu mới;
 - nghĩa tiếng Việt của 30 cụm thay thế (D4) và các từ nối (F2);
-- khoảng 1.200 nghĩa từ đơn dùng khi bấm tra từ;
+- khoảng 1.480 nghĩa từ đơn dùng khi bấm tra từ;
 - khoảng 35 câu bài tập ngữ pháp soạn thêm và lời giải thích tiếng Việt cho các bài tập.
 
 Template, bài mẫu Q1–Q10, dàn ý, từ vựng và bảng biểu được giữ nguyên theo tài liệu.

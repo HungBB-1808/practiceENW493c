@@ -13,7 +13,7 @@ C || Tìm ý: 12 khía cạnh, Explanation / Example / Result, cặp Cause–Sol
 D || Paraphrase: 4 cách, 10 cấu trúc, 50 từ đồng nghĩa, 30 cụm || Viết mở bài, Conclusion
 E || Ngữ pháp trọng tâm và lỗi hay gặp || Kiểm tra câu
 F || 100 cụm từ vựng, từ nối, từ trang trọng và từ thân mật cần tránh || Điền Explanation, Example, Result
-G || Mẹo nâng cao (từ file PDF): mẫu câu nâng cao và kho cụm nguyên nhân, lợi ích, bất lợi, giải pháp || Khi muốn lên điểm
+G || Mẫu câu nâng cao và kho cụm nguyên nhân, lợi ích, bất lợi, giải pháp || Khi muốn lên điểm
 H || 10 đề đã ra: dạng bài, dàn ý, bài mẫu, từ vựng || Luyện đề
 I || Checklist cuối bài, lỗi hay mất điểm, nguồn tài liệu || Trước khi nộp bài
 <</TABLE>>
@@ -88,22 +88,22 @@ Thời gian || Việc || Chi tiết
 [Heading3] Phân bổ số từ cho từng đoạn
 <<TABLE>>
 Đoạn || Đề 450–500 từ (mẫu đầy đủ) || Đề 350–400 từ (bản rút gọn)
-Introduction || 60–80 từ (3 câu) || 50–65 từ (3 câu)
+Introduction || 45–70 từ (3 câu) || 45–60 từ (3 câu)
 Body 1 || 160–170 từ || 120–135 từ
 Body 2 || 180–190 từ || 130–145 từ
-Conclusion || 50–80 từ || 45–60 từ
+Conclusion || 45–70 từ || 45–55 từ
 Tổng || 450–500 từ || 350–400 từ
 <</TABLE>>
 <<TABLE>>
-Rút gọn từ mẫu 450–500 xuống 350–400 như thế nào? / Giữ nguyên 2 luận điểm PEER trong mỗi body. Chỉ thay câu khóa dài cuối mỗi body (khoảng 55 từ) bằng 1 câu khóa ngắn (có sẵn ở mục "Bản rút gọn" của từng dạng ở Phần B). / Mở bài và Conclusion giữ nguyên hoặc bỏ bớt câu đệm. Các bài mẫu Q1, Q3, Q9, Q10 ở Phần H đã viết theo cách này. / Thiếu từ: thêm vế Result vào cuối mỗi luận điểm. Dư từ: bỏ câu khóa dài hoặc ví dụ thứ hai.
+Rút gọn từ mẫu 450–500 xuống 350–400 như thế nào? / Giữ nguyên 2 luận điểm PEER trong mỗi body. Chỉ thay câu khóa cuối mỗi body (2 câu, khoảng 30 từ) bằng 1 câu khóa ngắn (có sẵn ở mục "Bản rút gọn" của từng dạng ở Phần B). / Mở bài và Conclusion giữ nguyên hoặc bỏ bớt câu đệm. Các bài mẫu Q1, Q2, Q3, Q9, Q10 ở Phần H (đề 350–400 từ) đã viết theo cách này. / Thiếu từ: thêm vế Result vào cuối mỗi luận điểm. Dư từ: bỏ câu khóa dài hoặc ví dụ thứ hai.
 <</TABLE>>
 [Heading2] A4. PEER và quy tắc chung của mọi bài
 <<TABLE>>
  || Thành phần || Làm gì || Từ nối hay dùng
-P || Point (Main Idea) || Nêu luận điểm bằng 1 câu. || Firstly, / Secondly, / To begin with, / Furthermore,
-E || Explain || Vì sao? Điều đó xảy ra bằng cách nào? || This is because… / This means that… / In other words,
-E || Example || Ai làm gì, trong tình huống nào? || For example, / For instance, / A clear example of this is…
-R || Result || Hệ quả cuối cùng (không lặp lại Main Idea). || As a result, / Consequently,
+P || Point (Main Idea) || Nêu luận điểm bằng 1 câu. || The first reason is that… / A second reason is that… / To start with, / In addition,
+E || Explain || Vì sao? Điều đó xảy ra bằng cách nào? || The reasoning is simple: / Put another way, / This matters because / What this means is that
+E || Example || Ai làm gì, trong tình huống nào? || This can be seen when… / A typical case is that… / One illustration is that…
+R || Result || Hệ quả cuối cùng (không lặp lại Main Idea). || The outcome is that… / In the end, / Because of this, / Therefore,
 <</TABLE>>
 [ListParagraph] 4 đoạn: Introduction – Body 1 – Body 2 – Conclusion. Mỗi body có 2 luận điểm, mỗi luận điểm triển khai đủ PEER.
 [ListParagraph] Hai luận điểm trong bài không trùng bản chất (ví dụ không dùng hai ý cùng nói về chi phí đi lại).
@@ -115,14 +115,14 @@ R || Result || Hệ quả cuối cùng (không lặp lại Main Idea). || As a r
 <<TABLE>>
 Bước || Tích cực: Internet giúp tiết kiệm tiền || Tiêu cực: Học đại học gây áp lực tài chính
 Main Idea || Internet technology helps people save money. || Attending university can create financial pressure.
-Explanation || This is because they do not need to pay for travelling abroad. || This is because students have to pay tuition fees and living expenses for several years.
-Example || For example, students can learn about Japanese culture without paying for flights or accommodation. || For example, students from low-income families may need to borrow money to continue their studies.
-Result || As a result, they can reduce financial pressure and have more money for other essential needs. || Consequently, this can increase the financial burden on their families.
+Explanation || The reasoning is simple: they do not need to pay for travelling abroad. || The reasoning is simple: students have to pay tuition fees and living expenses for several years.
+Example || This can be seen when students learn about Japanese culture without paying for flights or accommodation. || This can be seen when students from low-income families need to borrow money to continue their studies.
+Result || The outcome is that they reduce financial pressure and have more money for other essential needs. || The outcome is that the financial burden on their families increases.
 <</TABLE>>
 [Heading1] PHẦN B. 6 DẠNG ESSAY: TEMPLATE VÀ CÁCH THAY MẪU
-Mỗi dạng gồm: khi nào dùng, bảng thay gì vào mẫu, template đầy đủ (450–500 từ), bản rút gọn cho đề 350–400 từ và lưu ý. Chỗ tô [như thế này] là chỗ cần thay theo đề.
+Mỗi dạng gồm: khi nào dùng, bảng thay gì vào mẫu, template đầy đủ (450–500 từ), bản rút gọn cho đề 350–400 từ và lưu ý. Chỗ tô [như thế này] là chỗ cần thay theo đề. Khung câu trong phần này được viết mới (không sao chép từ tài liệu mẫu); cấu trúc 4 đoạn và khung PEER giữ theo yêu cầu của môn.
 <<TABLE>>
-Cấu trúc chung của cả 6 mẫu / Introduction (60–80 từ): câu 1 paraphrase đề, câu 2–3 nêu quan điểm hoặc báo trước nội dung bài. / Body 1 (160–170 từ) và Body 2 (180–190 từ): mỗi body gồm 1 câu dẫn, 2 luận điểm theo PEER và 1 đoạn khóa (nền tím) nối sang body tiếp theo. / Conclusion (50–80 từ): nhắc lại các ý đã nêu, không thêm ý mới.
+Cấu trúc chung của cả 6 mẫu / Introduction (45–70 từ): câu 1 paraphrase đề, câu 2–3 nêu quan điểm hoặc báo trước nội dung bài. / Body 1 (160–170 từ) và Body 2 (180–190 từ): mỗi body gồm 1 câu dẫn, 2 luận điểm theo PEER và 1 đoạn khóa (nền tím) nối sang body tiếp theo. / Conclusion (45–70 từ): nhắc lại các ý đã nêu, không thêm ý mới. / Hai bộ từ nối: Body 1 dùng bộ A (The first reason is that… / A second reason is that…), Body 2 dùng bộ B (To start with, … / In addition, …) để bài đỡ lặp từ.
 <</TABLE>>
 Bảng nhanh: đề nào dùng mẫu nào trong 10 đề đã ra
 <<TABLE>>
@@ -146,86 +146,88 @@ Q10 || Xếp hạng đại học || B6. TWO-PART QUESTION ESSAY
 [Heading3] Thay gì vào mẫu
 <<TABLE>>
 Chỗ trống trong mẫu || Điền gì || Ví dụ
-[paraphrase the topic] || Viết lại câu đề bằng 4 cách paraphrase (Phần D). || As Internet technology advances, people no longer need to visit foreign countries to learn how people there live.
-[aspect you agree with] || Phần đúng trong nhận định, viết thành 1 mệnh đề. || the Internet allows people to learn about other cultures at a low cost
-[your main view] || Quan điểm chính của bạn (thường là phần không đồng ý). || travelling remains necessary for a real and deep understanding of how others live
-Body 1: [first / second main idea] || 2 lý do ủng hộ phần bạn đồng ý (chọn khía cạnh ở Phần C). || the Internet helps people save money / provides quick access to information
-Body 2: [first / second main idea] || 2 lý do bảo vệ quan điểm chính. || the Internet cannot provide real experiences / online content may be incomplete
-[explanation] [example] [result] || Hoàn thành PEER: vì sao → ví dụ cụ thể → kết quả (tích cực với ý tích cực, tiêu cực với ý tiêu cực). || This is because they do not need to pay for flights. For example, … As a result, …
-Conclusion: [main idea 1 and 2] || Chép lại 2 ý của Body 1 và 2 ý của Body 2, không thêm ý mới. || it saves money and provides quick access … / real experiences and the limits of online content
+[paraphrase the topic] || Viết lại câu đề bằng cách đổi từ hoặc đổi cấu trúc (Phần D). || Thanks to the Internet, people can now learn about foreign lifestyles without leaving home.
+[aspect you agree with] || Phần đúng trong nhận định, viết thành 1 mệnh đề. || the Internet lets people learn about other cultures cheaply
+[your main view] || Quan điểm chính của bạn (thường là phần không đồng ý). || travel remains necessary for a deep understanding of other societies
+Body 1: [first / second main idea] || 2 lý do ủng hộ phần bạn đồng ý (chọn khía cạnh ở Phần C), mỗi lý do là một mệnh đề. || online learning saves money / information is available instantly
+Body 2: [first / second main idea] || 2 lý do bảo vệ quan điểm chính. || screens cannot replace real experience / online content is often selective
+[explanation] [example] [result] || Hoàn thành PEER: vì sao → ví dụ cụ thể → kết quả (tích cực với ý tích cực, tiêu cực với ý tiêu cực). || The reasoning is simple: … This can be seen when … The outcome is that …
+Conclusion: [main idea 1 and 2] || Chép lại 2 ý của Body 1 và 2 ý của Body 2, không thêm ý mới. || low cost and instant access … / real experience and selective content
 <</TABLE>>
 [Heading3] Template đầy đủ
-INTRODUCTION   60–80 từ
-Background statement – Paraphrase the topic
-It is true that [paraphrase the topic]. In recent years, this issue has become a subject of considerable debate.
-Thesis statement – Personal opinion
-I partly agree with this statement. While I acknowledge that [aspect you agree with], I maintain the opinion that [your main view].
-BODY 1   160–170 từ  |  Support the aspect you agree with
-On the one hand, I acknowledge that [aspect you agree with] for several reasons.
-Firstly, [first main idea]. This is because [explanation]. For example, [specific example]. As a result, [result].
-Secondly, [second main idea]. In other words, [further explanation]. A clear example of this is [example]. Consequently, [result].
-Therefore, I acknowledge that [aspect you agree with / this viewpoint] is reasonable to a certain extent. However, it is equally important to recognize that there are other significant aspects of the issue that should not be overlooked when forming a comprehensive and balanced opinion.
-BODY 2   180–190 từ  |  Support your main view
-Despite the above-mentioned arguments, I firmly believe that [your main view] for several reasons.
-To begin with, [first main idea]. This means that [explanation]. For instance, [specific example]. Consequently, [result].
-Furthermore, [second main idea]. This can be explained by the fact that [explanation]. A good example of this is [example]. As a result, [result].
-Therefore, based on the arguments presented above, I firmly believe that [your main view / this issue should be considered from different perspectives]. Although the original statement has some valid points, the arguments supporting my view are more convincing and reflect other important aspects of the issue. For this reason, I cannot fully agree with the original statement.
-CONCLUSION   50–60 từ
-In conclusion, while it is undeniable that [aspect you agree with], especially because of [main idea 1 and main idea 2 of Body 1], I strongly believe that [your main view] due to [main idea 1 and main idea 2 of Body 2]. Although both sides have reasonable arguments, I find the latter more convincing. Therefore, I can only agree with the original statement to a certain extent.
+INTRODUCTION   45–65 từ
+Câu 1 – Paraphrase đề
+Nowadays, [paraphrase the topic].
+Câu 2–3 – Quan điểm (đồng ý một phần)
+I agree with this claim only in part. It is true that [aspect you agree with]; however, I believe that [your main view].
+BODY 1   160–170 từ  |  Phần bạn đồng ý
+I will start with the part of the claim that I accept: [aspect you agree with].
+The first reason is that [first main idea]. The reasoning is simple: [explanation]. This can be seen when [specific example]. The outcome is that [result].
+A second reason is that [second main idea]. Put another way, [further explanation]. A typical case is that [example]. In the end, [result].
+These points show that the claim is reasonable up to a point. Nevertheless, they leave out some important considerations, which the next paragraph addresses.
+BODY 2   180–190 từ  |  Quan điểm chính của bạn
+My own position is that [your main view], and I have two reasons for saying so.
+To start with, [first main idea]. This matters because [explanation]. One illustration is that [specific example]. Because of this, [result].
+In addition, [second main idea]. What this means is that [further explanation]. Another illustration is that [example]. Therefore, [result].
+Taken together, these reasons carry more weight than the points made earlier. That is why I can accept the statement only to a limited extent.
+CONCLUSION   45–65 từ
+To sum up, [aspect you agree with] is partly true, mainly because of [main idea 1 and main idea 2 of Body 1]. Even so, I maintain that [your main view], since [main idea 1 and main idea 2 of Body 2]. My agreement with the statement is therefore only partial.
 Đoạn nền tím là câu khóa cuối thân bài.
 [Heading3] Bản rút gọn cho đề 350–400 từ
 <<TABLE>>
-Body 1 – câu khóa || Therefore, I acknowledge that this viewpoint is reasonable to a certain extent. However, other aspects of the issue should not be overlooked.
-Body 2 – câu khóa || For this reason, I cannot fully agree with the original statement.
+Body 1 – câu khóa || These points show that the claim is reasonable up to a point, but not the whole truth.
+Body 2 – câu khóa || That is why I can accept the statement only to a limited extent.
 <</TABLE>>
 [Heading3] Lưu ý
 [ListParagraph] Cả bài phải có một quan điểm nhất quán: Body 1 là phần bạn thừa nhận, Body 2 là phần bạn bảo vệ (Body 2 viết sâu hơn Body 1).
 [ListParagraph] Mỗi body có 2 ý chính, mỗi ý triển khai theo PEER. Hai ý trong bài không được trùng bản chất.
-[ListParagraph] Main Idea tích cực → Explanation → Example → Result tích cực. Main Idea tiêu cực → … → Result tiêu cực.
-[ListParagraph] Conclusion không thêm ý mới. Hợp với đề: Q8 (Internet và du lịch).
+[ListParagraph] Ý tích cực → Result tích cực. Ý tiêu cực → Result tiêu cực. Result phát triển thêm, không lặp lại Main idea.
+[ListParagraph] Hợp với đề: Q8 (Internet và du lịch).
 [Heading2] B1b. OPINION ESSAY – AGREE / DISAGREE HOÀN TOÀN
 450–500 từ | 60 phút | 4 đoạn
 [Heading3] Khi nào dùng
 [ListParagraph] Đề có "Do you agree or disagree?" và bạn chọn đồng ý hẳn hoặc không đồng ý hẳn (không chia thành hai nửa).
 [ListParagraph] Body 1 = lý do 1, Body 2 = lý do 2, cả hai đều ủng hộ cùng một quan điểm. Không phân tích hai mặt như Discussion.
-[ListParagraph] Mẫu này được xây dựng từ hình ghi chú "Opinion Essay – Agree or Disagree" trong 1_Template, dùng cùng khung câu với 5 mẫu còn lại.
+[ListParagraph] Dạng này không có sẵn trong tài liệu của khóa, nên khung câu được viết mới.
 [Heading3] Thay gì vào mẫu
 <<TABLE>>
 Chỗ trống trong mẫu || Điền gì || Ví dụ
-[paraphrase the statement] || Viết lại nhận định trong đề (Phần D). || all university students should be required to join environmental projects in their free time
-[agree / disagree] || Chọn MỘT và giữ nguyên cả bài. || disagree  (viết: I completely disagree with this statement)
-[reason 1] / [reason 2] || Hai lý do lớn, mỗi lý do là một body. Viết thành 1 cụm ngắn. || compulsory participation weakens commitment / students need free time for other activities
-[first / second main idea] || Mỗi body có 2 ý nhỏ, mỗi ý theo PEER. || forced participation reduces motivation / limits personal freedom
-[your position restated] || Câu khẳng định lại quan điểm ở cuối Body 2. || environmental participation should remain voluntary
+[paraphrase the statement] || Viết lại nhận định trong đề (Phần D). || university students should be obliged to take part in environmental projects outside class
+[fully agree / strongly disagree] || Chọn MỘT phía và giữ nguyên đến hết bài. || strongly disagree
+[reason 1] / [reason 2] || Hai lý do lớn, mỗi lý do là một body. Viết thành 1 cụm danh từ ngắn. || motivation / students' free time
+[first / second main idea] || Mỗi body có 2 ý nhỏ, mỗi ý theo PEER. || forced participation lowers motivation / compulsion limits personal freedom
+[justified / mistaken] || Chọn từ phù hợp với phía bạn chọn (đồng ý → justified; không đồng ý → mistaken). || mistaken
+[your position restated] || Câu khẳng định lại quan điểm ở cuối Body 2. || environmental work should remain voluntary
+[support / reject] || Cuối Conclusion, khớp với phía bạn chọn. || reject
 <</TABLE>>
 [Heading3] Template đầy đủ
-INTRODUCTION   60–80 từ
-Background statement – Paraphrase the topic
-It is widely believed that [paraphrase the statement]. In recent years, this issue has become a subject of considerable debate.
-Thesis statement – Quan điểm + 2 lý do
-I completely [agree / disagree] with this statement for two main reasons: [reason 1] and [reason 2].
+INTRODUCTION   45–65 từ
+Câu 1 – Paraphrase đề
+Nowadays, [paraphrase the statement].
+Câu 2–3 – Quan điểm + 2 lý do
+I [fully agree / strongly disagree] with this view for two reasons: [reason 1] and [reason 2].
 BODY 1   160–170 từ  |  Lý do 1
-I completely [agree / disagree] with this view because [reason 1].
-Firstly, [first main idea]. This is because [explanation]. For example, [specific example]. As a result, [result].
-Secondly, [second main idea]. In other words, [further explanation]. A clear example of this is [example]. Consequently, [result].
-Therefore, based on the reasons discussed above, this statement is [valid / not entirely reasonable].
+My first reason concerns [reason 1].
+The first reason is that [first main idea]. The reasoning is simple: [explanation]. This can be seen when [specific example]. The outcome is that [result].
+A second reason is that [second main idea]. Put another way, [further explanation]. A typical case is that [example]. In the end, [result].
+On this point alone, the statement seems [justified / mistaken], but there is a second issue that strengthens my position.
 BODY 2   180–190 từ  |  Lý do 2
-Moreover, I [agree / do not agree] with this view because [reason 2].
-To begin with, [first main idea]. This means that [explanation]. For instance, [specific example]. Consequently, [result].
-Furthermore, [second main idea]. This can be explained by the fact that [explanation]. A good example of this is [example]. As a result, [result].
-Therefore, based on the arguments presented above, I firmly believe that [your position restated].
-CONCLUSION   50–60 từ
-In conclusion, I completely [agree / disagree] that [paraphrase the statement], because [reason 1] and [reason 2]. Therefore, I strongly [agree / disagree] with this statement.
+My second reason concerns [reason 2].
+To start with, [first main idea]. This matters because [explanation]. One illustration is that [specific example]. Because of this, [result].
+In addition, [second main idea]. What this means is that [further explanation]. Another illustration is that [example]. Therefore, [result].
+For both reasons, I firmly believe that [your position restated].
+CONCLUSION   45–65 từ
+All things considered, I [fully agree / strongly disagree] that [paraphrase the statement]. The key reasons are [reason 1] and [reason 2], which together lead me to [support / reject] this view.
 Đoạn nền tím là câu khóa cuối thân bài.
 [Heading3] Bản rút gọn cho đề 350–400 từ
 <<TABLE>>
-Body 1 – câu khóa || Therefore, this statement is not entirely reasonable.  (hoặc: … is valid.)
-Body 2 – câu khóa || Therefore, I firmly believe that [your position restated].
+Body 1 – câu khóa || On this point alone, the statement seems [justified / mistaken].
+Body 2 – câu khóa || For both reasons, I firmly believe that [your position restated].
 <</TABLE>>
 [Heading3] Lưu ý
-[ListParagraph] Không viết "On the one hand / On the other hand" vì bài chỉ bảo vệ MỘT phía.
-[ListParagraph] Cụm hữu ích khi đồng ý: //I completely agree with this view because… / This statement is valid for several reasons. / Therefore, I strongly agree that…//
-[ListParagraph] Cụm hữu ích khi không đồng ý: //I completely disagree with this statement because… / This view is not entirely reasonable. / Therefore, I do not agree with this statement.//
+[ListParagraph] Không viết kiểu "một mặt… mặt khác…" vì bài chỉ bảo vệ MỘT phía.
+[ListParagraph] Cụm hữu ích khi đồng ý: I fully agree with this view. / This statement is justified because… / For these reasons, I support…
+[ListParagraph] Cụm hữu ích khi không đồng ý: I strongly disagree with this view. / This claim is mistaken because… / For these reasons, I reject…
 [ListParagraph] Hợp với đề: Q7 (sinh viên bắt buộc tham gia dự án môi trường).
 [Heading2] B2. DISCUSSION ESSAY – WITH PERSONAL OPINION
 450–500 từ | 60 phút | 4 đoạn
@@ -235,41 +237,41 @@ Body 2 – câu khóa || Therefore, I firmly believe that [your position restate
 [Heading3] Thay gì vào mẫu
 <<TABLE>>
 Chỗ trống trong mẫu || Điền gì || Ví dụ
-[opposite view] || Quan điểm bạn không chọn, viết thành mệnh đề. || we should cooperate more rather than compete
-[your view] || Quan điểm bạn chọn. || competition is a good thing at work, at school and in daily life
-Body 1: [first / second main idea] || 2 lý do mà người ủng hộ quan điểm đối lập đưa ra (khách quan). || cooperation strengthens relationships / improves productivity
+[opposite view] || Quan điểm bạn không chọn, viết thành mệnh đề. || cooperation matters more than competition
+[your view] || Quan điểm bạn chọn. || competition is beneficial
+Body 1: [first / second main idea] || 2 lý do mà người ủng hộ quan điểm đối lập đưa ra (khách quan). || cooperation builds trust / combines different strengths
 Body 2: [first / second main idea] || 2 lý do bạn ủng hộ quan điểm của mình. || competition motivates people / benefits consumers
 Conclusion: [opposite view] [your view] || Nhắc lại 2 quan điểm, rồi khẳng định quan điểm của bạn. || tóm tắt 2 ý Body 1 và 2 ý Body 2
 <</TABLE>>
 [Heading3] Template đầy đủ
-INTRODUCTION   60–80 từ
-Background statement – Paraphrase the topic
-Opinions are divided over whether [opposite view] or [your view]. Both perspectives have reasonable arguments, which makes this issue a subject of considerable debate.
-Thesis statement – Personal opinion
-This essay will examine the arguments on both sides before explaining why I find the latter viewpoint more convincing.
-BODY 1   160–170 từ  |  Support the opposite view
-On the one hand, there are several reasons why some people support the idea that [opposite view].
-Firstly, [first main idea]. This is because [explanation]. For example, [specific example]. As a result, [result].
-Secondly, [second main idea]. In other words, [further explanation]. A clear example of this is [example]. Consequently, [result].
-Therefore, based on the reasons discussed above, it is understandable why some people believe that [opposite view / this viewpoint is reasonable]. However, it is also important to recognize that there are several reasonable arguments supporting the other viewpoint. These arguments should be carefully considered, as they can help us understand the issue more clearly and from different perspectives.
-BODY 2   180–190 từ  |  Support your view
-On the other hand, I believe that [your view], as this viewpoint is supported by more convincing arguments.
-To begin with, [first main idea]. This means that [explanation]. For instance, [specific example]. Consequently, [result].
-Furthermore, another important reason is that [second main idea]. This can be explained by the fact that [explanation]. A good example of this is [example]. As a result, [result].
-Therefore, based on the arguments presented above, I firmly believe that [your view / this viewpoint should be given more attention]. This viewpoint not only considers many important factors but also helps us look at the issue in a balanced and practical way. For these reasons, I believe that it is more reasonable and convincing than the other viewpoint.
-CONCLUSION   50–80 từ
-In conclusion, although I understand why some people believe that [opposite view], especially because of [main idea 1 and main idea 2 of Body 1], I strongly believe that [your view] due to [main idea 1 and main idea 2 of Body 2]. While both sides have reasonable arguments, I find the latter more convincing because it takes several important aspects of the issue into consideration. Therefore, I believe that this viewpoint is more reasonable and should be given more attention.
+INTRODUCTION   50–70 từ
+Câu 1 – Chia rẽ ý kiến
+People hold different opinions about whether [opposite view] or [your view].
+Câu 2–3 – Báo trước nội dung
+Each side has some merit, so both deserve a fair hearing. In this essay, I will outline the case for each position and then explain why I find the second one stronger.
+BODY 1   160–170 từ  |  Quan điểm đối lập
+Supporters of the first idea, that [opposite view], put forward two main arguments.
+The first reason is that [first main idea]. The reasoning is simple: [explanation]. This can be seen when [specific example]. The outcome is that [result].
+A second reason is that [second main idea]. Put another way, [further explanation]. A typical case is that [example]. In the end, [result].
+These arguments explain why this position has so many supporters. They are, however, only half of the picture, and the opposing side deserves equal attention.
+BODY 2   180–190 từ  |  Quan điểm bạn chọn
+Personally, I side with the view that [your view], for reasons that I find more convincing.
+To start with, [first main idea]. This matters because [explanation]. One illustration is that [specific example]. Because of this, [result].
+In addition, [second main idea]. What this means is that [further explanation]. Another illustration is that [example]. Therefore, [result].
+These reasons seem to me more practical and far-reaching than those of the other side, which is why I favour this position.
+CONCLUSION   45–65 từ
+In summary, those who support [opposite view] point to [main idea 1 and main idea 2 of Body 1], and their concerns are understandable. Nevertheless, I believe that [your view], because of [main idea 1 and main idea 2 of Body 2]. On balance, this position seems to me the stronger one.
 Đoạn nền tím là câu khóa cuối thân bài.
 [Heading3] Bản rút gọn cho đề 350–400 từ
 <<TABLE>>
-Body 1 – câu khóa || Therefore, it is understandable why some people support this view.
-Body 2 – câu khóa || For these reasons, I believe that this viewpoint is more convincing.
+Body 1 – câu khóa || These arguments explain why this position has so many supporters.
+Body 2 – câu khóa || These reasons seem to me more convincing, which is why I favour this position.
 <</TABLE>>
 [Heading3] Lưu ý
 [ListParagraph] Body 1 không có "I think / I believe / In my opinion". Ý kiến của bạn phải thấy rõ ở Body 2 và Conclusion.
 [ListParagraph] Không viết Body 1 quá mạnh và Body 2 quá yếu, vì sẽ lệch luận điểm. Body 2 phải sâu hơn Body 1.
-[ListParagraph] Dùng "On the one hand… On the other hand…" để chuyển quan điểm. Không liệt kê ý, phải phân tích theo PEER.
-[ListParagraph] Thiếu opinion thì mất điểm Task Response. Hợp với đề: Q1, Q3, Q5, Q6.
+[ListParagraph] Không liệt kê ý, phải phân tích theo PEER. Thiếu opinion thì mất điểm Task Response.
+[ListParagraph] Hợp với đề: Q1, Q3, Q5, Q6.
 [Heading2] B3. CAUSES AND SOLUTIONS ESSAY
 450–500 từ | 60 phút | 4 đoạn
 [Heading3] Khi nào dùng
@@ -278,41 +280,41 @@ Body 2 – câu khóa || For these reasons, I believe that this viewpoint is mor
 [Heading3] Thay gì vào mẫu
 <<TABLE>>
 Chỗ trống trong mẫu || Điền gì || Ví dụ
-[paraphrase the topic] || Viết lại hiện tượng nêu trong đề. || Western fast food chains have changed local eating habits
-[first cause] [second cause] || Hai nguyên nhân khác nhau, trả lời "vì sao xảy ra?". || powerful advertising / low price and convenience
-[first solution] [second solution] || Hai giải pháp, mỗi giải pháp xử lý một nguyên nhân (Cause 1 → Solution 1; Cause 2 → Solution 2). || raise awareness of traditional food / support local food businesses
+[paraphrase the topic] || Viết lại hiện tượng nêu trong đề. || Western fast food chains have changed the way local people eat
+[first cause] [second cause] || Hai nguyên nhân khác nhau, trả lời "vì sao xảy ra?", mỗi nguyên nhân là một mệnh đề. || global brands advertise heavily / fast food is cheap and convenient
+[first solution] [second solution] || Hai giải pháp, viết thành mệnh đề đủ chủ ngữ (Ai + should + làm gì). Mỗi giải pháp xử lý một nguyên nhân (Cause 1 → Solution 1). || schools should teach children about local food / governments should support local food sellers
 [explanation] [example] [result] || Nguyên nhân: kết quả dẫn đến vấn đề. Giải pháp: kết quả tích cực. || young people lose interest in traditional dishes / more customers enjoy traditional food
 Conclusion: [topic] [cause 1,2] [solution 1,2] || Chép lại 2 causes + 2 solutions, không thêm ý mới. || 
 <</TABLE>>
 [Heading3] Template đầy đủ
-INTRODUCTION   60–80 từ
-Background statement – Paraphrase the topic
-It is true that [paraphrase the topic]. This issue has become a growing concern, which makes it a subject of considerable debate.
-Thesis statement – Introduce causes and solutions
-This essay will examine the main causes of this issue before discussing several practical solutions that can be implemented to address it effectively.
+INTRODUCTION   45–65 từ
+Câu 1 – Paraphrase đề
+Nowadays, [paraphrase the topic].
+Câu 2–3 – Báo trước nội dung
+This has become a concern for many communities. This essay will identify the main causes and then suggest realistic ways of dealing with them.
 BODY 1   160–170 từ  |  Causes
-There are several reasons why this issue has become increasingly common.
-Firstly, [first cause]. This is because [explanation]. For example, [specific example]. As a result, [result].
-Secondly, [second cause]. In other words, [further explanation]. A clear example of this is [example]. Consequently, [result].
-Therefore, based on the reasons discussed above, it is clear that these factors play a significant role in causing this issue. However, it is also important to recognize that there are several practical solutions to address this problem. These solutions should be carefully considered, as they can help reduce the negative effects of this issue and improve the current situation.
+Two main factors help to explain why this is happening.
+The first reason is that [first cause]. The reasoning is simple: [explanation]. This can be seen when [specific example]. The outcome is that [result].
+A second reason is that [second cause]. Put another way, [further explanation]. A typical case is that [example]. In the end, [result].
+Together, these factors show how the situation has developed. Understanding them is the first step towards a solution, which the next paragraph proposes.
 BODY 2   180–190 từ  |  Solutions
-To address the causes mentioned above, I believe that several practical and effective measures should be considered.
-To begin with, [first solution]. This means that [explanation]. For instance, [specific example]. Consequently, [positive result].
-Furthermore, another effective solution would be to [second solution]. This can be explained by the fact that [explanation]. A good example of this is [example]. As a result, [positive result].
-Therefore, based on the arguments presented above, I firmly believe that these solutions can play an important role in addressing this issue. These measures not only help reduce the negative effects of the problem but also bring about positive changes in the long term. For these reasons, I believe that these measures should be carefully considered and effectively implemented.
-CONCLUSION   60–80 từ
-In conclusion, it is clear that [topic] is mainly caused by [cause 1] and [cause 2]. However, I believe that this issue can be effectively addressed through [solution 1] and [solution 2]. While these causes should not be overlooked, it is equally important to take appropriate measures to address them. Therefore, if these solutions are implemented effectively, they can help improve the current situation and bring about long-term improvements.
+Each of these causes can be tackled directly through practical measures.
+To start with, [first solution]. This matters because [explanation]. One illustration is that [specific example]. Because of this, [result].
+In addition, [second solution]. What this means is that [further explanation]. Another illustration is that [example]. Therefore, [result].
+Applied together, these measures address the roots of the problem rather than its symptoms, so they should lead to lasting improvement.
+CONCLUSION   45–65 từ
+To conclude, [topic] is mainly driven by [cause 1] and [cause 2]. These causes can be reduced through [solution 1] and [solution 2], each of which targets one of them directly. If such measures are applied consistently, the situation should improve over time.
 Đoạn nền tím là câu khóa cuối thân bài.
 [Heading3] Bản rút gọn cho đề 350–400 từ
 <<TABLE>>
-Body 1 – câu khóa || Therefore, these factors play a significant role in causing this issue.
-Body 2 – câu khóa || Có thể bỏ câu khóa của Body 2 (như bài Q9), hoặc dùng: These measures can bring about long-term improvements.
+Body 1 – câu khóa || Understanding these factors is the first step towards a solution.
+Body 2 – câu khóa || These measures address the roots of the problem and should lead to lasting improvement.
 <</TABLE>>
 [Heading3] Lưu ý
 [ListParagraph] Causes ≠ Problems. Causes = vì sao hiện tượng này xảy ra. Problems = hiện tượng này gây ra hậu quả gì. Nếu đề hỏi causes mà viết hậu quả thì bị lạc đề.
 [ListParagraph] Giải pháp phải liên kết trực tiếp với nguyên nhân ở Body 1. Tư duy theo cặp: Cause 1 → Solution 1, Cause 2 → Solution 2.
 [ListParagraph] Công thức giải pháp: Ai thực hiện? → Làm gì? → Áp dụng như thế nào? → Kết quả gì? (chính phủ, trường học, doanh nghiệp, người dân).
-[ListParagraph] Body 1 và Body 2 độ dài cân đối. Hợp với đề: Q9 (thức ăn nhanh phương Tây).
+[ListParagraph] Hợp với đề: Q9 (thức ăn nhanh phương Tây).
 [Heading2] B4. PROBLEMS AND SOLUTIONS ESSAY
 450–500 từ | 60 phút | 4 đoạn
 [Heading3] Khi nào dùng
@@ -321,34 +323,34 @@ Body 2 – câu khóa || Có thể bỏ câu khóa của Body 2 (như bài Q9), 
 [Heading3] Thay gì vào mẫu
 <<TABLE>>
 Chỗ trống trong mẫu || Điền gì || Ví dụ
-[paraphrase the topic] || Viết lại hiện tượng trong đề. || Cyberbullying is a growing concern among teenage Internet users
-[first problem] [second problem] || Hai hậu quả/vấn đề, trả lời "gây ra điều gì?". || serious mental health problems / lower academic performance
-[first solution] [second solution] || Hai giải pháp tương ứng với từng problem (Problem 1 → Solution 1). || AI tools to detect harmful posts / school counselling programmes
+[paraphrase the topic] || Viết lại hiện tượng trong đề. || More and more teenagers are being harassed on social media
+[first problem] [second problem] || Hai hậu quả/vấn đề, trả lời "gây ra điều gì?", mỗi vấn đề là một mệnh đề. || victims suffer mental health problems / their school results decline
+[first solution] [second solution] || Hai giải pháp tương ứng với từng problem (Problem 1 → Solution 1), viết thành mệnh đề đủ chủ ngữ. || platforms should detect harmful posts / schools should offer counselling
 [negative result] / [positive result] || Body 1 kết thúc bằng kết quả tiêu cực, Body 2 bằng kết quả tích cực. || 
 <</TABLE>>
 [Heading3] Template đầy đủ
-INTRODUCTION   60–80 từ
-Background statement – Paraphrase the topic
-It is true that [paraphrase the topic]. This issue has become a growing concern, which makes it a subject of considerable debate.
-Thesis statement – Introduce problems and solutions
-This essay will examine the main problems caused by this issue before discussing several practical solutions that can be implemented to address them effectively.
+INTRODUCTION   45–65 từ
+Câu 1 – Paraphrase đề
+Nowadays, [paraphrase the topic].
+Câu 2–3 – Báo trước nội dung
+This development has caused several difficulties, and it is worth asking how they can be handled. This essay will describe the main problems and then propose practical solutions to each one.
 BODY 1   160–170 từ  |  Problems
-There are several serious problems associated with this issue.
-Firstly, [first problem]. This is because [explanation]. For example, [specific example]. As a result, [negative result].
-Secondly, [second problem]. In other words, [further explanation]. A clear example of this is [example]. Consequently, [negative result].
-Therefore, based on the reasons discussed above, it is clear that these problems may have considerable negative effects. However, it is also important to recognize that there are several practical solutions to address these problems. These solutions should be carefully considered, as they can help reduce the negative effects of this issue and improve the current situation.
+This development gives rise to two serious problems.
+The first reason is that [first problem]. The reasoning is simple: [explanation]. This can be seen when [specific example]. The outcome is that [result].
+A second reason is that [second problem]. Put another way, [further explanation]. A typical case is that [example]. In the end, [result].
+These problems show that the issue cannot be ignored. Fortunately, there are practical ways to respond to each of them.
 BODY 2   180–190 từ  |  Solutions
-To address the problems mentioned above, I believe that several practical and effective measures should be considered.
-To begin with, [first solution]. This means that [explanation]. For instance, [specific example]. Consequently, [positive result].
-Furthermore, another effective solution would be to [second solution]. This can be explained by the fact that [explanation]. A good example of this is [example]. As a result, [positive result].
-Therefore, based on the arguments presented above, I firmly believe that these solutions can play an important role in addressing this issue. These measures not only help reduce the negative effects of the problem but also bring about positive changes in the long term. For these reasons, I believe that these measures should be carefully considered and effectively implemented.
-CONCLUSION   60–80 từ
-In conclusion, it is clear that [topic] can lead to several serious problems, particularly [problem 1] and [problem 2]. However, I believe that these problems can be effectively addressed through [solution 1] and [solution 2]. While these problems should not be overlooked, it is equally important to take appropriate measures to address them. Therefore, if these solutions are implemented effectively, they can help improve the current situation and bring about long-term improvements.
+Each of these problems can be addressed through practical action.
+To start with, [first solution]. This matters because [explanation]. One illustration is that [specific example]. Because of this, [result].
+In addition, [second solution]. What this means is that [further explanation]. Another illustration is that [example]. Therefore, [result].
+Together, these steps respond directly to the problems described above and should bring lasting benefits.
+CONCLUSION   45–65 từ
+To conclude, [topic] creates two main problems: [problem 1] and [problem 2]. These can be addressed through [solution 1] and [solution 2], which respond to each problem in turn. With consistent action, the negative effects should gradually decrease.
 Đoạn nền tím là câu khóa cuối thân bài.
 [Heading3] Bản rút gọn cho đề 350–400 từ
 <<TABLE>>
-Body 1 – câu khóa || Therefore, these problems may have considerable negative effects.
-Body 2 – câu khóa || These measures can bring about positive changes in the long term.
+Body 1 – câu khóa || These problems show that the issue cannot be ignored.
+Body 2 – câu khóa || These steps respond directly to the problems above and should bring lasting benefits.
 <</TABLE>>
 [Heading3] Lưu ý
 [ListParagraph] Problems = hậu quả. Nếu đề hỏi problems/impact mà bạn viết nguyên nhân thì dễ lạc đề.
@@ -364,41 +366,41 @@ Body 2 – câu khóa || These measures can bring about positive changes in the 
 [Heading3] Thay gì vào mẫu
 <<TABLE>>
 Chỗ trống trong mẫu || Điền gì || Ví dụ
-[paraphrase the topic] || Viết lại xu hướng/hiện tượng trong đề. || An increasing number of young people are opting to work from home
-[first / second disadvantage] || 2 bất lợi khác bản chất. || harder to learn from colleagues / weaker social connections
-[first / second advantage] || 2 lợi ích khác bản chất, đủ mạnh để thắng bất lợi. || saves time and money / wider access to jobs
-[topic] || Chủ đề gọn, dùng ở câu "associated with [topic]" và Conclusion. || working from home
+[paraphrase the topic] || Viết lại xu hướng/hiện tượng trong đề. || Remote work is becoming the first choice of many young employees
+[topic] || Chủ đề gọn, dùng ở câu "drawbacks of [topic]" và Conclusion. || remote work
+[first / second disadvantage] || 2 bất lợi khác bản chất, mỗi bất lợi là một mệnh đề. || home is full of distractions / workers feel isolated
+[first / second advantage] || 2 lợi ích khác bản chất, đủ mạnh để thắng bất lợi. || it gives flexible schedules / it cuts costs for employees and firms
 Conclusion: [disadvantage 1,2] [advantage 1,2] || Chép lại 2 bất lợi + 2 lợi ích. || 
 <</TABLE>>
 [Heading3] Template đầy đủ
-INTRODUCTION   60–80 từ
-Background statement – Paraphrase the topic
-It is true that [paraphrase the topic]. This issue has both advantages and disadvantages, which makes it a subject of considerable debate.
-Thesis statement – Personal opinion
-This essay will examine both the disadvantages and advantages before explaining why I believe that the latter are more significant.
+INTRODUCTION   45–65 từ
+Câu 1 – Paraphrase đề
+Nowadays, [paraphrase the topic].
+Câu 2–3 – Quan điểm
+This development brings both drawbacks and benefits. I will discuss the drawbacks first, and then explain why I believe the benefits are greater.
 BODY 1   160–170 từ  |  Disadvantages
-On the one hand, there are several disadvantages associated with [topic].
-Firstly, [first disadvantage]. This is because [explanation]. For example, [specific example]. As a result, [negative result].
-Secondly, [second disadvantage]. In other words, [further explanation]. A clear example of this is [example]. Consequently, [negative result].
-Therefore, based on the reasons discussed above, it is understandable why some people are concerned about these disadvantages. However, it is also important to recognize that there are several significant advantages associated with this issue. These advantages should be carefully considered, as they can help us understand the issue more clearly and from different perspectives.
+The drawbacks of [topic] should be acknowledged first.
+The first reason is that [first disadvantage]. The reasoning is simple: [explanation]. This can be seen when [specific example]. The outcome is that [result].
+A second reason is that [second disadvantage]. Put another way, [further explanation]. A typical case is that [example]. In the end, [result].
+These drawbacks are genuine, so it is understandable that some people feel uneasy. However, they are outweighed by the advantages discussed next.
 BODY 2   180–190 từ  |  Advantages
-On the other hand, I believe that [topic] offers more significant advantages, as these benefits can have a greater positive impact.
-To begin with, [first advantage]. This means that [explanation]. For instance, [specific example]. Consequently, [positive result].
-Furthermore, another important advantage is that [second advantage]. This can be explained by the fact that [explanation]. A good example of this is [example]. As a result, [positive result].
-Therefore, based on the arguments presented above, I firmly believe that [your view / this viewpoint should be given more attention]. This viewpoint not only considers many important factors but also helps us look at the issue in a balanced and practical way. For these reasons, I believe that it is more reasonable and convincing than the other viewpoint.
-CONCLUSION   60–80 từ
-In conclusion, although I understand why some people are concerned about the disadvantages of [topic], especially [disadvantage 1 and disadvantage 2], I strongly believe that its advantages, such as [advantage 1 and advantage 2], are more significant. While both sides should be carefully considered, I believe that these benefits can have a greater positive impact. Therefore, I believe that the advantages outweigh the disadvantages.
+In my view, however, the advantages of [topic] are more significant.
+To start with, [first advantage]. This matters because [explanation]. One illustration is that [specific example]. Because of this, [result].
+In addition, [second advantage]. What this means is that [further explanation]. Another illustration is that [example]. Therefore, [result].
+These benefits reach more people and last longer than the drawbacks above, which is why I consider them decisive.
+CONCLUSION   45–65 từ
+In conclusion, [topic] has some drawbacks, notably [disadvantage 1] and [disadvantage 2]. Nevertheless, its advantages, namely [advantage 1] and [advantage 2], count for more. Overall, I believe the benefits outweigh the drawbacks.
 Đoạn nền tím là câu khóa cuối thân bài.
 [Heading3] Bản rút gọn cho đề 350–400 từ
 <<TABLE>>
-Body 1 – câu khóa || Therefore, it is understandable why some people are concerned about these disadvantages.
-Body 2 – câu khóa || For these reasons, I believe that the advantages are more convincing.
+Body 1 – câu khóa || These drawbacks are genuine, but they are outweighed by the advantages discussed next.
+Body 2 – câu khóa || These benefits reach more people and last longer, so I consider them decisive.
 <</TABLE>>
 [Heading3] Lưu ý
 [ListParagraph] Body 1 chỉ bất lợi, Body 2 chỉ lợi ích. Hai body dài và sâu gần bằng nhau, không bỏ rơi bên nào.
 [ListParagraph] Mỗi body ≥ 2 luận điểm. Body 1: Main disadvantage → Explanation → Example → Negative result. Body 2: Main advantage → … → Positive result.
 [ListParagraph] Từ chỉ lợi ích: benefit, advantage, positive effect, merit. Từ chỉ bất lợi: drawback, disadvantage, negative effect, limitation.
-[ListParagraph] Có thể thêm điều kiện cho quan điểm (xem bài mẫu Q2, Q4: "provided that…"). Hợp với đề: Q2, Q4.
+[ListParagraph] Muốn lập luận chắc hơn, có thể nêu điều kiện cho quan điểm (ví dụ "as long as…", "provided that…"). Hợp với đề: Q2, Q4.
 [Heading2] B6. TWO-PART QUESTION ESSAY (Direct Questions)
 450–500 từ | 60 phút | 4 đoạn
 [Heading3] Khi nào dùng
@@ -407,41 +409,41 @@ Body 2 – câu khóa || For these reasons, I believe that the advantages are mo
 [Heading3] Thay gì vào mẫu
 <<TABLE>>
 Chỗ trống trong mẫu || Điền gì || Ví dụ
-[paraphrase the topic] || Viết lại chủ đề chung của đề. || University rankings often influence where students apply, although they may not reflect quality
+[paraphrase the topic] || Viết lại chủ đề chung của đề. || University rankings often shape where students apply, although they may not reflect quality
 [the main focus of question 1] || Câu hỏi 1 hỏi gì? Viết thành cụm danh từ. || the effects of rankings on students' choices
 [the main focus of question 2] || Câu hỏi 2 hỏi gì? || whether rankings are a reliable measure of quality
-[first / second main idea] || 2 ý để trả lời mỗi câu hỏi. Nếu câu hỏi yêu cầu opinion, phải nói rõ quan điểm. || rankings simplify decision-making / link with prestige
+[first / second main idea] || 2 ý để trả lời mỗi câu hỏi, mỗi ý là một mệnh đề. Nếu câu hỏi yêu cầu opinion, phải nói rõ quan điểm. || rankings simplify decision-making / rankings link with prestige
 Conclusion: [summary of the answer to question 1 / 2] || Một câu trả lời cho mỗi câu hỏi + 2 ý đã nêu. || 
 <</TABLE>>
 [Heading3] Template đầy đủ
-INTRODUCTION   60–80 từ
-Background statement – Paraphrase the topic
-It is true that [paraphrase the topic]. This issue has several important aspects, which makes it a subject of considerable debate.
-Thesis statement – Introduce the two questions
-This essay will examine both questions in detail and discuss the relevant arguments in order to provide a clearer and more balanced understanding of this issue.
+INTRODUCTION   45–65 từ
+Câu 1 – Paraphrase đề
+Nowadays, [paraphrase the topic].
+Câu 2–3 – Báo trước hai câu hỏi
+This raises two separate questions. This essay will deal with [the main focus of question 1] first and then with [the main focus of question 2].
 BODY 1   160–170 từ  |  Trả lời câu hỏi 1
-On the one hand, there are several important points related to [the main focus of question 1].
-Firstly, [first main idea]. This is because [explanation]. For example, [specific example]. As a result, [result].
-Secondly, [second main idea]. In other words, [further explanation]. A clear example of this is [example]. Consequently, [result].
-Therefore, based on the reasons discussed above, it is clear that these points play an important role in answering the first question. However, it is also important to recognize that there are several other important aspects related to the second question. These aspects should be carefully considered, as they can help us understand the issue more clearly and from different perspectives.
+Turning first to [the main focus of question 1], there are two points to make.
+The first reason is that [first main idea]. The reasoning is simple: [explanation]. This can be seen when [specific example]. The outcome is that [result].
+A second reason is that [second main idea]. Put another way, [further explanation]. A typical case is that [example]. In the end, [result].
+These points answer the first question. The second one, however, raises a different set of issues.
 BODY 2   180–190 từ  |  Trả lời câu hỏi 2
-On the other hand, there are several important points related to [the main focus of question 2] that should be considered.
-To begin with, [first main idea]. This means that [explanation]. For instance, [specific example]. Consequently, [result].
-Furthermore, another important point is that [second main idea]. This can be explained by the fact that [explanation]. A good example of this is [example]. As a result, [result].
-Therefore, based on the arguments presented above, it is clear that these points play an important role in answering the second question. They not only highlight several important aspects of the issue but also help us look at it in a balanced and practical way. For these reasons, I believe that these points should be carefully considered.
-CONCLUSION   60–80 từ
-In conclusion, regarding the first question, it is clear that [summary of the answer to question 1], particularly considering [main idea 1 and main idea 2 of Body 1]. Regarding the second question, [summary of the answer to question 2], especially considering [main idea 1 and main idea 2 of Body 2]. Both aspects play an important role in understanding this issue. Therefore, considering both questions can help us look at the issue in a more balanced and practical way.
+Turning to [the main focus of question 2], two further points deserve attention.
+To start with, [first main idea]. This matters because [explanation]. One illustration is that [specific example]. Because of this, [result].
+In addition, [second main idea]. What this means is that [further explanation]. Another illustration is that [example]. Therefore, [result].
+These points complete the answer to the second question and show how the two issues are connected.
+CONCLUSION   45–65 từ
+To sum up, in answer to the first question, [summary of the answer to question 1], mainly because of [main idea 1 and main idea 2 of Body 1]. As for the second, [summary of the answer to question 2], given [main idea 1 and main idea 2 of Body 2]. Together, these answers give a balanced picture of the issue.
 Đoạn nền tím là câu khóa cuối thân bài.
 [Heading3] Bản rút gọn cho đề 350–400 từ
 <<TABLE>>
-Body 1 – câu khóa || Therefore, these points play an important role in answering the first question.
-Body 2 – câu khóa || Therefore, these points should be carefully considered.
+Body 1 – câu khóa || These points answer the first question.
+Body 2 – câu khóa || These points complete the answer to the second question.
 <</TABLE>>
 [Heading3] Lưu ý
 [ListParagraph] Xác định rõ Question 1 hỏi gì, Question 2 hỏi gì trước khi viết. Bỏ sót một câu là mất điểm Task Response.
 [ListParagraph] Body 1 chỉ trả lời câu hỏi 1, Body 2 chỉ trả lời câu hỏi 2 và không lặp lại ý của Body 1.
 [ListParagraph] Nếu một câu hỏi yêu cầu quan điểm (ví dụ "whether… reliable"), phải thể hiện rõ quan điểm cá nhân (xem Q10).
-[ListParagraph] Từ nối nên dùng: Regarding the first question, Firstly, Secondly, Turning to the second question, Furthermore, Therefore, In conclusion.
+[ListParagraph] Từ nối nên dùng: Turning first to…, Turning to…, To start with, In addition, As for the second, To sum up.
 [Heading1] PHẦN C. TÌM Ý: 12 KHÍA CẠNH VÀ CÁCH PHÁT TRIỂN LUẬN ĐIỂM
 Chiều ngang = tìm luận điểm (chọn khía cạnh phù hợp đề). Chiều dọc = phát triển từng luận điểm theo Main Idea → Explanation → Example → Result. Ưu tiên 6 khía cạnh đầu (Money, Time, Knowledge, Skills, Health, Relationships); 6 khía cạnh sau dùng khi đề yêu cầu.
 [Heading3] C1. Tổng hợp 12 khía cạnh
@@ -1529,14 +1531,14 @@ Working from home || can || reduce social interaction.
 [Heading2] F2. Từ nối theo chức năng
 <<TABLE>>
 Chức năng || Từ / cụm
-Thêm ý / liệt kê || Firstly, Secondly, To begin with, Furthermore, Moreover, In addition, Another important reason is that…
-Giải thích || This is because…, This means that…, In other words…, This can be explained by the fact that…
-Ví dụ || For example, For instance, A clear example of this is…, A good example of this is…, such as…
-Kết quả || As a result, Consequently, Therefore, Thus, This leads to…
+Nêu luận điểm || The first reason is that…, A second reason is that…, To start with, In addition, Furthermore, Moreover, Firstly, Secondly
+Giải thích || The reasoning is simple:, Put another way, This matters because…, What this means is that…, This is because…, In other words,
+Ví dụ || This can be seen when…, A typical case is that…, One illustration is that…, Another illustration is that…, For example, For instance, such as…
+Kết quả || The outcome is that…, In the end, Because of this, Therefore, Over time, As a result, Consequently, This leads to…
 Tương phản / nhượng bộ || However, Nevertheless, Despite…, Although…, While…, Admittedly, It is true that…, On the one hand… On the other hand…
 Nêu quan điểm || I firmly believe that…, I strongly believe that…, In my view, I partly agree with…, I find the latter more convincing.
 Điều kiện || provided that…, as long as…, if + S + V (hiện tại), S + will/can/may + V
-Kết luận || In conclusion, To sum up, Overall, Therefore, I believe that…
+Kết luận || To sum up, To conclude, In summary, All things considered, On balance, Overall, In conclusion
 <</TABLE>>
 [Heading2] F3. Văn viết trang trọng: tránh từ thân mật
 Trong bài viết học thuật, dùng từ trung tính hoặc trang trọng. Nếu đề hỏi từ nào là từ khẩu ngữ (không thuộc Academic Word List) thì chọn các từ ở cột trái; nếu đề hỏi từ học thuật thì loại các đáp án chứa từ ở cột trái.
@@ -1576,9 +1578,9 @@ reliable || đáng tin cậy || a reliable measure
 significant || đáng kể, quan trọng || a significant role
 practical || thực tiễn || practical skills
 <</TABLE>>
-[Heading1] PHẦN G. MẸO NÂNG CAO (từ file PDF "mẹo nâng cao")
+[Heading1] PHẦN G. MẪU CÂU VÀ KHO CỤM NÂNG CAO
 <<TABLE>>
-Dùng phần này khi nào? / Các mẫu ở Phần B đã đủ để làm bài. Phần G dành cho lúc bạn muốn thay câu bằng cách diễn đạt học thuật hơn. Hãy thay từng cụm vào mẫu ở Phần B, không cần học thuộc cả đoạn. / Các mẫu câu nâng cao dùng cho 4 dạng chính (Argumentative, Problem–Solution, Advantages–Disadvantages, Two-question). Bản dịch tiếng Việt có trong PDF gốc.
+Dùng phần này khi nào? / Các mẫu ở Phần B đã đủ để làm bài. Phần G dành cho lúc bạn muốn thay câu bằng cách diễn đạt học thuật hơn. Hãy thay từng cụm vào mẫu ở Phần B, không cần học thuộc cả đoạn. / Các mẫu câu nâng cao (G5) được viết riêng cho 4 dạng chính (Argumentative, Problem–Solution, Advantages–Disadvantages, Two-question). Các kho cụm G1–G4 là danh sách cụm từ tham khảo từ file PDF "mẹo nâng cao", đã chọn lọc và có nghĩa tiếng Việt.
 <</TABLE>>
 [Heading2] G1. Kho cụm nguyên nhân (Causes)
 Dùng cho [Cause], [Reason] ở dạng Causes & Solutions, Problems & Solutions và các đề cần giải thích lý do.
@@ -1707,57 +1709,54 @@ Deploy early warning detection systems for natural disasters || Triển khai h�
 [Heading2] G5. Mẫu câu nâng cao cho 4 dạng bài
 [Heading3] Argumentative / Agree or Disagree (nâng cao)
 INTRODUCTION
-In recent years, the debate surrounding whether [Topic] should be implemented or supported has attracted significant attention from policy makers, academics, and the public alike. While a section of society contends that [Opposing View] offers practical short-term advantages, I firmly maintain that [Your Opinion] is fundamentally more beneficial. This stance is supported by its far-reaching positive impacts on both individual well-being and long-term societal progress.
+Few questions divide public opinion as sharply as whether [Topic]. Some argue that [Opposing View], pointing to its immediate practical appeal. I take a different position: [Your Opinion] serves both individuals and society far better over the long run.
 BODY 1
-On the one hand, it is understandable why some individuals advocate for [Opposing View / Point 1]. Proponents of this perspective argue that [Reason 1], which can immediately result in [Short-term Effect]. Furthermore, historical and empirical evidence suggests that [Supporting Example], thereby providing a compelling justification for this approach in specific economic or social contexts.
+It is easy to see why [Opposing View / Point 1] attracts supporters. Its advocates maintain that [Reason 1], which can deliver [Short-term Effect] without delay. They also cite [Supporting Example] as proof that the approach works in particular circumstances.
 BODY 2
-On the other hand, I strongly align with the conviction that [Your Main Argument] is far more crucial for sustainable development. First and foremost, taking decisive action regarding [Action / Strategy] not only addresses the root causes of [Problem] but also lays a robust foundation for future growth. Consequently, failing to prioritize this strategy would inevitably exacerbate existing disparities and severely hinder overall societal advancement.
+Nevertheless, I am convinced that [Your Main Argument] deserves priority. Acting on [Action / Strategy] tackles the underlying causes of [Problem] instead of its symptoms, and it creates a stable base for later progress. Ignoring this strategy would widen existing gaps and slow social development.
 CONCLUSION
-In conclusion, while there are valid arguments supporting [Opposing View] in certain limited situations, the long-term advantages of [Your View] are fundamentally more convincing. It is imperative that governments, educational institutions, and community leaders collaborate to enforce comprehensive frameworks and educational initiatives. Only through such coordinated efforts can society ensure a prosperous, equitable, and sustainable environment for future generations.
+To conclude, [Opposing View] may be useful in a few narrow situations, but the lasting benefits of [Your View] make it the stronger position. Governments, schools and community leaders therefore need to work together on clear rules and education programmes, so that future generations inherit a fairer and more sustainable society.
 [Heading3] Problem – Solution (nâng cao)
 INTRODUCTION
-In the contemporary digital and globalized era, the rapid escalation of [Problem] has emerged as a formidable challenge that severely threatens environmental stability and public well-being. This alarming issue stems from a combination of systemic shortcomings and individual behavior. This essay will examine the primary underlying causes of this phenomenon and propose a range of pragmatic, multi-faceted solutions to mitigate its adverse impacts.
+The rapid growth of [Problem] has become one of the most pressing challenges of our time, affecting both public well-being and the wider environment. It results from a mix of weak institutions and everyday habits. This essay explains the main causes and proposes a set of realistic, joined-up remedies.
 BODY 1 (CAUSES)
-There are several major factors contributing to the aggravation of [Problem]. The primary cause stems from [Cause 1], which frequently leaves individuals lacking the necessary awareness and resources to protect themselves or act responsibly. Additionally, the situation is further exacerbated by [Cause 2], creating a permissive environment where harmful practices can flourish without adequate institutional supervision. As a result, affected communities endure severe psychological stress and financial loss.
+Several factors keep [Problem] growing. The first is [Cause 1]: many people lack the knowledge or resources needed to protect themselves or to act responsibly. A second factor is [Cause 2], which creates conditions where harmful behaviour goes largely unchecked. Communities therefore face heavy emotional and financial costs.
 BODY 2 (SOLUTIONS)
-To combat this multifaceted issue effectively, a coordinated response involving multiple stakeholders is urgently required. On a governmental level, authorities must enact strict regulatory legal frameworks and impose severe financial penalties on violators to serve as a powerful deterrent. Concurrently, educational institutions and media outlets should launch public awareness campaigns to equip citizens with essential life skills and digital literacy. Furthermore, private corporations ought to invest in eco-friendly technology to eliminate potential risks at their origin.
+Tackling a problem of this size takes action from several parties at once. Governments should pass firm regulations and back them with meaningful penalties, so that offenders think twice. Schools and the media can run awareness campaigns that teach practical skills and digital literacy. Companies, for their part, should invest in cleaner technology that removes risks at the source.
 CONCLUSION
-To sum up, while [Problem] poses significant threats to human health, economic stability, and social harmony, it is by no means an insurmountable obstacle. By combining rigorous legislative enforcement with continuous community education and technological innovation, society can successfully eradicate this pressing threat. Taking these decisive actions today will ensure a safer, healthier, and more sustainable world for future generations.
+In short, although [Problem] threatens health, economic stability and social harmony, it can be overcome. Strong enforcement, continuous public education and technological innovation, used together, can bring it under control and leave a safer and more sustainable world for the next generation.
 [Heading3] Advantages – Disadvantages, Outweigh (nâng cao)
 INTRODUCTION
-In recent years, the emergence of [Topic/Trend] has significantly reshaped how individuals live, work, and interact within modern society. While it is undeniable that this trend introduces certain drawbacks regarding social isolation and security risks, I firmly believe that its benefits are far more substantial. The positive contributions it makes to economic efficiency, personal flexibility, and global connectivity far outweigh any potential shortcomings.
+Over the past decade, [Topic/Trend] has changed the way people live, work and communicate. It certainly carries risks, such as social isolation and security concerns. Even so, I believe its contribution to efficiency, flexibility and global connection is far greater.
 BODY 1 (DISADVANTAGES)
-On the one hand, adopting [Topic/Trend] is not without its distinct disadvantages that warrant careful consideration. The most immediate concern is that [Disadvantage 1], which frequently leads to diminished physical health and reduced face-to-face interpersonal communication. Additionally, individuals may experience [Disadvantage 2], particularly when proper regulatory guidance and self-discipline are lacking. Over time, these negative consequences can create considerable stress and disrupt work-life balance.
+The drawbacks of [Topic/Trend] deserve serious attention. The most obvious one is that [Disadvantage 1], which can weaken physical health and reduce face-to-face contact. Another is [Disadvantage 2], especially where guidance and self-discipline are missing. Over time, these effects can build stress and blur the line between work and rest.
 BODY 2 (ADVANTAGES)
-On the other hand, the advantages associated with [Topic/Trend] are overwhelmingly positive and play a transformative role in contemporary development. First and foremost, it offers unparalleled convenience by allowing people to [Advantage 1], thereby saving substantial amounts of time and financial resources. Furthermore, this phenomenon opens up extensive career and educational opportunities for individuals in underdeveloped regions. Consequently, the long-term socio-economic gains clearly dwarf its initial drawbacks.
+Yet the benefits are considerably larger. Above all, [Topic/Trend] makes it possible to [Advantage 1], which saves people both time and money. It also widens access to jobs and education for those living far from major cities. In the long run, these social and economic gains clearly exceed the initial costs.
 CONCLUSION
-In conclusion, while the expansion of [Topic/Trend] presents minor challenges concerning mental strain and digital security, these issues can be effectively managed through proper regulation and self-awareness. The overall merits in terms of operational efficiency, global integration, and enhanced quality of life demonstrate that the advantages convincingly outweigh the disadvantages.
+Overall, [Topic/Trend] brings manageable challenges, mainly mental strain and digital security, and sensible regulation and personal awareness can deal with them. Given its gains in efficiency, integration and quality of life, I conclude that the advantages clearly outweigh the disadvantages.
 [Heading3] Two-question (nâng cao)
 INTRODUCTION
-In recent years, [Topic] has become an increasingly prominent phenomenon, sparking widespread discussion across academic, political, and social spheres. This situation gives rise to two critical inquiries regarding the fundamental reasons behind this development and its long-term impact on community welfare. This essay will address both questions by first analyzing the main factors driving this trend and then evaluating whether its overall consequences are positive or negative for society.
+[Topic] has moved to the centre of public debate in recent years, and it prompts two questions: why is it happening, and is it good or bad for society? This essay answers the first by looking at the forces behind the trend, and the second by weighing its likely consequences.
 BODY 1 (QUESTION 1)
-Regarding the primary reasons for [Topic], several key factors play a decisive role in accelerating this phenomenon. The main cause is that [Reason 1 for Question 1], which creates strong pressure on individuals to modify their lifestyle and decision-making processes. Furthermore, this trend is further fueled by [Reason 2 for Question 1], as modern infrastructure and digital platforms make this choice significantly more accessible than in the past.
+Several forces explain [Topic]. The main one is [Reason 1 for Question 1], which pushes people to change their habits and choices. In addition, [Reason 2 for Question 1] has made the option far easier to access, thanks to modern infrastructure and digital platforms.
 BODY 2 (QUESTION 2)
-Turning to the second issue regarding [Question 2 Topic], I firmly maintain that the outcomes of this phenomenon are predominantly [Positive/Negative]. On the one hand, it fosters [Key Effect 1], allowing society to optimize its resources and improve overall living standards. On the other hand, if left unregulated, it may lead to [Key Effect 2], which could harm social cohesion and vulnerable demographics. Therefore, implementing proactive policies is essential.
+As for [Question 2 Topic], I believe the effects are mostly [Positive/Negative]. On the positive side, [Key Effect 1] helps society use its resources more wisely and raises living standards. On the negative side, [Key Effect 2] may weaken social ties and hurt vulnerable groups if nobody regulates it, so early policy action is advisable.
 CONCLUSION
-In conclusion, [Topic] is driven by a combination of socio-economic shifts, technological developments, and changing consumer preferences. While this trend yields noteworthy advantages in terms of innovation and convenience, its potential negative side effects on public health and equity must not be overlooked. Through thoughtful governance, educational guidance, and strategic investments, society can navigate these changes effectively and secure sustainable benefits for everyone.
-<<TABLE>>
-Kế hoạch 60 phút (từ PDF) / Bước 1 (5 phút) – Đọc đề và xác định dạng: chọn đúng 1 trong 4 template; xác định đúng số từ yêu cầu để điều chỉnh độ dài thân bài. / Bước 2 (45 phút) – Triển khai theo template: áp dụng câu mở bài, kết bài đã thuộc; ghép cụm từ nguyên nhân/lợi ích/bất lợi vào [Reason], [Advantage], [Disadvantage]; dùng câu ví dụ mẫu làm bằng chứng cho thân bài. / Bước 3 (10 phút) – Kiểm lỗi: hòa hợp chủ ngữ – động từ, thì, chính tả, từ nối giữa các câu.
-<</TABLE>>
+To summarise, [Topic] arises from economic change, new technology and shifting preferences. It offers real gains in innovation and convenience, but its risks to public health and fairness should not be ignored. With careful governance and good education, societies can enjoy the benefits while limiting the harm.
 [Heading1] PHẦN H. 10 ĐỀ ĐÃ RA: DÀN Ý, BÀI MẪU, TỪ VỰNG
-Mỗi đề có: đề gốc và bản dịch, dạng bài và mẫu dùng, quan điểm chọn, dàn ý đã điền mẫu (Khía cạnh → Main idea → Explanation → Example → Result), bài mẫu và từ vựng. Đề Q2, Q4, Q6 dùng bài mẫu có sẵn trong tài liệu (SU26, SP26, FA25); 7 đề còn lại là bài mới viết theo template.
+Mỗi đề có: đề gốc và bản dịch, dạng bài và mẫu dùng, quan điểm chọn, dàn ý đã điền mẫu (Khía cạnh → Main idea → Explanation → Example → Result), bài mẫu và từ vựng. Cả 10 bài mẫu đều được viết mới theo template ở Phần B, nên khung câu và từ nối khớp với mẫu bạn đang học.
 <<TABLE>>
-Đề || Nội dung || Dạng bài || Số từ || Bài mẫu
-Q1 || Robot: quan trọng hay nguy hiểm? || B2 DISCUSSION ESSAY || 350–400 || Mới
-Q2 || Chấp nhận rủi ro: lợi ích có lớn hơn bất lợi? || B5 ADVANTAGES AND DISADVANTAGES ESSAY || 350–400 || Tài liệu
-Q3 || Cạnh tranh hay hợp tác? || B2 DISCUSSION ESSAY || 350–400 || Mới
-Q4 || Làm việc tại nhà của người trẻ || B5 ADVANTAGES AND DISADVANTAGES ESSAY || 450–500 || Tài liệu
-Q5 || Lập kế hoạch hay chăm chỉ và các mối quan hệ? || B2 DISCUSSION ESSAY || 450–500 || Mới
-Q6 || Bằng đại học hay đi làm sớm? || B2 DISCUSSION ESSAY || 450–500 || Tài liệu
-Q7 || Sinh viên bắt buộc làm dự án môi trường || B1b OPINION ESSAY || 450–500 || Mới
-Q8 || Internet và việc không cần đi du lịch || B1 OPINION ESSAY || 450–500 || Mới
-Q9 || Thức ăn nhanh phương Tây và ẩm thực địa phương || B3 CAUSES AND SOLUTIONS ESSAY || 350–400 || Mới
-Q10 || Xếp hạng đại học || B6 TWO-PART QUESTION ESSAY || 350–400 || Mới
+Đề || Nội dung || Dạng bài || Số từ
+Q1 || Robot: quan trọng hay nguy hiểm? || B2 DISCUSSION ESSAY || 350–400
+Q2 || Chấp nhận rủi ro: lợi ích có lớn hơn bất lợi? || B5 ADVANTAGES AND DISADVANTAGES ESSAY || 350–400
+Q3 || Cạnh tranh hay hợp tác? || B2 DISCUSSION ESSAY || 350–400
+Q4 || Làm việc tại nhà của người trẻ || B5 ADVANTAGES AND DISADVANTAGES ESSAY || 450–500
+Q5 || Lập kế hoạch hay chăm chỉ và các mối quan hệ? || B2 DISCUSSION ESSAY || 450–500
+Q6 || Bằng đại học hay đi làm sớm? || B2 DISCUSSION ESSAY || 450–500
+Q7 || Sinh viên bắt buộc làm dự án môi trường || B1b OPINION ESSAY || 450–500
+Q8 || Internet và việc không cần đi du lịch || B1 OPINION ESSAY || 450–500
+Q9 || Thức ăn nhanh phương Tây và ẩm thực địa phương || B3 CAUSES AND SOLUTIONS ESSAY || 350–400
+Q10 || Xếp hạng đại học || B6 TWO-PART QUESTION ESSAY || 350–400
 <</TABLE>>
 [Heading2] Q1. Robot: quan trọng hay nguy hiểm?
 <<TABLE>>
@@ -1765,7 +1764,7 @@ Q10 || Xếp hạng đại học || B6 TWO-PART QUESTION ESSAY || 350–400 || M
 Dịch || Một số người cho rằng robot rất quan trọng cho sự phát triển tương lai của con người, trong khi người khác cho rằng chúng nguy hiểm và có tác động tiêu cực đến xã hội. Thảo luận cả hai quan điểm và nêu ý kiến của bạn.
 Dạng bài và mẫu dùng || B2. DISCUSSION ESSAY – WITH PERSONAL OPINION (xem Phần B). Yêu cầu 350–400 từ, 60 phút.
 Quan điểm chọn || Chọn: robot quan trọng cho tương lai (Body 2). Quan điểm đối lập (Body 1): robot nguy hiểm, gây hại xã hội. Có thể đổi phía nếu bạn có ý riêng, nhưng Body 2 luôn là phía bạn chọn.
-Câu mở bài paraphrase || Opinions are divided over whether robots are dangerous to society or essential to humanity's future development.
+Câu mở bài paraphrase || People hold different opinions about whether robots endanger society or are essential to humanity's future development.
 <</TABLE>>
 [Heading3] Dàn ý đã điền mẫu
 <<TABLE>>
@@ -1781,12 +1780,12 @@ Health / Productivity || robots improve safety and productivity || machines do w
 Career || robots create new opportunities || the technology needs skilled workers to design, program and maintain it || more robotics engineers in healthcare and manufacturing || workers move to better-paid, more creative careers
 <</TABLE>>
 [Heading3] Bài mẫu
-Bài mới viết theo template B2. Từ nối khung PEER in đậm.
-Opinions are divided over whether robots are dangerous to society or essential to humanity's future development. Both perspectives have reasonable arguments, which makes this issue a subject of considerable debate. This essay will examine the arguments on both sides before explaining why I find the latter viewpoint more convincing.
-On the one hand, there are several reasons why some people support the idea that robots have negative effects on society. Firstly, robots may lead to job losses. This is because companies can use machines to perform repetitive tasks instead of employing workers. For example, many car factories now use robotic arms to assemble vehicles that were once built by hundreds of employees. As a result, workers without suitable skills may face the risk of unemployment. Secondly, people may become overly dependent on robots. In other words, individuals may rely on machines to carry out even simple tasks. A clear example of this is a household that uses robot cleaners and voice assistants for almost every chore. Consequently, its members may gradually lose practical skills. Therefore, it is understandable why some people are worried about robots.
-On the other hand, I believe that robots are crucial for human development, as this viewpoint is supported by more convincing arguments. To begin with, robots improve safety and productivity. This means that machines can carry out work that is dangerous or exhausting for humans. For instance, robots inspect nuclear power plants and assist surgeons in complicated operations. Consequently, fewer people are injured and the quality of work improves. Furthermore, robots create new opportunities. This can be explained by the fact that the technology requires skilled workers to design, program and maintain it. A good example of this is the growing number of robotics engineers in healthcare and manufacturing. As a result, workers can move from repetitive jobs to better-paid and more creative careers. For these reasons, I believe that this viewpoint is more convincing.
-In conclusion, although I understand why some people believe that robots are dangerous, especially because of job losses and technological dependence, I strongly believe that they are essential for the future due to their contribution to safety, productivity and new careers. While both sides have reasonable arguments, I find the latter more convincing.
-Số từ: 373 từ (đề yêu cầu 350–400)
+Bài viết theo template B2. Từ nối khung PEER in đậm.
+People hold different opinions about whether robots endanger society or are essential to humanity's future development. Each side has some merit, so both deserve a fair hearing. In this essay, I will outline the case for each position and then explain why I find the second one stronger.
+Supporters of the first idea, that robots harm society, put forward two main arguments. The first reason is that robots may destroy jobs. The reasoning is simple: companies can use machines for repetitive tasks instead of paying workers. This can be seen when car factories replace hundreds of assembly workers with robotic arms. The outcome is that employees without suitable skills face the risk of unemployment. A second reason is that people may become overly dependent on machines. Put another way, individuals might let robots handle even simple chores. A typical case is that a household relies on robot cleaners and voice assistants for almost every task. In the end, its members may gradually lose practical skills such as cooking and basic repairs. These arguments explain why this position has so many supporters.
+Personally, I side with the view that robots are essential for the future, for reasons that I find more convincing. To start with, robots make work safer and more productive. This matters because machines can take over tasks that are dangerous or exhausting for people. One illustration is that robots inspect nuclear power plants and assist surgeons during delicate operations. Because of this, fewer workers are injured and the quality of work improves, so output rises as well. In addition, robots create new kinds of employment. What this means is that the technology needs skilled people to design, program and maintain it. Another illustration is that hospitals and factories now recruit robotics engineers. Therefore, workers can move from repetitive jobs into better-paid and more creative careers. These reasons seem to me more convincing, which is why I favour this position.
+In summary, those who fear robots point to job losses and technological dependence, and their concerns are understandable. Nevertheless, I believe that robots are essential to humanity's progress, because of their contribution to safety, productivity and new careers. On balance, this position seems to me the stronger one.
+Số từ: 369 từ (đề yêu cầu 350–400)
 [Heading3] Từ vựng gợi ý theo cụm
 <<TABLE>>
 Cụm || Nghĩa || Cụm || Nghĩa
@@ -1801,44 +1800,43 @@ Từ khó trong đề: humanity / human future development = nhân loại / sự
 Đề gốc || It is important to take risks in both their professional and personal lives. Do you think the advantages of taking risks outweigh the disadvantages? / Give reasons for your answer and include any relevant examples from your own knowledge or experience.
 Dịch || Việc chấp nhận rủi ro là quan trọng trong cả công việc và đời sống cá nhân. Theo bạn, lợi ích của việc chấp nhận rủi ro có lớn hơn những bất lợi không?
 Dạng bài và mẫu dùng || B5. ADVANTAGES AND DISADVANTAGES ESSAY – OUTWEIGH (xem Phần B). Yêu cầu 350–400 từ, 60 phút.
-Quan điểm chọn || Chọn: lợi ích lớn hơn khi có chuẩn bị (quan điểm có điều kiện). Giữ đủ cả hai phạm vi "professional and personal" ở mọi đoạn.
-Câu mở bài paraphrase || Taking risks can play an important role in both our careers and our personal lives.
+Quan điểm chọn || Chọn: lợi ích lớn hơn, nếu rủi ro được chuẩn bị cẩn thận. Giữ đủ cả hai phạm vi "professional and personal" trong bài.
+Câu mở bài paraphrase || Nowadays, many people believe that taking risks, such as changing jobs or moving abroad, is important in both their careers and their personal lives.
 <</TABLE>>
-[Heading3] Hướng dẫn làm bài (từ tài liệu)
-[ListParagraph] Đọc đề: khoanh "professional and personal lives" để giữ đủ hai phạm vi. Có thể so sánh theo mức độ kiểm soát tổn thất và thời gian duy trì lợi ích.
-[ListParagraph] Mở bài: diễn đạt lại bằng "play an important role", "our careers". Dùng "Although …, I believe …" để thừa nhận bất lợi và nêu lợi ích lớn hơn khi có chuẩn bị. Câu 3 báo trước 2 lợi ích: phát triển kỹ năng và tìm cơ hội mới.
-[ListParagraph] Thân bài 1: mở bằng "Admittedly" để thừa nhận bất lợi. Đặt mất thu nhập khi khởi nghiệp cạnh cô đơn khi chuyển nơi ở để bao quát hai phạm vi, rồi nêu cách giảm thiệt hại (quỹ dự phòng, thử ý tưởng quy mô nhỏ).
-[ListParagraph] Thân bài 2: gắn nhiệm vụ khó với kỹ năng lãnh đạo, gắn sống xa nơi quen thuộc với khả năng thích nghi. Câu "Even if promotion does not follow immediately" cho thấy kỹ năng vẫn có giá trị khi phần thưởng chưa đến.
-[ListParagraph] Kết bài: thừa nhận tổn thất có thật, khẳng định lợi ích lớn hơn nhờ kỹ năng và cơ hội. Nhắc cả công việc lẫn đời sống cá nhân, giữ điều kiện đã nêu ở mở bài.
+[Heading3] Hướng dẫn làm bài
+[ListParagraph] Đọc đề: "both professional and personal lives" nghĩa là các ý nên chạm được cả công việc lẫn đời sống riêng. Đề có "outweigh" nên phải kết luận rõ bên nào nặng hơn.
+[ListParagraph] Mở bài: câu 1 paraphrase và nêu vài ví dụ rủi ro (đổi việc, ra nước ngoài). Câu 2–3 báo trước thứ tự: bất lợi trước, lợi ích sau, và lợi ích lớn hơn.
+[ListParagraph] Body 1 (bất lợi): hai ý khác bản chất: mất tự tin sau thất bại (khía cạnh tâm lý) và lãng phí thời gian (khía cạnh thời gian). Kết đoạn bằng ý "có thật nhưng bị lợi ích vượt qua".
+[ListParagraph] Body 2 (lợi ích): mở ra cơ hội mà lựa chọn an toàn không có (nghề nghiệp) và rèn khả năng phục hồi sau thất bại (kỹ năng sống). Kết đoạn bằng ý "lợi ích bền hơn nên mang tính quyết định".
+[ListParagraph] Kết bài: nhắc lại 2 bất lợi + 2 lợi ích và thêm điều kiện "chuẩn bị cẩn thận" để quan điểm không tuyệt đối.
 [Heading3] Dàn ý đã điền mẫu
 <<TABLE>>
 Khía cạnh (Phần C) || Main idea || Explanation || Example || Result
 BODY 1 – Disadvantages
-Money / Career || taking risks can cause financial loss || someone leaves a secure job and loses a dependable income before the venture is profitable || starting a business || financial problems → limit with an emergency fund
-Relationships || taking risks can cause loneliness and stress || moving to an unfamiliar city strains existing relationships || people with dependants or limited savings || prepare: research challenges, test ideas on a small scale
+Health / Skills || a failed risk can damage confidence || people who invest heavily blame themselves when a decision goes wrong || an entrepreneur closes a start-up and is afraid to try again || anxiety and self-doubt; may avoid ambitious plans
+Time / Career || risks can waste time || years spent on a failed plan cannot be recovered || a student switches degrees twice and graduates late || begins a career behind peers
 <</TABLE>>
 <<TABLE>>
 Khía cạnh (Phần C) || Main idea || Explanation || Example || Result
 BODY 2 – Advantages
-Skills / Career || risks build lasting professional skills || demanding assignments give experience that routine duties rarely provide || a junior employee leads an unfamiliar project || leadership and problem-solving skills remain useful later
-Skills / Culture || risks build confidence and adaptability || living away from familiar support means solving problems independently || studying abroad or joining a new community || better later decisions and relationships
+Career || risks open doors that safe choices never reach || routine decisions tend to produce routine results || an employee applies for an overseas post and gets a senior role early || career advances faster
+Skills || risks develop resilience || people who survive setbacks learn how to recover and adapt || a founder whose first venture failed runs the second more carefully || handles future uncertainty with confidence
 <</TABLE>>
 [Heading3] Bài mẫu
-Bài mẫu có sẵn trong tài liệu, được giữ nguyên nội dung.
-Taking risks can play an important role in both our careers and our personal lives. Although taking risks can lead to financial problems or stress, I believe the benefits outweigh the drawbacks when people plan carefully. In both areas of life, taking a well-planned risk can help people develop new skills and find new opportunities.
-Admittedly, taking risks can have serious consequences. Someone who leaves a secure position to start a business may lose a dependable income before the new venture becomes profitable. Similarly, moving to an unfamiliar city can create loneliness and strain existing relationships. These difficulties are especially significant for people with dependants or limited savings. However, they demonstrate the importance of preparation rather than proving that uncertainty should always be avoided. Maintaining an emergency fund, researching likely challenges and testing a business idea on a small scale can limit the damage. A calculated risk is therefore different from a reckless decision made without considering its consequences.
-More importantly, accepting manageable uncertainty can produce lasting professional and personal benefits. In the workplace, employees who volunteer for demanding assignments gain experience that routine duties rarely provide. For example, a junior employee who agrees to lead an unfamiliar project may initially make mistakes, but the process can strengthen leadership and problem-solving skills. Even if promotion does not follow immediately, these abilities remain useful in future roles. In personal life, a similar principle applies to studying abroad or joining a new community. Living away from familiar support networks can be uncomfortable, yet dealing with practical problems independently often builds confidence and adaptability. These gains can improve later decisions and relationships long after the initial discomfort has passed. Compared with temporary difficulties that can often be reduced through planning, such lasting capabilities offer a stronger reason to accept carefully chosen risks. Avoiding every uncertain opportunity, by contrast, may protect immediate comfort while restricting future possibilities.
-In conclusion, risk-taking can cause genuine losses, particularly when people neglect their responsibilities or lack preparation. Nevertheless, I consider its benefits greater because carefully chosen challenges develop valuable abilities and open opportunities in both professional and personal life. The aim should be to manage uncertainty intelligently rather than eliminate it entirely.
-Số từ: 364 từ (đề yêu cầu 350–400)
+Bài viết theo template B5. Từ nối khung PEER in đậm.
+Nowadays, many people believe that taking risks, such as changing jobs or moving abroad, is important in both their careers and their personal lives. Taking risks brings both drawbacks and benefits. I will discuss the drawbacks first, and then explain why I believe the benefits are greater.
+The drawbacks of taking risks should be acknowledged first. The first reason is that a failed risk can damage confidence. The reasoning is simple: people who invest heavily in a decision often blame themselves when it goes wrong. This can be seen when an entrepreneur closes a start-up after two years and feels ashamed to try again. The outcome is that anxiety and self-doubt may follow, and the person may avoid ambitious plans in the future. A second reason is that risks can waste time. Put another way, years spent on a failed plan cannot be recovered. A typical case is that a student switches degrees twice and graduates later than classmates. In the end, he or she may begin a career behind peers. These drawbacks are genuine, but they are outweighed by the advantages discussed next.
+In my view, however, the advantages of taking risks are more significant. To start with, risks open doors that safe choices never reach. This matters because routine decisions tend to produce routine results. One illustration is that an employee who applies for an overseas post may gain a senior role earlier than expected, while colleagues who stayed in familiar positions wait years for promotion. Because of this, a career can advance much faster. In addition, risks develop resilience. What this means is that people who survive setbacks learn how to recover and adapt. Another illustration is that a founder whose first venture failed often runs the second one more carefully. Therefore, such people handle future uncertainty with more confidence. These benefits last longer than the drawbacks above, so I consider them decisive.
+In conclusion, taking risks has some drawbacks, notably damaged confidence and wasted time. Nevertheless, its advantages, namely new opportunities and greater resilience, count for more. Overall, I believe the benefits outweigh the drawbacks, in professional and personal life alike, as long as risks are prepared with care.
+Số từ: 363 từ (đề yêu cầu 350–400)
 [Heading3] Từ vựng gợi ý theo cụm
 <<TABLE>>
 Cụm || Nghĩa || Cụm || Nghĩa
-play an important role || đóng vai trò quan trọng || the benefits outweigh the drawbacks || lợi ích lớn hơn bất lợi
-a well-planned risk || rủi ro đã được chuẩn bị và cân nhắc kỹ || a dependable income || nguồn thu nhập ổn định
-strain existing relationships || gây căng thẳng cho các mối quan hệ hiện có || on a small scale || ở quy mô nhỏ
-a calculated risk || rủi ro đã được cân nhắc || demanding assignments || nhiệm vụ đòi hỏi nhiều năng lực
-strengthen leadership and problem-solving skills || củng cố kỹ năng lãnh đạo và giải quyết vấn đề || confidence and adaptability || sự tự tin và khả năng thích nghi
-lasting capabilities || năng lực có giá trị lâu dài || manage uncertainty intelligently || quản lý sự bất định một cách có cân nhắc
+take a risk || chấp nhận rủi ro || damage confidence || làm tổn hại sự tự tin
+blame oneself || tự trách mình || waste time || lãng phí thời gian
+fall behind one's peers || tụt lại so với bạn bè cùng tuổi || open up opportunities || mở ra cơ hội
+routine decisions || các quyết định quen thuộc, lặp lại || develop resilience || rèn khả năng phục hồi
+recover from setbacks || vượt qua thất bại || as long as … prepared with care || miễn là được chuẩn bị cẩn thận
 <</TABLE>>
 [Heading2] Q3. Cạnh tranh hay hợp tác?
 <<TABLE>>
@@ -1846,7 +1844,7 @@ lasting capabilities || năng lực có giá trị lâu dài || manage uncertain
 Dịch || Một số người cho rằng cạnh tranh trong công việc, trường học và đời sống là điều tốt. Người khác tin rằng chúng ta nên hợp tác nhiều hơn là cạnh tranh. Thảo luận cả hai quan điểm và nêu ý kiến của bạn.
 Dạng bài và mẫu dùng || B2. DISCUSSION ESSAY – WITH PERSONAL OPINION (xem Phần B). Yêu cầu 350–400 từ, 60 phút.
 Quan điểm chọn || Chọn: cạnh tranh là điều tốt (Body 2). Body 1: người ủng hộ hợp tác. Bạn có thể chọn ngược lại (hợp tác tốt hơn), khi đó đổi chỗ hai body.
-Câu mở bài paraphrase || Opinions are divided over whether people should cooperate more rather than compete or whether competition is a good thing at work, at school and in daily life.
+Câu mở bài paraphrase || People hold different opinions about whether people should cooperate more rather than compete or whether competition is a good thing at work, at school and in daily life.
 <</TABLE>>
 [Heading3] Dàn ý đã điền mẫu
 <<TABLE>>
@@ -1862,12 +1860,12 @@ Skills / Knowledge || competition motivates people to improve || individuals wor
 Money / Society || competition benefits consumers and society || companies must improve quality and reduce prices to win customers || rival smartphone makers offer better products at lower prices || people save money and enjoy a higher quality of life
 <</TABLE>>
 [Heading3] Bài mẫu
-Bài mới viết theo template B2. Từ nối khung PEER in đậm.
-Opinions are divided over whether people should cooperate more rather than compete or whether competition is a good thing at work, at school and in daily life. Both perspectives have reasonable arguments, which makes this issue a subject of considerable debate. This essay will examine the arguments on both sides before explaining why I find the latter viewpoint more convincing.
-On the one hand, there are several reasons why some people support the idea that we should cooperate more. Firstly, cooperation strengthens relationships. This is because people share ideas and support each other instead of treating colleagues as rivals. For example, students who work on group assignments can help classmates who are struggling. As a result, they build mutual trust and create a supportive learning environment. Secondly, cooperation improves productivity. In other words, team members can divide tasks and combine their different strengths. A clear example of this is a project team in which each employee handles the work he or she does best. Consequently, tasks are completed on time and to a higher standard. Therefore, it is understandable why some people favour cooperation.
-On the other hand, I believe that competition is a good thing, as this viewpoint is supported by more convincing arguments. To begin with, competition motivates people to improve themselves. This means that individuals work harder when they want to reach a higher level than others. For instance, students who compete for scholarships usually spend more time studying and practising. Consequently, they achieve better academic results. Furthermore, competition benefits consumers and society. This can be explained by the fact that companies must improve quality and reduce prices to win customers. A good example of this is the smartphone market, where rival manufacturers keep offering better products at lower prices. As a result, people save money and enjoy a higher quality of life. For these reasons, I believe that this viewpoint is more convincing.
-In conclusion, although I understand why some people believe that we should cooperate more, especially because of stronger relationships and higher productivity, I strongly believe that competition is a good thing due to its power to motivate individuals and benefit consumers. While both sides have reasonable arguments, I find the latter more convincing.
-Số từ: 370 từ (đề yêu cầu 350–400)
+Bài viết theo template B2. Từ nối khung PEER in đậm.
+People hold different opinions about whether people should cooperate more rather than compete or whether competition is a good thing at work, at school and in daily life. Each side has some merit, so both deserve a fair hearing. In this essay, I will outline the case for each position and then explain why I find the second one stronger.
+Supporters of the first idea, that cooperation matters more than competition, put forward two main arguments. The first reason is that cooperation strengthens relationships. The reasoning is simple: people who share ideas and support each other do not treat colleagues as rivals. This can be seen when students work on group assignments and help classmates who struggle. The outcome is that mutual trust and a supportive learning environment develop. A second reason is that cooperation improves productivity. Put another way, team members can divide tasks and combine their strengths. A typical case is that every employee in a project team does what he or she does best. In the end, tasks are completed on time and to a higher standard. These arguments explain why this position has so many supporters.
+Personally, I side with the view that competition is beneficial, for reasons that I find more convincing. To start with, competition motivates people to improve. This matters because individuals work harder when they want to reach a higher level than others. One illustration is that students compete for scholarships and therefore study longer and more carefully. Because of this, their academic results improve. In addition, competition benefits consumers and society. What this means is that companies must raise quality and cut prices to win customers. Another illustration is that rival smartphone makers keep releasing better products at lower prices. Therefore, people save money and enjoy a higher quality of life. These reasons seem to me more convincing, which is why I favour this position.
+In summary, those who support cooperation point to stronger relationships and higher productivity, and their concerns are understandable. Nevertheless, I believe that competition is beneficial, because of its power to motivate individuals and to benefit consumers. On balance, this position seems to me the stronger one.
+Số từ: 360 từ (đề yêu cầu 350–400)
 [Heading3] Từ vựng gợi ý theo cụm
 <<TABLE>>
 Cụm || Nghĩa || Cụm || Nghĩa
@@ -1882,45 +1880,43 @@ Từ khó trong đề: cooperate with / compete with each other = hợp tác / c
 Đề gốc || In several countries, a growing number of young people are opting to work from home rather than going to the office. / Do the advantages of this trend outweigh the disadvantages?
 Dịch || Ở một số quốc gia, ngày càng nhiều người trẻ chọn làm việc tại nhà thay vì đến văn phòng. Lợi ích của xu hướng này có lớn hơn những bất lợi không?
 Dạng bài và mẫu dùng || B5. ADVANTAGES AND DISADVANTAGES ESSAY – OUTWEIGH (xem Phần B). Yêu cầu 450–500 từ, 60 phút.
-Quan điểm chọn || Chọn: lợi ích lớn hơn, với điều kiện người sử dụng lao động hỗ trợ nhân viên trẻ (provided that…).
-Câu mở bài paraphrase || In some countries, more and more young people are choosing to do their jobs from home instead of going to the office.
+Quan điểm chọn || Chọn: lợi ích lớn hơn bất lợi. Công ty hỗ trợ tốt nhân viên làm từ xa còn giúp giảm thêm các bất lợi (có thể nhắc ở Conclusion).
+Câu mở bài paraphrase || Nowadays, thanks to fast Internet connections, in several countries an increasing number of young people are choosing to work from home instead of going to the office.
 <</TABLE>>
-[Heading3] Hướng dẫn làm bài (từ tài liệu)
-[ListParagraph] Đọc đề: khoanh vùng "young people" và "work from home". So sánh khó khăn trong học việc, kết nối đồng nghiệp với lợi ích về chi phí, thời gian và khả năng tiếp cận việc làm.
-[ListParagraph] Mở bài: viết lại "a growing number of young people" thành "more and more young people". Câu 2 nêu khó khăn khi học hỏi từ đồng nghiệp. Câu 3 trả lời "I believe the benefits outweigh the drawbacks" rồi dùng "provided that" nêu điều kiện.
-[ListParagraph] Thân bài 1 (bất lợi): vấn đề phát triển nghề nghiệp (hỏi nhanh ở văn phòng so với tin nhắn/cuộc gọi lên lịch), ví dụ nhân viên mới hiểu sai quy trình; rồi khó khăn kết nối và ranh giới giờ làm, gắn với cố vấn định kỳ và khung giờ phản hồi thống nhất.
-[ListParagraph] Thân bài 2 (lợi ích): giảm chi phí và mở rộng cơ hội ứng tuyển. Ví dụ người mới tốt nghiệp ở lại thị trấn chi phí thấp, người ở xa trung tâm ứng tuyển mà chưa cần chuyển nhà.
-[ListParagraph] Kết bài: tóm lược hạn chế, chốt lợi thế dài hạn và giữ điều kiện "for suitable occupations" để không suy rộng sang mọi nghề.
+[Heading3] Hướng dẫn làm bài
+[ListParagraph] Đọc đề: khoanh "young people" và "work from home". Đề có "outweigh" nên phải chọn phía và kết luận rõ. Hai bên đều nêu 2 ý khác bản chất.
+[ListParagraph] Mở bài: paraphrase "a growing number of" thành "an increasing number of", "opting to" thành "choosing to". Câu 2–3 báo trước bất lợi trước, lợi ích sau.
+[ListParagraph] Body 1 (bất lợi): nhà nhiều thứ gây xao nhãng (năng suất) và cảm giác cô lập (tâm lý, quan hệ). Mỗi ý có ví dụ cụ thể và kết quả tiêu cực.
+[ListParagraph] Body 2 (lợi ích): lịch làm việc linh hoạt (thời gian, cân bằng cuộc sống) và tiết kiệm chi phí cho cả nhân viên lẫn công ty (tiền, môi trường). Đoạn này phải sâu hơn Body 1.
+[ListParagraph] Kết bài: nhắc lại 2 bất lợi + 2 lợi ích, khẳng định lợi ích lớn hơn.
 [Heading3] Dàn ý đã điền mẫu
 <<TABLE>>
 Khía cạnh (Phần C) || Main idea || Explanation || Example || Result
 BODY 1 – Disadvantages
-Knowledge / Career || harder for new employees to learn from colleagues || informal learning (observing, quick questions, immediate feedback) is hard to reproduce online || a new recruit misunderstands a procedure for hours || slower professional development → fix with mentoring
-Relationships / Health || weaker social connections and blurred work-life boundary || remote work reduces trust; home distractions; no clear boundary || excessive working hours || isolation → fix with clear expectations and agreed availability
+Productivity || home is full of distractions || housework, family members and television compete for attention || an employee writing a report is interrupted by deliveries and noise || tasks take longer; quality falls; reputation may suffer
+Relationships / Health || remote workers can feel isolated || they lose casual conversations that build friendships and team spirit || a designer meets nobody from the company face to face for weeks || lower motivation and weaker mental health
 <</TABLE>>
 <<TABLE>>
 Khía cạnh (Phần C) || Main idea || Explanation || Example || Result
 BODY 2 – Advantages
-Money / Time || working from home cuts costs and saves time || no daily commute; less need for expensive housing near an office || a graduate stays in an affordable town and builds savings || money and time for rest, exercise and further training
-Career || remote work widens access to suitable jobs || people far from commercial centres can apply without relocating || employers recruit from a broader talent pool || stronger overall case for remote work
+Time || remote work offers flexible schedules || employees arrange hours around peak periods and personal commitments || a programmer works early, then exercises or studies in the afternoon || better work-life balance and less stress
+Money / Environment || remote work cuts costs for employees and employers || workers save commuting money and hours; firms pay less for office space || a firm with a smaller office funds salary rises or training || both sides gain financially; fewer cars help the environment
 <</TABLE>>
 [Heading3] Bài mẫu
-Bài mẫu có sẵn trong tài liệu, được giữ nguyên nội dung.
-In some countries, more and more young people are choosing to do their jobs from home instead of going to the office. Working from home can make it harder for new employees to learn from their colleagues. However, I believe the benefits outweigh the drawbacks in jobs that can be done from home, provided that employers give young staff regular support.
-The strongest argument against working from home concerns professional development. Young employees often learn by observing experienced colleagues, asking brief questions and receiving immediate feedback. These informal learning opportunities are harder to reproduce when everyone communicates through scheduled calls or written messages. A new recruit, for instance, may spend hours misunderstanding a procedure that a nearby colleague could explain in minutes. Remote work can also weaken social connections, making it more difficult for employees to build trust or feel part of an organisation. Furthermore, an unsuitable home environment may cause distractions, while the absence of a clear boundary between work and leisure can encourage excessive working hours. These problems should not be dismissed. However, regular mentoring sessions, clear expectations and agreed periods of availability can reduce them. The main difficulties therefore arise partly from how remote work is organised, rather than from working at home alone.
-Despite these concerns, the practical benefits are more substantial for many young workers. Removing the daily commute saves time that can be used for rest, exercise or further training. It also reduces transport expenses and, in some cases, the need to rent expensive accommodation close to an office. Such savings matter particularly to people at the beginning of their careers, who may spend much of their starting salary on basic living costs. A graduate who can remain in a more affordable town, for example, may build savings while completing a professional qualification instead of spending most of their income on rent. Remote employment can also widen access to suitable positions. Young people living far from major commercial centres can apply for jobs that match their abilities without immediately relocating. Employers, in turn, can recruit from a broader talent pool. Although not every occupation permits this arrangement, its value is considerable wherever physical presence is unnecessary. Better mentoring can address the main weakness of remote work, whereas even a well-run office still requires employees to commute and often to live nearby. The continuing gains in affordability and access therefore provide a stronger overall case for remote work.
-In conclusion, working from home can limit informal learning and create isolation, especially for inexperienced employees. However, these problems can be reduced through deliberate management. For suitable occupations, the sustained savings in time and money, together with wider access to employment, make the advantages greater than the disadvantages. Employers should preserve these benefits while providing structured support for young staff.
-Số từ: 463 từ (đề yêu cầu 450–500)
+Bài viết theo template B5. Từ nối khung PEER in đậm.
+Nowadays, thanks to fast Internet connections, in several countries an increasing number of young people are choosing to work from home instead of going to the office. This development brings both drawbacks and benefits for workers and for companies. I will discuss the drawbacks first, and then explain why I believe the benefits are greater.
+The drawbacks of working from home should be acknowledged first. The first reason is that home is full of distractions. The reasoning is simple: housework, family members and a nearby television compete for attention that would otherwise go to the job. This can be seen when an employee who plans to finish a report in the morning is interrupted by deliveries, noisy neighbours and chores. The outcome is that tasks take longer and the quality of work may fall, which can disappoint managers and damage the employee's reputation. A second reason is that remote workers can feel isolated. Put another way, they lose the casual conversations that build friendships and team spirit. A typical case is that a young designer spends weeks without meeting anyone from the company face to face. In the end, loneliness may reduce motivation and affect mental health. These drawbacks are genuine, so it is understandable that some people feel uneasy. However, they are outweighed by the advantages discussed next.
+In my view, however, the advantages of working from home are more significant. To start with, remote work offers flexible schedules. This matters because employees can arrange their working hours around their most productive periods and personal commitments, such as caring for a relative or attending classes. One illustration is that a programmer who concentrates best in the early morning can finish the main tasks by noon and still exercise or study in the afternoon. Because of this, work-life balance improves and stress is reduced, so people return to their tasks with more energy. In addition, remote work cuts costs for both employees and employers. What this means is that workers save the money and hours once spent commuting, which can amount to several hours a week, while companies pay less for office space and utilities. Another illustration is that a firm that rents a smaller office can use the savings to raise salaries or fund training. Therefore, both sides gain financially, and fewer cars on the road also help the environment. These benefits reach more people and last longer than the drawbacks above, which is why I consider them decisive.
+In conclusion, working from home has some drawbacks, notably constant distractions and a feeling of isolation. Nevertheless, its advantages, namely flexible schedules and lower costs, count for more. Overall, I believe the benefits outweigh the drawbacks, and companies that support their remote staff properly can reduce the weaknesses even further.
+Số từ: 460 từ (đề yêu cầu 450–500)
 [Heading3] Từ vựng gợi ý theo cụm
 <<TABLE>>
 Cụm || Nghĩa || Cụm || Nghĩa
-more and more young people || ngày càng nhiều người trẻ || the benefits outweigh the drawbacks || lợi ích lớn hơn bất lợi
-provided that || với điều kiện là || informal learning opportunities || cơ hội học hỏi qua tương tác thường ngày
-a new recruit || nhân viên mới || a clear boundary between work and leisure || ranh giới rõ giữa công việc và thời gian nghỉ
-agreed periods of availability || khung giờ thống nhất để có thể liên lạc || the daily commute || chuyến đi làm hằng ngày
-widen access to suitable positions || mở rộng cơ hội tiếp cận vị trí phù hợp || without immediately relocating || mà chưa phải chuyển nơi ở ngay
-a broader talent pool || nguồn ứng viên rộng hơn || a stronger overall case for remote work || lập luận tổng thể thuyết phục hơn cho làm việc từ xa
-sustained savings in time and money || khoản tiết kiệm thời gian và tiền bạc duy trì lâu dài ||  || 
+work from home / remote work || làm việc tại nhà / làm việc từ xa || be full of distractions || đầy thứ gây xao nhãng
+compete for attention || tranh giành sự chú ý || feel isolated || cảm thấy bị cô lập
+team spirit || tinh thần đồng đội || flexible schedule || lịch làm việc linh hoạt
+work-life balance || cân bằng công việc và cuộc sống || cut costs || cắt giảm chi phí
+office space and utilities || không gian văn phòng và chi phí điện nước || fund training || chi trả cho đào tạo
 <</TABLE>>
 [Heading2] Q5. Lập kế hoạch hay chăm chỉ và các mối quan hệ?
 <<TABLE>>
@@ -1928,7 +1924,7 @@ sustained savings in time and money || khoản tiết kiệm thời gian và ti�
 Dịch || Nhiều người tin rằng lập kế hoạch tốt là yếu tố then chốt để thành công trong cuộc sống, trong khi chăm chỉ và các mối quan hệ hỗ trợ cũng là điều quan trọng. Thảo luận cả hai quan điểm và nêu ý kiến của bạn.
 Dạng bài và mẫu dùng || B2. DISCUSSION ESSAY – WITH PERSONAL OPINION (xem Phần B). Yêu cầu 450–500 từ, 60 phút.
 Quan điểm chọn || Đề hơi mơ hồ, nên tách thành 2 quan điểm: (1) lập kế hoạch là then chốt; (2) chăm chỉ + quan hệ hỗ trợ quan trọng hơn. Chọn (2) là quan điểm của bạn (Body 2).
-Câu mở bài paraphrase || Opinions are divided over whether good planning is the key factor to success in life or whether hard work and supportive relationships matter more.
+Câu mở bài paraphrase || People hold different opinions about whether good planning is the key factor in success or whether hard work and supportive relationships matter more.
 <</TABLE>>
 [Heading3] Dàn ý đã điền mẫu
 <<TABLE>>
@@ -1944,12 +1940,12 @@ Skills || hard work turns plans into real achievements || even the best plan fai
 Relationships || supportive relationships give help planning cannot || family, teachers and mentors give advice, encouragement and opportunities || a young entrepreneur receives guidance and funding from a mentor || overcomes difficulties and feels more confident
 <</TABLE>>
 [Heading3] Bài mẫu
-Bài mới viết theo template B2. Từ nối khung PEER in đậm.
-Opinions are divided over whether good planning is the key factor to success in life or whether hard work and supportive relationships matter more. Here, success means achieving one's personal and professional goals. Both perspectives have reasonable arguments, which makes this issue a subject of considerable debate. This essay will examine the arguments on both sides before explaining why I find the latter viewpoint more convincing.
-On the one hand, there are several reasons why some people support the idea that good planning is the key factor to success. Firstly, planning helps people use their time efficiently. This is because a clear plan allows individuals to identify important tasks and organise their time. For example, a student with a weekly study schedule can avoid last-minute pressure before examinations. As a result, he or she can complete tasks on time and achieve better results. Secondly, planning reduces risks in the long term. In other words, people who set clear goals can make more suitable choices. A clear example of this is a graduate who chooses internships that match a planned career path. Consequently, this person may find a stable and well-paid job more easily. Therefore, based on the reasons discussed above, it is understandable why some people believe that planning is the key factor. However, it is also important to recognize that there are several reasonable arguments supporting the other viewpoint. These arguments should be carefully considered, as they can help us understand the issue from different perspectives.
-On the other hand, I believe that hard work and supportive relationships are more decisive, as this viewpoint is supported by more convincing arguments. To begin with, hard work turns plans into real achievements. This means that even the best plan fails without consistent effort. For instance, an athlete may design an excellent training programme but will only win competitions by practising every day. Consequently, hard-working people develop their skills and reach their goals. Furthermore, another important reason is that supportive relationships provide help that planning alone cannot offer. This can be explained by the fact that family members, teachers and mentors give advice, encouragement and opportunities. A good example of this is a young entrepreneur who receives guidance and financial support from an experienced mentor. As a result, he or she can overcome difficulties and feel more confident. Therefore, based on the arguments presented above, I firmly believe that hard work and supportive relationships should be given more attention. For these reasons, I believe that it is more convincing than the other viewpoint.
-In conclusion, although I understand why some people believe that good planning is the key factor, especially because of better time management and reduced risks, I strongly believe that hard work and supportive relationships matter more due to their power to turn plans into results and to provide guidance. While both sides have reasonable arguments, I find the latter more convincing.
-Số từ: 482 từ (đề yêu cầu 450–500)
+Bài viết theo template B2. Từ nối khung PEER in đậm.
+People hold different opinions about whether good planning is the key factor in success or whether hard work and supportive relationships matter more. Each side has some merit, so both deserve a fair hearing. In this essay, I will outline the case for each position and then explain why I find the second one stronger.
+Supporters of the first idea, that good planning is the key to success, put forward two main arguments. The first reason is that planning helps people use their time efficiently. The reasoning is simple: a clear plan lets individuals identify the most important tasks and organise their days around them. This can be seen when a student follows a weekly study schedule and therefore avoids last-minute pressure before exams. The outcome is that tasks are finished on time and results improve. A second reason is that planning reduces risks in the long term. Put another way, people with clear goals make choices that fit their ambitions instead of drifting from one option to another. A typical case is that a graduate selects internships that match a planned career path. In the end, such a person finds a stable, well-paid job more easily. These arguments explain why this position has so many supporters. They are, however, only half of the picture, and the opposing side deserves equal attention.
+Personally, I side with the view that hard work and supportive relationships matter more, for reasons that I find more convincing. To start with, hard work turns plans into real achievements. This matters because even the best plan is only a piece of paper unless someone follows it every day with consistent effort. One illustration is that an athlete with an excellent training programme wins competitions only by practising for hours, even when tired or discouraged. Because of this, skills develop gradually and ambitious goals become reachable. In addition, supportive relationships offer help that planning alone cannot provide. What this means is that family members, teachers and mentors give advice, encouragement and useful opportunities at the moments when plans go wrong. Another illustration is that a young entrepreneur receives guidance and start-up funding from an experienced mentor. Therefore, he or she overcomes difficulties more quickly, makes better decisions and feels more confident about the future. These reasons seem to me more practical and far-reaching than those of the other side, which is why I favour this position.
+In summary, those who support careful planning point to efficient use of time and lower long-term risks, and their concerns are understandable. Nevertheless, I believe that hard work and supportive relationships matter more, because of their power to turn plans into achievements and to provide help when it is needed. On balance, this position seems to me the stronger one.
+Số từ: 459 từ (đề yêu cầu 450–500)
 [Heading3] Từ vựng gợi ý theo cụm
 <<TABLE>>
 Cụm || Nghĩa || Cụm || Nghĩa
@@ -1964,44 +1960,43 @@ Từ khó trong đề: the key factor to success = yếu tố then chốt dẫn 
 Đề gốc || Some people think that a university degree leads to better job opportunities and higher income, others think that getting a job right after high school leads to quicker financial independence. / Discuss both views and give your opinion.
 Dịch || Một số người cho rằng bằng đại học mang lại cơ hội việc làm tốt hơn và thu nhập cao hơn. Những người khác cho rằng đi làm ngay sau THPT giúp tự chủ tài chính sớm hơn. Hãy thảo luận cả hai quan điểm và nêu ý kiến của bạn.
 Dạng bài và mẫu dùng || B2. DISCUSSION ESSAY – WITH PERSONAL OPINION (xem Phần B). Yêu cầu 450–500 từ, 60 phút.
-Quan điểm chọn || Chọn: đại học tốt hơn khi bằng cấp liên quan đến nghề muốn theo và người học có thể chi trả. Body 1 = đi làm sớm, Body 2 = đại học + ý kiến.
-Câu mở bài paraphrase || Some people believe that going to university can lead to better jobs and higher pay, while others argue that starting work straight after high school helps young people support themselves sooner.
+Quan điểm chọn || Chọn: đại học là lựa chọn tốt hơn (Body 2). Body 1 = đi làm sớm (độc lập tài chính, kinh nghiệm thực tế), chỉ trình bày, không nêu ý kiến.
+Câu mở bài paraphrase || People hold different opinions about whether starting work straight after high school brings quicker financial independence or a university degree leads to better jobs and higher pay.
 <</TABLE>>
-[Heading3] Hướng dẫn làm bài (từ tài liệu)
-[ListParagraph] Đọc đề: có hai thước đo khác nhau: thời điểm bắt đầu tự trang trải và triển vọng nghề nghiệp, thu nhập về sau. Dành một đoạn cho mỗi quan điểm.
-[ListParagraph] Mở bài: câu 1 dùng "Some people believe that …, while others argue that …" để trình bày đủ hai phía. Cuối đoạn dùng "In my view" nêu lựa chọn đại học với hai điều kiện: nghề cần bằng cấp và người học chi trả được.
-[ListParagraph] Thân bài 1 (đi làm sớm): nối nhận lương sớm với góp tiền sinh hoạt và tích lũy kinh nghiệm; ví dụ học nghề có trả lương. Cuối đoạn nêu việc làm phổ thông thường lương thấp để phân biệt "có thu nhập sớm" với "tự chủ ổn định".
-[ListParagraph] Thân bài 2 (đại học): bắt đầu từ ngành cần bằng cấp, giải thích vai trò kiến thức kỹ thuật và thực tập; ví dụ kỹ sư. Thừa nhận học phí và đầu ra yếu có thể làm chậm ổn định tài chính, rồi chốt "In my view".
-[ListParagraph] Kết bài: nhắc lại thu nhập sớm (đi làm) và cơ hội nghề nghiệp dài hạn (đại học); khẳng định ưu tiên chương trình phù hợp và vừa khả năng tài chính.
+[Heading3] Hướng dẫn làm bài
+[ListParagraph] Đọc đề: có hai thước đo khác nhau: độc lập tài chính sớm (đi làm) và cơ hội việc làm, thu nhập về sau (đại học). Mỗi quan điểm một đoạn.
+[ListParagraph] Mở bài: viết lại hai quan điểm bằng "whether … or …". Đặt quan điểm bạn không chọn (đi làm sớm) trước, quan điểm bạn chọn (đại học) sau.
+[ListParagraph] Body 1 (đi làm sớm): nhận lương từ năm 18 và tránh nợ học phí; học việc tại chỗ tạo kinh nghiệm thực tế. Không viết "I think" ở đoạn này.
+[ListParagraph] Body 2 (đại học): bằng cấp mở rộng nghề nghiệp và mức lương; kỹ năng và mạng lưới quan hệ kéo dài cả sự nghiệp. Nêu ý kiến rõ ở cuối đoạn.
+[ListParagraph] Kết bài: nhắc lại hai phía, rồi khẳng định đại học là lựa chọn khôn ngoan hơn.
 [Heading3] Dàn ý đã điền mẫu
 <<TABLE>>
 Khía cạnh (Phần C) || Main idea || Explanation || Example || Result
 BODY 1 – Đi làm ngay sau THPT (quan điểm đối lập)
-Money || starting work gives earlier financial independence || no tuition fees or family support for years; contribute to living costs immediately || an apprenticeship: training + wage + recognised competence || more realistic for those who prefer practical learning or support relatives
-Career || but early jobs may limit progression || entry-level jobs often offer low wages and limited progression || workers still rely on families despite being employed || value depends on transferable skills and a path to higher earnings
+Money || early work brings financial independence sooner || a young employee earns a salary at eighteen instead of paying tuition and relying on parents || a school-leaver pays rent and helps with family expenses || confidence with money; avoids student debt
+Career / Skills || early work builds practical experience || learning on the job teaches workplace habits that classrooms can hardly imitate || a shop assistant becomes a supervisor by twenty-three || a longer record of achievement than a new graduate
 <</TABLE>>
 <<TABLE>>
 Khía cạnh (Phần C) || Main idea || Explanation || Example || Result
 BODY 2 – Đại học (quan điểm của bạn)
-Career || a degree gives access to specialised occupations || in medicine and engineering, formal qualifications are essential || an engineering graduate qualifies for technical roles closed to general work experience || stronger prospects for salary growth
-Money / Skills || but cost and weak employment prospects must be considered || an expensive course with poor prospects can delay security (debt) || choose the course carefully and finance it responsibly || long-term career development outweighs a sooner first salary
+Career / Money || a degree widens job choices and pay || many professions (accounting, teaching, engineering) require a qualification || a finance graduate applies to banks and consultancies with higher entry salaries || extra years of study are repaid by higher lifetime earnings
+Skills / Relationships || a degree builds skills and contacts for a whole career || students learn to analyse problems, write reports and work in teams, and meet future contacts || alumni networks pass vacancies to recent graduates || graduates move up more quickly
 <</TABLE>>
 [Heading3] Bài mẫu
-Bài mẫu có sẵn trong tài liệu, được giữ nguyên nội dung.
-Some people believe that going to university can lead to better jobs and higher pay, while others argue that starting work straight after high school helps young people support themselves sooner. Both options can make sense, depending on what the student wants to do. In my view, university is the better choice when a degree is needed for the job the student wants and the cost of studying is affordable.
-Starting work after high school can provide earlier financial independence. Rather than paying tuition fees and relying on family support for several more years, young people can begin contributing to their living expenses immediately. They also gain practical experience, learn workplace expectations and develop contacts while their peers are still studying. An apprenticeship illustrates this advantage particularly well: a school leaver can receive training, earn a wage and work towards recognised professional competence at the same time. For someone who prefers practical learning or needs to support relatives, this route may be more realistic than university. However, earning an income should not automatically be equated with lasting independence. Some entry-level jobs offer low wages and limited progression, so workers may continue relying on their families despite being employed. The long-term value of starting early therefore depends on whether the position provides transferable skills and a credible path to higher earnings.
-Supporters of university place greater emphasis on access to specialised occupations and future advancement. In fields such as medicine and engineering, formal qualifications can be essential requirements rather than optional advantages. A relevant degree also gives students time to develop technical knowledge, analytical skills and the ability to evaluate complex information. When this education is combined with internships, graduates may enter positions that offer more responsibility and stronger prospects for salary growth. For example, an engineering graduate may qualify for technical roles that remain inaccessible to someone with only general work experience. This does not mean that every graduate will earn more than every school leaver. An expensive course with weak employment prospects can delay financial security, particularly if it creates substantial debt. Nevertheless, where a degree provides a clear route into a skilled profession, its initial cost can be justified by opportunities that would otherwise be unavailable. In my view, this potential for sustained career development is more important than simply receiving a first salary sooner, provided that the student chooses the course carefully and can finance it responsibly.
-In conclusion, immediate employment offers earlier earnings and valuable experience, whereas university can provide access to careers with stronger long-term prospects. I generally support the latter when qualifications are relevant and affordable. However, young people should compare realistic training and employment pathways rather than assume that either a degree or an early start guarantees financial independence.
-Số từ: 456 từ (đề yêu cầu 450–500)
+Bài viết theo template B2. Từ nối khung PEER in đậm.
+People hold different opinions about whether starting work straight after high school brings quicker financial independence or a university degree leads to better jobs and higher pay. Each side has some merit, so both deserve a fair hearing. In this essay, I will outline the case for each position and then explain why I find the second one stronger.
+Supporters of the first idea, that starting work right after high school is better, put forward two main arguments. The first reason is that early work brings financial independence sooner. The reasoning is simple: a young employee earns a salary at eighteen instead of paying tuition fees and depending on parents for several more years. This can be seen when a school-leaver pays rent and contributes to family expenses before most graduates have even started to earn. The outcome is that he or she gains confidence in handling money and avoids student debt. A second reason is that early work builds practical experience. Put another way, learning on the job teaches workplace habits that classrooms can hardly imitate. A typical case is that a shop assistant who joins at eighteen becomes a supervisor by twenty-three. In the end, such a person may have a longer record of achievement than a newly qualified graduate. These arguments explain why this position has so many supporters. They are, however, only half of the picture, and the opposing side deserves equal attention.
+Personally, I side with the view that a university degree is the better choice, for reasons that I find more convincing. To start with, a degree widens the range of jobs and the level of pay that people can reach. This matters because many professions, such as accounting, teaching and engineering, simply do not recruit applicants without a qualification. One illustration is that a graduate in finance can apply to banks and consultancies whose entry-level salaries are well above those of unskilled posts. Because of this, the extra years of study are usually repaid over a lifetime of higher earnings. In addition, university develops skills and contacts that last a whole career. What this means is that students learn to analyse problems, write reports and work in teams, and they meet lecturers and classmates who later become useful professional contacts. Another illustration is that alumni networks often pass job vacancies to recent graduates. Therefore, graduates tend to move up more quickly once their first job is secured. These reasons seem to me more practical and far-reaching than those of the other side, which is why I favour this position.
+In summary, those who prefer early work point to financial independence and practical experience, and their concerns are understandable. Nevertheless, I believe that a university degree is the wiser choice, because of the wider job market and the lasting skills and contacts it provides. On balance, this position seems to me the stronger one.
+Số từ: 480 từ (đề yêu cầu 450–500)
 [Heading3] Từ vựng gợi ý theo cụm
 <<TABLE>>
 Cụm || Nghĩa || Cụm || Nghĩa
-lead to better jobs and higher pay || mở ra cơ hội có việc tốt hơn và lương cao hơn || straight after high school || ngay sau khi tốt nghiệp THPT
-support themselves sooner || tự trang trải chi phí sinh hoạt sớm hơn || earlier financial independence || khả năng tự chủ tài chính sớm hơn
-an apprenticeship || chương trình học nghề kết hợp làm việc || limited progression || ít cơ hội thăng tiến
-transferable skills || kỹ năng có thể vận dụng ở nhiều công việc || access to specialised occupations || cơ hội tiếp cận nghề chuyên môn
-formal qualifications || bằng cấp chính thức || stronger prospects for salary growth || triển vọng tăng lương tốt hơn
-a clear route into a skilled profession || lộ trình rõ để vào nghề đòi hỏi chuyên môn || long-term prospects || triển vọng dài hạn
+financial independence || độc lập về tài chính || depend on one's parents || phụ thuộc vào cha mẹ
+tuition fees / student debt || học phí / nợ sinh viên || practical experience || kinh nghiệm thực tế
+entry-level salary || lương khởi điểm || recruit applicants || tuyển ứng viên
+lifetime earnings || tổng thu nhập cả đời || alumni network || mạng lưới cựu sinh viên
+professional contacts || các mối quan hệ nghề nghiệp || move up the career ladder || thăng tiến trong sự nghiệp
 <</TABLE>>
 [Heading2] Q7. Sinh viên bắt buộc làm dự án môi trường
 <<TABLE>>
@@ -2009,7 +2004,7 @@ a clear route into a skilled profession || lộ trình rõ để vào nghề đ�
 Dịch || Một số người cho rằng tất cả sinh viên đại học nên bị yêu cầu tham gia các dự án bảo vệ môi trường vào thời gian rảnh. Họ tin điều này có lợi cho cả cá nhân sinh viên và xã hội. Bạn đồng ý hay không đồng ý?
 Dạng bài và mẫu dùng || B1b. OPINION ESSAY – AGREE / DISAGREE HOÀN TOÀN (xem Phần B). Yêu cầu 450–500 từ, 60 phút.
 Quan điểm chọn || Chọn: không đồng ý (bắt buộc là không hợp lý). Lưu ý đề nói "required" (bắt buộc), "free time" (thời gian rảnh), "both the individual and society" – bài nên chạm vào cả cá nhân và xã hội. / Nếu chọn đồng ý: Environment (bảo vệ môi trường, nâng nhận thức) + Skills (làm việc nhóm, trách nhiệm xã hội) + Society (cộng đồng được hưởng lợi từ lực lượng trẻ).
-Câu mở bài paraphrase || It is widely believed that all university students should be required to join environmental protection projects in their free time, and that this would benefit both individuals and society.
+Câu mở bài paraphrase || Nowadays, it is argued that all university students should be obliged to join environmental projects in their free time for the good of themselves and society.
 <</TABLE>>
 [Heading3] Dàn ý đã điền mẫu
 <<TABLE>>
@@ -2025,12 +2020,12 @@ Health || free time protects students' health || young people already face heavy
 Money || many students use free time to earn money || tuition fees and living costs are high || a student works part-time in a café at weekends || compulsory projects raise financial pressure
 <</TABLE>>
 [Heading3] Bài mẫu
-Bài mới viết theo template B1b. Từ nối khung PEER in đậm.
-It is widely believed that all university students should be required to join environmental protection projects in their free time, and that this would benefit both individuals and society. In recent years, this issue has become a subject of considerable debate. I completely disagree with this statement for two main reasons: compulsory participation weakens students' commitment, and students need their free time for other important activities.
-I completely disagree with this view because compulsion is unlikely to create real environmental responsibility. Firstly, forced participation reduces motivation. This is because people who are ordered to do something often treat it as a task to finish rather than a value to follow. For example, students required to join a beach clean-up may attend only to receive a signature and leave without caring about the results. As a result, projects may achieve little and students may develop negative feelings about environmental issues. Secondly, compulsory projects limit personal freedom. In other words, students lose the right to choose how they contribute to society. A clear example of this is a student who prefers to teach children or volunteer at a hospital but must plant trees instead. Consequently, resentment may grow and the benefit to society may be smaller than expected. Therefore, based on the reasons discussed above, this statement is not entirely reasonable.
-Moreover, I do not agree because students need their free time for activities that are equally important. To begin with, free time protects students' health. This means that young people already face heavy workloads and need time to rest. For instance, students who attend classes all day and then must join weekend projects may have little time to sleep or exercise. Consequently, they may feel tired and stressed, and their academic performance may decline. Furthermore, many students use their free time to earn money. This can be explained by the fact that tuition fees and living costs are high. A good example of this is a student who works part-time in a café at weekends to pay the rent. As a result, compulsory projects could increase his or her financial pressure, because time spent on required activities may reduce paid working hours and make it harder to cover basic living costs. Therefore, based on the arguments presented above, I firmly believe that environmental participation should remain voluntary. Universities can encourage students through clubs, rewards and course credits instead of requiring them to join.
-In conclusion, I completely disagree that all university students should be required to take part in environmental protection projects, because compulsion weakens motivation and limits freedom, and because students need free time for rest and work. Therefore, I believe that universities should encourage voluntary participation rather than force students to join. Such an approach would respect students' choices while still benefiting society.
-Số từ: 464 từ (đề yêu cầu 450–500)
+Bài viết theo template B1b. Từ nối khung PEER in đậm.
+Nowadays, it is argued that all university students should be obliged to join environmental projects in their free time for the good of themselves and society. I strongly disagree with this view for two reasons: compulsion weakens motivation, and students need their free time for rest and for earning money.
+My first reason concerns the effect of compulsion on motivation. The first reason is that forced participation reduces genuine commitment. The reasoning is simple: people who are ordered to do something treat it as a task to finish rather than a value to follow. This can be seen when students attend a beach clean-up only to get a signature and spend most of the morning on their phones. The outcome is that very little is achieved and negative feelings about environmental issues may develop, which is the opposite of the intended goal. A second reason is that compulsory projects limit personal freedom. Put another way, students lose the right to choose how they want to contribute to society. A typical case is that a student who would prefer to volunteer in a hospital must plant trees instead. In the end, resentment grows and the benefit to society is smaller than expected. On this point alone, the statement seems mistaken, but there is a second issue that strengthens my position.
+My second reason concerns students' free time. To start with, free time protects students' health. This matters because young people already face heavy workloads and need hours of rest to stay productive. One illustration is that a student who has lectures all week and is then required to spend every Saturday on a project has no day left to recover. Because of this, he or she becomes tired and stressed, and academic performance falls. Over a whole semester, such a pattern could even discourage students from finishing their studies. In addition, many students use their free time to earn money. What this means is that tuition fees and living costs are high, so part-time work is a necessity for many families. Another illustration is that a student who works in a café at weekends would lose income if forced to attend compulsory activities. Therefore, the requirement would add financial pressure to those who can least afford it, and some might have to choose between an assigned project and a paid shift. For both reasons, I firmly believe that environmental work should remain voluntary.
+All things considered, I strongly disagree that all university students should be obliged to join environmental projects in their free time. The key reasons are the loss of motivation and the loss of students' own time, which together lead me to reject this view. Environmental awareness is better encouraged through voluntary and well-supported activities.
+Số từ: 456 từ (đề yêu cầu 450–500)
 [Heading3] Từ vựng gợi ý theo cụm
 <<TABLE>>
 Cụm || Nghĩa || Cụm || Nghĩa
@@ -2045,8 +2040,8 @@ Từ khó trong đề: in their free time = vào thời gian rảnh; benefit bot
 Đề gốc || The advancement of Internet technology means people do not need to travel to foreign countries to understand how people in other places live. / To what extent do you agree or disagree?
 Dịch || Sự phát triển của công nghệ Internet có nghĩa là con người không cần đi du lịch nước ngoài để hiểu cách người dân ở những nơi khác sinh sống. Bạn đồng ý hay không đồng ý ở mức độ nào?
 Dạng bài và mẫu dùng || B1. OPINION ESSAY – PARTLY AGREE (đồng ý một phần) (xem Phần B). Yêu cầu 450–500 từ, 60 phút.
-Quan điểm chọn || Chọn: đồng ý một phần. Body 1: Internet giúp hiểu văn hóa (phần đồng ý). Body 2 (quan điểm chính): vẫn cần đi để hiểu sâu. Có thể xem thêm PEER mẫu trong 1_Template.
-Câu mở bài paraphrase || As Internet technology advances, people no longer need to visit foreign countries to learn how people there live.
+Quan điểm chọn || Chọn: đồng ý một phần. Body 1: Internet giúp hiểu văn hóa (phần đồng ý). Body 2 (quan điểm chính): vẫn cần đi để hiểu sâu.
+Câu mở bài paraphrase || Nowadays, thanks to the Internet, people can learn about foreign lifestyles without leaving home.
 <</TABLE>>
 [Heading3] Dàn ý đã điền mẫu
 <<TABLE>>
@@ -2062,12 +2057,12 @@ Culture || the Internet cannot provide real experiences || images and videos onl
 Knowledge || online content may be incomplete || videos and posts are selected and edited || travel vlogs show only famous attractions, not ordinary daily life || inaccurate ideas about foreign cultures
 <</TABLE>>
 [Heading3] Bài mẫu
-Bài mới viết theo template B1. Từ nối khung PEER in đậm.
-It is true that, as Internet technology advances, people no longer need to visit foreign countries to learn how people there live. In recent years, this issue has become a subject of considerable debate. I partly agree with this statement. While I acknowledge that the Internet allows people to learn about other cultures at a low cost, I maintain the opinion that travelling remains necessary for a real and deep understanding of how others live.
-On the one hand, I acknowledge that the Internet helps people understand foreign ways of life for several reasons. Firstly, the Internet helps people save money. This is because they can search for information and watch videos without paying for flights or accommodation. For example, Vietnamese students can learn about Japanese food and customs through YouTube without travelling to Japan. As a result, even people with low incomes have the opportunity to expand their knowledge of other cultures. Secondly, the Internet provides quick access to a wide range of information. In other words, people can read articles, watch documentaries and join online forums within minutes. A clear example of this is a learner who can compare daily life in several countries in a single evening. Consequently, they can gain a broad understanding of different societies. Therefore, I acknowledge that this viewpoint is reasonable to a certain extent. However, it is equally important to recognize that there are other significant aspects of the issue that should not be overlooked when forming a comprehensive and balanced opinion.
-Despite the above-mentioned arguments, I firmly believe that travelling cannot be replaced when it comes to a deep understanding of other cultures, for several reasons. To begin with, the Internet cannot provide real experiences. This means that online information mainly consists of images and videos, so people cannot take part in cultural activities or talk with local residents. For instance, a person can watch a video of a traditional festival in Japan but cannot feel its atmosphere or join the celebrations. Consequently, their understanding may remain limited and shallow. Furthermore, online content may give an incomplete picture. This can be explained by the fact that videos and posts are often selected and edited. A good example of this is travel vlogs that show only famous attractions rather than the daily lives of ordinary people. As a result, viewers may develop inaccurate ideas about foreign cultures. Therefore, based on the arguments presented above, I firmly believe that people should still travel to understand other places. For this reason, I cannot fully agree with the original statement.
-In conclusion, while it is undeniable that the Internet helps people learn about other cultures, especially because it saves money and provides quick access to information, I strongly believe that travelling is necessary due to the value of real experiences and the limits of online content. Although both sides have reasonable arguments, I find the latter more convincing. Therefore, I can only agree with the original statement to a certain extent.
-Số từ: 496 từ (đề yêu cầu 450–500)
+Bài viết theo template B1. Từ nối khung PEER in đậm.
+Nowadays, thanks to the Internet, people can learn about foreign lifestyles without leaving home. I agree with this claim only in part. It is true that the Internet gives people a cheap and quick way to learn about other cultures; however, I believe that travel remains necessary for a deep understanding of other societies.
+I will start with the part of the claim that I accept: the Internet lets people learn about other cultures cheaply and quickly. The first reason is that the Internet saves money. The reasoning is simple: nobody has to pay for flights or hotels to find out how foreign communities live. This can be seen when students learn about Japanese food and customs by watching videos on YouTube. The outcome is that even people on low incomes can broaden their knowledge. A second reason is that online information is available within minutes. Put another way, articles, documentaries and discussion forums can be consulted at any hour. A typical case is that a learner compares daily life in several countries during a single evening. In the end, he or she gains a broad picture of how different societies live and work. These points show that the claim is reasonable up to a point. Nevertheless, they leave out some important considerations, which the next paragraph addresses.
+My own position is that travel remains necessary for a deep understanding of other societies, and I have two reasons for saying so. To start with, the Internet cannot provide real experience. This matters because screens offer images and videos, but they do not allow viewers to join activities, taste local dishes, smell street markets or talk to residents. One illustration is that watching a festival video from Japan is very different from standing in the crowd and feeling the atmosphere. Because of this, the understanding gained online stays shallow and limited, however many videos a person watches. In addition, online content may be incomplete. What this means is that videos and posts are selected and edited to attract viewers, so they rarely show ordinary life. Another illustration is that travel vlogs usually feature famous attractions rather than the everyday routines of local families. Therefore, viewers may form inaccurate or one-sided ideas about foreign cultures. Taken together, these reasons carry more weight than the points made earlier. That is why I can accept the statement only to a limited extent.
+To sum up, the claim is partly true, mainly because of low cost and quick access to information. Even so, I maintain that travel is still needed, since real experience and complete, unedited information cannot be found online. My agreement with the statement is therefore only partial, because online learning can support travel but cannot replace it.
+Số từ: 455 từ (đề yêu cầu 450–500)
 [Heading3] Từ vựng gợi ý theo cụm
 <<TABLE>>
 Cụm || Nghĩa || Cụm || Nghĩa
@@ -2083,7 +2078,7 @@ Từ khó trong đề: The advancement of Internet technology = sự phát tri�
 Dịch || Sự hiện diện ngày càng tăng của các chuỗi thức ăn nhanh phương Tây đã thay đổi thói quen ăn uống và truyền thống ẩm thực địa phương. Tuy nhiên có thể thực hiện các biện pháp để chống lại tác động này và khuyến khích bảo tồn chế độ ăn truyền thống. Viết bài giải thích nguyên nhân của sự lan rộng thức ăn nhanh phương Tây và đề xuất giải pháp bảo tồn, quảng bá ẩm thực địa phương.
 Dạng bài và mẫu dùng || B3. CAUSES AND SOLUTIONS ESSAY (xem Phần B). Yêu cầu 350–400 từ, 60 phút.
 Quan điểm chọn || Đề yêu cầu nguyên nhân (vì sao thức ăn nhanh lan rộng) và giải pháp (bảo tồn ẩm thực), không yêu cầu hậu quả. Ghép cặp: Cause 1 (quảng cáo) → Solution 1 (nâng nhận thức); Cause 2 (giá rẻ, tiện) → Solution 2 (hỗ trợ kinh doanh ẩm thực địa phương).
-Câu mở bài paraphrase || Western fast food chains have become increasingly common and have changed local eating habits and culinary traditions.
+Câu mở bài paraphrase || Nowadays, Western fast food chains have become more and more common and have changed the way local people eat.
 <</TABLE>>
 [Heading3] Dàn ý đã điền mẫu
 <<TABLE>>
@@ -2099,12 +2094,12 @@ Knowledge / Culture || solution 1: raise awareness of traditional food (and limi
 Money / Society || solution 2: support local food businesses || traditional meals must be as affordable and convenient as fast food || tax reductions for family restaurants and street-food vendors || more customers enjoy traditional food regularly
 <</TABLE>>
 [Heading3] Bài mẫu
-Bài mới viết theo template B3. Từ nối khung PEER in đậm.
-It is true that Western fast food chains have become increasingly common and have changed local eating habits and culinary traditions. This issue has become a growing concern, which makes it a subject of considerable debate. This essay will examine the main causes of this trend before discussing several practical solutions that can be implemented to address it effectively.
-There are several reasons why this issue has become increasingly common. Firstly, global fast food companies rely on powerful advertising. This is because they have large budgets and promote their brands through television and social media. For example, special offers and children's meals attract young customers every day. As a result, many young people see foreign brands as modern and lose interest in traditional dishes. Secondly, fast food is cheap and convenient. In other words, busy people can buy a meal quickly without cooking. A clear example of this is office workers who order burgers during a short lunch break instead of preparing a traditional meal. Consequently, fast food gradually replaces home-cooked food in daily routines. Therefore, these factors play a significant role in the spread of fast food.
-To address the causes mentioned above, I believe that several practical and effective measures should be considered. To begin with, governments and schools should raise public awareness of traditional food. This means that people need to understand its cultural and nutritional value. For instance, schools can organise cooking classes and local food festivals, and authorities can limit advertising aimed at children. Consequently, young people may take pride in their culinary heritage and make healthier choices. Furthermore, another effective solution would be to support local food businesses. This can be explained by the fact that traditional meals must become as affordable and convenient as fast food. A good example of this is tax reductions for family restaurants and street-food vendors, which allow them to sell dishes at lower prices. As a result, more customers can enjoy traditional food regularly.
-In conclusion, it is clear that the spread of Western fast food is mainly caused by powerful advertising and the low price and convenience of fast food. However, I believe that this issue can be effectively addressed through awareness campaigns and support for local food businesses. If these solutions are implemented effectively, they can bring about long-term improvements.
-Số từ: 384 từ (đề yêu cầu 350–400)
+Bài viết theo template B3. Từ nối khung PEER in đậm.
+Nowadays, Western fast food chains have become more and more common and have changed the way local people eat. This has become a concern for many communities. This essay will identify the main causes and then suggest realistic ways of dealing with them.
+Two main factors help to explain why this is happening. The first reason is that global brands advertise heavily. The reasoning is simple: these companies have enormous budgets and promote themselves on television and social media. This can be seen when special offers and children's meals attract young customers every day. The outcome is that many young people see foreign brands as modern and lose interest in traditional dishes. A second reason is that fast food is cheap and convenient. Put another way, busy people can buy a meal in minutes without cooking. A typical case is that office workers order burgers during a short lunch break. In the end, fast food gradually replaces home-cooked meals in daily routines, even in families with a strong cooking tradition. Understanding these factors is the first step towards a solution.
+Each of these causes can be tackled directly through practical measures. To start with, governments and schools should raise awareness of traditional food. This matters because people protect what they understand and value. One illustration is that schools can run cooking classes and local food festivals, while authorities limit advertising aimed at children. Because of this, young people may take pride in their culinary heritage and make healthier choices. In addition, authorities should support local food businesses. What this means is that traditional meals must become as affordable and convenient as fast food. Another illustration is that tax reductions help family restaurants and street-food vendors sell dishes at lower prices. Therefore, more customers can enjoy traditional food regularly. These measures address the roots of the problem and should lead to lasting improvement.
+To conclude, the spread of Western fast food is mainly driven by heavy advertising and by low prices and convenience. These causes can be reduced through awareness campaigns and support for local food businesses, each of which targets one of them directly. If such measures are applied consistently, local culinary traditions should survive over time.
+Số từ: 367 từ (đề yêu cầu 350–400)
 [Heading3] Từ vựng gợi ý theo cụm
 <<TABLE>>
 Cụm || Nghĩa || Cụm || Nghĩa
@@ -2120,7 +2115,7 @@ Từ khó trong đề: counter this impact = chống lại tác động này; pr
 Dịch || Xếp hạng đại học thường ảnh hưởng đến nơi sinh viên chọn nộp hồ sơ và nhập học. Tuy nhiên chúng có thể không phải lúc nào cũng là chỉ báo tốt nhất về chất lượng học thuật. Viết bài thảo luận xếp hạng ảnh hưởng thế nào đến lựa chọn nộp hồ sơ, nhập học và liệu có thể coi chúng là thước đo đáng tin cậy về chất lượng học thuật hay không.
 Dạng bài và mẫu dùng || B6. TWO-PART QUESTION ESSAY (Direct Questions) (xem Phần B). Yêu cầu 350–400 từ, 60 phút.
 Quan điểm chọn || Đề có 2 câu hỏi: (1) rankings ảnh hưởng thế nào đến lựa chọn? (2) có phải thước đo đáng tin cậy không? Body 1 trả lời (1), Body 2 trả lời (2). Câu (2) cần nêu rõ quan điểm: chỉ đáng tin một phần.
-Câu mở bài paraphrase || University rankings often influence where students choose to apply and enrol, although they may not be the best indicator of academic quality.
+Câu mở bài paraphrase || Nowadays, university rankings often shape where students apply and enrol, although they may not reflect academic quality.
 <</TABLE>>
 [Heading3] Dàn ý đã điền mẫu
 <<TABLE>>
@@ -2136,12 +2131,12 @@ Knowledge || rankings use narrow criteria || focus on research output and reputa
 Skills / Career || rankings ignore individual needs || a modest overall position may hide an excellent programme in one subject || a small institution with a respected nursing course || students relying only on rankings overlook the best course
 <</TABLE>>
 [Heading3] Bài mẫu
-Bài mới viết theo template B6. Từ nối khung PEER in đậm.
-It is true that university rankings often influence where students choose to apply and enrol, although they may not be the best indicator of academic quality. This issue has several important aspects, which makes it a subject of considerable debate. This essay will examine both questions in detail and discuss the relevant arguments in order to provide a clearer and more balanced understanding of this issue.
-On the one hand, there are several important points related to the effects of rankings on students' choices. Firstly, rankings simplify decision-making. This is because students can compare hundreds of universities in a single list instead of searching for information on each one. For example, international students often shortlist institutions from the top 100 before reading anything else. As a result, highly ranked universities receive far more applications. Secondly, rankings are linked with prestige and career prospects. In other words, students and parents believe that employers value graduates from well-known universities. A clear example of this is a student who chooses a famous university in another city even though a cheaper local one offers the same course. Consequently, students may pay higher fees because of a university's reputation.
-On the other hand, there are several important points related to whether rankings are a reliable measure of quality. To begin with, rankings use narrow criteria. This means that they often focus on research output and reputation surveys rather than teaching quality. For instance, a university with many published papers may still have large classes where students receive little individual attention. Consequently, students may be misled about their daily learning experience. Furthermore, rankings do not reflect individual needs. This can be explained by the fact that a university with a modest overall position may have an excellent programme in one subject. A good example of this is a small institution with a nationally respected nursing course. As a result, students who rely only on rankings may overlook the course that suits them best.
-In conclusion, regarding the first question, rankings strongly influence students' choices, particularly because they save time and suggest prestige. Regarding the second question, they are only a partly reliable measure, especially considering their narrow criteria and neglect of individual needs. Therefore, students should use rankings together with other information about courses, teaching and employment outcomes.
-Số từ: 382 từ (đề yêu cầu 350–400)
+Bài viết theo template B6. Từ nối khung PEER in đậm.
+Nowadays, university rankings often shape where students apply and enrol, although they may not reflect academic quality. This raises two separate questions. This essay will deal with the effects of rankings on students' choices first and then with whether rankings are a reliable measure of quality.
+Turning first to the effects of rankings on students' choices, there are two points to make. The first reason is that rankings simplify decision-making. The reasoning is simple: one list lets applicants compare hundreds of institutions without studying each of them. This can be seen when international students shortlist the top hundred universities before reading anything else. The outcome is that highly ranked universities receive far more applications. A second reason is that rankings suggest prestige and career prospects. Put another way, students and parents assume that employers prefer famous names. A typical case is that a student chooses a well-known university in another city over a cheaper local one offering the same course. In the end, the student may pay higher fees mainly for reputation. These points answer the first question.
+Turning to whether rankings are a reliable measure of quality, two further points deserve attention. To start with, rankings use narrow criteria. This matters because they rely heavily on research output and reputation surveys, which say little about teaching. One illustration is that a university with many published papers may still have large classes and little individual attention. Because of this, students may be misled about their daily learning experience. In addition, rankings ignore individual needs. What this means is that a modest overall position can hide an excellent programme in one subject. Another illustration is that a small institution may run a highly respected nursing course. Therefore, students who rely only on rankings may overlook the best course for them. In my view, rankings are reliable only to a limited extent. These points complete the answer to the second question.
+To sum up, in answer to the first question, rankings strongly influence applications, mainly because of simple comparison and the promise of prestige. As for the second, they are only a partly reliable measure, given their narrow criteria and neglect of individual needs. Together, these answers give a balanced picture of the issue.
+Số từ: 372 từ (đề yêu cầu 350–400)
 [Heading3] Từ vựng gợi ý theo cụm
 <<TABLE>>
 Cụm || Nghĩa || Cụm || Nghĩa
@@ -2177,15 +2172,15 @@ Lỗi chia động từ || Technology helps (số ít), People can develop (sau 
 [Heading2] I3. Nguồn tài liệu đã tổng hợp
 <<TABLE>>
 Tài liệu || Dùng cho
-1_Template_ENW493c.docx || 6 template, bảng khi nào dùng, ghi chú từng dạng (Phần B)
+1_Template_ENW493c.docx || Tham khảo 6 dạng bài và điều kiện dùng (Phần B); khung câu đã được viết lại
 2_Paraphrase_ENW493c.docx || Phần D
 3_Body_Thinking_ENW493c.docx || Phần C (12 khía cạnh, PEER, Cause–Solution)
 4_Grammar_ENW493c.docx || Phần E
 5_Vocabulary_ENW493c.docx || 100 cụm ở Phần F
 0_Huong_dan_hoc_tap_ENW493c.docx || Thứ tự học: Template → Paraphrase → Body Thinking → Grammar → Vocabulary
-ENW493C SAMPLE WRITING FA25 / SP26 / SU26 FE || Bài mẫu và từ vựng của Q6, Q4, Q2 (Phần H)
-mẹo nâng cao.pdf || Phần G (mẫu câu và kho cụm nâng cao)
+mẹo nâng cao.pdf || Tham khảo kho cụm ở Phần G (G1–G4); mẫu câu G5 được viết lại
 Từ vựng dùng trong văn phong học thuật; Từ xuồng xã… || Phần F3, F4 (từ trang trọng và từ thân mật)
 Từ trong yêu cầu câu hỏi || Tham khảo cho phần đọc hiểu đề (A2)
 <</TABLE>>
+Khung template (Phần B, G5) và 10 bài mẫu (Phần H) được viết lại bằng câu chữ riêng; các bài mẫu có sẵn trong tài liệu của khóa không được dùng lại.
 Các file thuật ngữ về thiết kế nghiên cứu, khảo sát, thang đo, lấy mẫu (Reading) chưa đưa vào file này vì không phục vụ bài Writing.

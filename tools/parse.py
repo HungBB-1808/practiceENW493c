@@ -116,10 +116,10 @@ def generic_nodes(a, b):
 
 
 # ----------------------------------------------------------------- PEER roles
-P_RE = re.compile(r'^(Firstly|Secondly|To begin with|Furthermore|Moreover|First and foremost)\b')
-E_RE = re.compile(r'^(This is because|In other words|This means|This can be explained)')
-X_RE = re.compile(r'^(For example|For instance|A clear example|A good example)')
-R_RE = re.compile(r'^(As a result|Consequently)')
+P_RE = re.compile(r'^(The first reason is that|A second reason is that|To start with|In addition|Firstly|Secondly|To begin with|Furthermore|Moreover|First and foremost)\b')
+E_RE = re.compile(r'^(The reasoning is simple|Put another way|This matters because|What this means is that|This is because|In other words|This means|This can be explained)')
+X_RE = re.compile(r'^(This can be seen when|A typical case is that|One illustration is that|Another illustration is that|For example|For instance|A clear example|A good example)')
+R_RE = re.compile(r'^(The outcome is that|In the end|Because of this|Therefore|Over time|As a result|Consequently)')
 
 
 def role_of(sent):
@@ -186,22 +186,23 @@ def parse_template_block(a, b):
             cur = {'id': key, 'name': m.group(1), 'words': m.group(2), 'purpose': (m.group(3) or '').strip(), 'paras': []}
             parts.append(cur)
             continue
-        if s.startswith('Background statement') or s.startswith('Thesis statement'):
+        if s.startswith('Background statement') or s.startswith('Thesis statement') or re.match(r'^Câu \d', s):
             label = s
             continue
         sents = split_sentences(s)
         if cur['id'] == 'intro':
-            kind = 'background' if label and label.startswith('Background') else 'thesis'
+            kind = 'background' if label and (label.startswith('Background') or label.startswith('Câu 1')) else 'thesis'
             cur['paras'].append({'kind': kind, 'label': label, 'sents': [{'en': x, 'role': kind} for x in sents]})
             label = None
         elif cur['id'] == 'conclusion':
             cur['paras'].append({'kind': 'conclusion', 'sents': [{'en': x, 'role': 'conclusion'} for x in sents]})
         else:
             first = sents[0]
-            if P_RE.match(first):
+            pos = len(cur['paras'])
+            if P_RE.match(first) and pos in (1, 2):
                 kind = 'point'
                 ss = [{'en': x, 'role': role_of(x) or 'P'} for x in sents]
-            elif first.startswith('Therefore'):
+            elif pos >= 3 or first.startswith('Therefore'):
                 kind = 'key'
                 ss = [{'en': x, 'role': 'key'} for x in sents]
             else:
@@ -215,7 +216,12 @@ def parse_part_b():
     b0 = idx('[Heading1] PHẦN B')
     c0 = idx('[Heading1] PHẦN C')
     intro_rows, e = table(b0)
-    general = intro_rows[0][0].split(' / ')
+    general = []
+    for piece in intro_rows[0][0].split(' / '):
+        if general and general[-1].count('(') > general[-1].count(')'):
+            general[-1] += ' / ' + piece
+        else:
+            general.append(piece)
     rows, e = table(e)
     qmap = [dict(zip(['q', 'topic', 'template'], r)) for r in rows[1:]]
     types = []
@@ -422,8 +428,12 @@ def parse_part_g():
     adv = []
     a = idx('[Heading2] G5.')
     heads = [i for i in range(a, h0) if L[i].startswith('[Heading3]')]
-    end_tbl = idx('<<TABLE>>', heads[-1])
-    heads.append(end_tbl)
+    try:
+        end_tbl = idx('<<TABLE>>', heads[-1])
+        if end_tbl > h0: end_tbl = None
+    except Exception:
+        end_tbl = None
+    heads.append(end_tbl if end_tbl is not None else h0)
     for k in range(len(heads) - 1):
         s, e = heads[k], heads[k + 1]
         name = strip_style(L[s])
@@ -437,8 +447,11 @@ def parse_part_g():
             i += 2
         adv.append({'name': name, 'parts': parts})
     out['advanced'] = adv
-    rows, _ = table(end_tbl)
-    out['plan'] = rows[0][0].split(' / ')
+    if end_tbl is not None:
+        rows, _ = table(end_tbl)
+        out['plan'] = rows[0][0].split(' / ')
+    else:
+        out['plan'] = []
     return out
 
 
@@ -464,7 +477,7 @@ def parse_part_h():
         q['stance'] = [p.strip() for p in info['Quan điểm chọn'].split(' / ')]
         q['paraphrase'] = info['Câu mở bài paraphrase']
         q['words'] = overview[qid]['words']
-        q['source'] = overview[qid]['source']
+        q['source'] = overview[qid].get('source', 'Mới')
         q['template'] = overview[qid]['type'].split(' ')[0]
         # hướng dẫn
         q['guide'] = []

@@ -108,10 +108,10 @@ const Ideas = {
     return `<section class="panel peer-in" data-i="${i}"><b style="color:var(--navy)">Luận điểm ${i % 2 + 1} · ${esc(label)}</b>
       <div class="row"><label class="f" style="flex:2;min-width:180px">Khía cạnh<select data-f="aspect">${opts}</select></label>
         <label class="f" style="flex:1;min-width:120px">Chiều<select data-f="pol"><option value="pos" ${pt.pol === 'pos' ? 'selected' : ''}>Tích cực</option><option value="neg" ${pt.pol === 'neg' ? 'selected' : ''}>Tiêu cực</option></select></label></div>
-      ${f('main', 'P', 'Firstly, … helps people save money.', 'Main idea – luận điểm 1 câu')}
-      ${f('explain', 'E', 'This is because …', 'Explanation – vì sao?')}
-      ${f('example', 'Ex', 'For example, …', 'Example – ai làm gì?')}
-      ${f('result', 'R', 'As a result, …', 'Result – hệ quả cuối cùng')}
+      ${f('main', 'P', 'The first reason is that … helps people save money.', 'Main idea – luận điểm 1 câu')}
+      ${f('explain', 'E', 'The reasoning is simple: …', 'Explanation – vì sao?')}
+      ${f('example', 'Ex', 'This can be seen when …', 'Example – ai làm gì?')}
+      ${f('result', 'R', 'The outcome is that …', 'Result – hệ quả cuối cùng')}
       <div class="warn-slot"></div></section>`;
   },
   liveWarn(i, pt) {
@@ -153,7 +153,7 @@ const Ideas = {
       const r = D.aspects.resultMap.find(r => Text.similar(r.main, pt.main) > 0.6 || Text.norm(pt.main).includes(Text.norm(r.main)));
       if (r) items.unshift({ en: r.result, vi: 'Theo bảng Main idea ↔ Result' });
     }
-    const lead = { main: 'Firstly / Secondly', explain: 'This is because… / This means that…', example: 'For example, / For instance,', result: 'As a result, / Consequently,' }[field];
+    const lead = { main: PEER.hint.P, explain: PEER.hint.E, example: PEER.hint.X, result: PEER.hint.R }[field];
     const r = btn.getBoundingClientRect();
     const pop = UI.pop(r.left, r.bottom, `<h4>Gợi ý ${esc({ main: 'Main idea', explain: 'Explanation', example: 'Example', result: 'Result' }[field])}</h4>
       <div class="small muted">Từ nối: ${esc(lead)}</div>
@@ -171,9 +171,10 @@ const Ideas = {
       const miss = ['main', 'explain', 'example', 'result'].filter(k => !pt[k].trim());
       if (miss.length) out.push(['bad', `${name}: còn thiếu ${miss.map(k => ({ main: 'Main idea', explain: 'Explanation', example: 'Example', result: 'Result' }[k])).join(', ')}.`]);
       if (pt.main && pt.result && Ideas.repeats(pt.main, pt.result)) out.push(['bad', `${name}: Result lặp lại Main idea – hãy viết hệ quả tiếp theo.`]);
-      if (pt.example && !/\b(for example|for instance|a clear example|a good example|such as)\b/i.test(pt.example)) out.push(['info', `${name}: Example nên mở đầu bằng “For example,” / “For instance,”.`]);
-      if (pt.explain && !/\b(this is because|this means|in other words|because|this can be explained)\b/i.test(pt.explain)) out.push(['info', `${name}: Explanation nên có “This is because…” / “This means that…”.`]);
-      if (pt.result && !/\b(as a result|consequently|therefore|thus|this leads to)\b/i.test(pt.result)) out.push(['info', `${name}: Result nên mở đầu bằng “As a result,” / “Consequently,”.`]);
+      const set = i < 2 ? PEER.setA : PEER.setB;
+      if (pt.example && !(PEER.any('X').test(pt.example) || /\bsuch as\b/i.test(pt.example))) out.push(['info', `${name}: Example nên mở đầu bằng “${set.X}…”.`]);
+      if (pt.explain && !(PEER.any('E').test(pt.explain) || /\bbecause\b/i.test(pt.explain))) out.push(['info', `${name}: Explanation nên mở đầu bằng “${set.E}…”.`]);
+      if (pt.result && !(PEER.any('R').test(pt.result) || /\b(thus|this leads to)\b/i.test(pt.result))) out.push(['info', `${name}: Result nên mở đầu bằng “${set.R}…”.`]);
       const guess = pt.main ? Ideas.aspectOf(pt.main + ' ' + pt.result) : null;
       if (pt.aspect && guess && guess !== pt.aspect && Ideas.score(pt.main)[pt.aspect] === 0) out.push(['info', `${name}: bạn chọn khía cạnh ${Ideas.asp(pt.aspect).en} nhưng câu chữ nghiêng về ${Ideas.asp(guess).en}.`]);
     });

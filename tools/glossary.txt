@@ -1215,3 +1215,269 @@ you | pron | bạn
 young | adj | trẻ
 your | det | của bạn
 youtube | n | YouTube
+accounting | n | kế toán
+adapt | v | thích nghi, điều chỉnh
+add | v | thêm, cộng vào
+addition | n | sự thêm vào (in addition: ngoài ra)
+ad | n | quảng cáo (viết tắt của advertisement)
+advertise | v | quảng cáo
+advisable | adj | nên làm, đáng làm
+afford | v | có đủ khả năng (chi trả)
+afraid | adj | sợ, e ngại
+afternoon | n | buổi chiều
+again | adv | lại, một lần nữa
+agreement | n | sự đồng ý, thỏa thuận
+alumni | n | cựu sinh viên
+am | v | là (dạng của be với I)
+ambition | n | hoài bão, tham vọng
+ambitious | adj | đầy tham vọng, đầy hoài bão
+analyse | v | phân tích
+anxiety | n | sự lo âu
+anyone | pron | bất kỳ ai
+appeal | n/v | sức hấp dẫn; hấp dẫn
+applicant | n | người nộp đơn, ứng viên
+applied | adj | ứng dụng, được áp dụng
+around | prep | xung quanh, khoảng
+arrange | v | sắp xếp
+ashamed | adj | xấu hổ
+assembly | n | lắp ráp; cuộc họp
+assigned | adj | được giao
+available | adj | có sẵn
+back | adv/n | trở lại; phía sau
+bad | adj | xấu, tệ
+bank | n | ngân hàng; kho (từ vựng)
+behaviour | n | hành vi
+blame | v | đổ lỗi
+blur | v | làm mờ, xóa nhòa
+broaden | v | mở rộng
+cafe | n | quán cà phê
+casual | adj | bình thường, không trang trọng; thời vụ
+circumstance | n | hoàn cảnh
+cite | v | dẫn, trích dẫn
+claim | n/v | nhận định; khẳng định
+classroom | n | lớp học
+comparison | n | sự so sánh
+concentrate | v | tập trung
+conclude | v | kết luận
+condition | n | điều kiện
+connected | adj | được kết nối
+considerably | adv | đáng kể
+constant | adj | liên tục
+consultancy | n | công ty tư vấn
+consult | v | hỏi ý kiến, tham khảo
+control | n/v | sự kiểm soát; kiểm soát
+conversation | n | cuộc trò chuyện
+convinced | adj | tin chắc
+count | v | đếm; có giá trị (count for more: có giá trị hơn)
+crowd | n | đám đông
+cut | v/n | cắt, cắt giảm
+decade | n | thập kỷ
+decrease | v | giảm
+delicate | adj | tinh tế, mỏng manh
+deliver | v | mang lại; giao hàng
+delivery | n | sự giao hàng
+describe | v | mô tả
+deserve | v | xứng đáng
+destroy | v | phá hủy, xóa bỏ
+directly | adv | trực tiếp
+disappoint | v | làm thất vọng
+discourage | v | làm nản lòng, ngăn cản
+door | n | cánh cửa (open doors: mở ra cơ hội)
+drift | v | trôi dạt, lệch dần
+earlier | adv | sớm hơn
+easier | adj | dễ hơn
+easy | adj | dễ
+efficient | adj | hiệu quả
+eighteen | num | mười tám
+emotional | adj | thuộc cảm xúc, tinh thần
+end | n/v | kết thúc (in the end: cuối cùng)
+endanger | v | gây nguy hiểm
+energy | n | năng lượng
+enormous | adj | to lớn
+entry | n | sự gia nhập, đầu vào
+equal | adj | bình đẳng, ngang nhau
+everyday | adj | hằng ngày
+exam | n | kỳ thi
+exceed | v | vượt quá
+extra | adj | thêm
+fair | adj | công bằng
+fairness | n | sự công bằng
+fall | v/n | rơi, giảm (fall behind: tụt lại)
+fear | n/v | nỗi sợ; sợ
+feature | n | đặc điểm, tính năng
+few | det | ít, vài
+firm | n/adj | công ty; chắc chắn
+fit | adj/v | khỏe mạnh; phù hợp
+flexible | adj | linh hoạt
+fortunately | adv | may mắn là
+forward | adv | về phía trước (put forward: đưa ra)
+found | v | thành lập; (quá khứ của find) tìm thấy
+founder | n | người sáng lập
+friendship | n | tình bạn
+full | adj | đầy, đầy đủ
+gap | n | khoảng cách
+getting | v | đang có được, trở nên
+half | n | một nửa
+happening | v | đang xảy ra
+healthier | adj | khỏe mạnh hơn
+hearing | n | sự lắng nghe (a fair hearing: được xem xét công bằng)
+heavily | adv | nặng nề, nhiều
+hide | v | che giấu
+hold | v | giữ, có (hold opinions: có ý kiến)
+hotel | n | khách sạn
+housework | n | việc nhà
+hurt | v | làm tổn thương, gây hại
+ignore | v | phớt lờ, làm ngơ
+illustration | n | sự minh họa, ví dụ minh họa
+imitate | v | bắt chước
+inherit | v | thừa hưởng
+injury | n | chấn thương
+intended | adj | được dự định
+interrupt | v | làm gián đoạn
+isolated | adj | bị cô lập
+joined-up | adj | phối hợp đồng bộ
+justified | adj | có cơ sở, chính đáng
+kind | n | loại
+larger | adj | lớn hơn
+last | v/adj | kéo dài; cuối cùng
+late | adj/adv | muộn
+least | adv | ít nhất (at least: ít nhất)
+lecturer | n | giảng viên
+lecture | n | bài giảng
+less | adv | ít hơn
+let | v | để cho, cho phép
+lifetime | n | cả đời
+line | n | đường, ranh giới
+low-income | adj | thu nhập thấp
+manager | n | người quản lý
+me | pron | tôi (tân ngữ)
+meaningful | adj | có ý nghĩa, đáng kể
+meet | v | gặp; đáp ứng
+meeting | n | cuộc họp
+might | modal | có thể
+missing | adj | thiếu
+mistaken | adj | sai lầm
+mix | n | sự kết hợp, hỗn hợp
+moment | n | khoảnh khắc
+morning | n | buổi sáng
+namely | adv | cụ thể là
+name | n | tên
+necessity | n | sự cần thiết
+neighbour | n | hàng xóm
+never | adv | không bao giờ
+next | adj | tiếp theo
+nobody | pron | không ai
+noise | n | tiếng ồn
+noisy | adj | ồn ào
+noon | n | buổi trưa
+notably | adv | đáng chú ý là
+nowadays | adv | ngày nay
+obliged | adj | bắt buộc
+obvious | adj | rõ ràng
+offender | n | người vi phạm
+one-sided | adj | phiến diện, một chiều
+outline | v/n | trình bày khái quát; dàn ý
+overseas | adj/adv | ở nước ngoài
+paragraph | n | đoạn văn
+partial | adj | một phần
+particular | adj | cụ thể, nhất định
+party | n | bên (trong một việc); bữa tiệc
+pattern | n | mô hình, khuôn mẫu
+peak | n | đỉnh, cao điểm
+phone | n | điện thoại
+piece | n | mẩu, phần
+planned | adj | được lên kế hoạch
+possible | adj | có thể
+priority | n | sự ưu tiên
+productive | adj | năng suất
+programmer | n | lập trình viên
+promise | n/v | lời hứa; hứa hẹn
+prompt | v | khiến, thúc đẩy
+proof | n | bằng chứng
+push | v | thúc đẩy, đẩy
+put | v | đặt (put another way: nói cách khác)
+qualified | adj | đủ trình độ
+reachable | adj | có thể đạt được, liên lạc được
+record | n | thành tích, hồ sơ
+recover | v | phục hồi
+regulate | v | điều chỉnh, quản lý
+reject | v | bác bỏ
+release | v | giải phóng, thải ra
+remedy | n | biện pháp khắc phục
+repay | v | trả nợ
+repair | n | sự sửa chữa
+report | n/v | báo cáo
+resilience | n | khả năng phục hồi, sức bền bỉ
+respond | v | phản hồi, đáp ứng
+return | n/v | sự trở lại; trở lại
+road | n | con đường
+rule | n | quy tắc
+run | v | điều hành, tổ chức; chạy
+safer | adj | an toàn hơn
+saturday | n | thứ Bảy
+say | v | nói
+school-leaver | n | học sinh vừa tốt nghiệp phổ thông
+screen | n | màn hình
+seem | v | có vẻ
+seen | v | (quá khứ phân từ của see) được thấy
+self-doubt | n | sự tự nghi ngờ bản thân
+semester | n | học kỳ
+senior | adj | cấp cao
+sensible | adj | hợp lý
+separate | adj | riêng biệt
+setback | n | thất bại, trở ngại
+shape | v | định hình
+sharply | adv | rõ rệt, mạnh mẽ
+shop | n/v | cửa hàng; mua sắm
+since | conj | vì; kể từ
+size | n | quy mô, kích cỡ
+slow | v/adj | làm chậm; chậm
+smell | n | mùi
+source | n | nguồn (at the source: ngay từ gốc)
+space | n | không gian
+spirit | n | tinh thần
+standing | n | vị thế, danh tiếng
+start-up | n | công ty khởi nghiệp
+stay | v | ở lại
+step | n | bước
+street | n | đường phố
+student | n | sinh viên, học sinh
+suffer | v | chịu đựng, bị ảnh hưởng
+summarise | v | tóm tắt
+supervisor | n | người hướng dẫn, giám sát
+survive | v | sống sót, vượt qua
+switch | v | chuyển, đổi
+symptom | n | triệu chứng
+tackle | v | giải quyết
+target | v/n | nhắm vào; mục tiêu
+taste | n | khẩu vị, hương vị
+tend | v | có xu hướng
+thanks | n | nhờ (thanks to: nhờ có)
+those | pron | những (người/cái) đó
+tie | n | mối quan hệ, sợi dây gắn kết
+try | v | thử, cố gắng
+tv | n | ti vi
+twenty-three | num | hai mươi ba
+twice | adv | hai lần
+typical | adj | điển hình
+unchecked | adj | không bị kiểm soát
+under | prep | dưới
+uneasy | adj | lo lắng, không yên tâm
+unedited | adj | chưa được biên tập
+unless | conj | trừ khi
+unskilled | adj | không có tay nghề
+utility | n | tiện ích (điện, nước…)
+vacancy | n | vị trí tuyển dụng còn trống
+vs | prep | so với (viết tắt của versus)
+wait | v | chờ đợi
+waste | v/n | lãng phí; rác thải
+week | n | tuần
+weigh | v | cân nhắc
+weight | n | sức nặng (carry more weight: có sức nặng hơn)
+well-supported | adj | có lập luận vững chắc
+whose | pron | của người mà
+wider | adj | rộng hơn
+wisely | adv | khôn ngoan
+wiser | adj | khôn ngoan hơn
+worth | adj | đáng (worth asking: đáng đặt câu hỏi)
+wrong | adj | sai
